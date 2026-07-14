@@ -1,0 +1,11 @@
+name: Posthive
+website_url: https://posthive.co
+description: Schedule posts to social networks (Bluesky, Threads, Instagram, LinkedIn, Mastodon, YouTube, Facebook, Pinterest, Telegram, Nostr, X/Twitter, Discord, Tumblr and more) with built-in MCP server for AI agents.
+licenses:
+  - AGPL-3.0
+platforms:
+  - Docker
+tags:
+  - Communication - Social Networks and Forums
+source_code_url: https://github.com/AstaBlackClove/posthive
+depends_3rdparty: false

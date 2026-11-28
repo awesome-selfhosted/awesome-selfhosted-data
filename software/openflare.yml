@@ -1,0 +1,14 @@
+name: OpenFlare
+website_url: https://openflare.cc
+source_code_url: https://github.com/Rain-kl/OpenFlare
+demo_url: https://killercoda.com/openflare
+description: CDN platform providing distributed caching, DNS traffic steering, edge WAF, and encrypted tunnels.
+licenses:
+  - AGPL-3.0
+platforms:
+  - Docker
+  - Go
+  - Rust
+tags:
+  - Web Servers
+icon_url: https://raw.githubusercontent.com/Rain-kl/OpenFlare/main/frontend/public/icon.png

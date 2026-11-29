@@ -10,14 +10,13 @@ platforms:
 tags:
   - Communication - Email - Complete Solutions
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/stalwart-mail-server.webp
-stargazers_count: 15043
-updated_at: '2026-10-11'
+stargazers_count: 16509
+updated_at: '2026-11-25'
 archived: false
 current_release:
-  tag: v0.16.26
-  published_at: '2026-10-11'
+  tag: v1.2.1
+  published_at: '2026-11-26'
 commit_history:
-  2025-11: 19
   2025-12: 59
   2026-01: 27
   2026-02: 10
@@ -28,4 +27,5 @@ commit_history:
   2026-07: 85
   2026-08: 103
   2026-09: 69
-  2026-10: 26
+  2026-10: 36
+  2026-11: 6

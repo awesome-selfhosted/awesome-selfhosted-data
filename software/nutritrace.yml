@@ -8,7 +8,8 @@ platforms:
   - Docker
 tags:
   - Health and Fitness
-stargazers_count: 328
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/nutritrace.webp
+stargazers_count: 418
 updated_at: '2026-10-11'
 archived: false
 current_release:
@@ -19,3 +20,4 @@ commit_history:
   2026-08: 11
   2026-09: 10
   2026-10: 2
+  2026-11: 0

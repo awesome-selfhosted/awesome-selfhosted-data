@@ -8,14 +8,14 @@ platforms:
   - Docker
 tags:
   - Automation
-stargazers_count: 598
-updated_at: '2026-10-05'
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/gocron.webp
+stargazers_count: 629
+updated_at: '2026-11-14'
 archived: false
 current_release:
-  tag: v0.13.2
-  published_at: '2026-10-05'
+  tag: v0.14.3
+  published_at: '2026-11-15'
 commit_history:
-  2025-11: 14
   2025-12: 2
   2026-01: 13
   2026-02: 7
@@ -25,5 +25,6 @@ commit_history:
   2026-06: 10
   2026-07: 27
   2026-08: 31
-  2026-09: 57
-  2026-10: 3
+  2026-09: 58
+  2026-10: 33
+  2026-11: 11

@@ -1,0 +1,14 @@
+name: TypeType
+website_url: https://typetype.video
+source_code_url: https://github.com/TypeType-Video/TypeType
+description: Self-hosted video platform for YouTube, NicoNico, BiliBili and Twitch, with subscriptions, history, playlists and watch progress on your own instance.
+licenses:
+  - MIT
+platforms:
+  - Docker
+  - Nodejs
+  - Kotlin
+  - Go
+tags:
+  - Media Streaming - Video Streaming
+depends_3rdparty: true

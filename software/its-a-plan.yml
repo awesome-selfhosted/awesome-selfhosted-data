@@ -1,0 +1,11 @@
+name: It's a Plan
+website_url: https://itsaplan.dev
+description: A project management tool where AI agents take issues like teammates (alternative to Linear, Jira, Asana, Trello).
+licenses:
+  - AGPL-3.0
+platforms:
+  - Docker
+tags:
+  - Software Development - Project Management
+source_code_url: https://github.com/croffasia/itsaplan
+icon_url: https://raw.githubusercontent.com/croffasia/itsaplan/main/apps/web/public/icon-512.png

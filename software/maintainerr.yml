@@ -6,6 +6,8 @@ licenses:
   - MIT
 platforms:
   - Docker
+  - Podman
+  - Kubernetes
 tags:
   - Media Management
   - Automation

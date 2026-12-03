@@ -9,7 +9,6 @@ platforms:
   - Docker
 tags:
   - Automation
-  - Software Development - Continuous Integration & Deployment
   - Software Development - Testing
 depends_3rdparty: true
 icon_url: "https://gitbot.eu/images/logo.png"

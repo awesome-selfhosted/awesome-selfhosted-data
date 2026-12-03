@@ -1,0 +1,11 @@
+name: Liso
+website_url: https://lisovault.com/
+description: Zero-knowledge password manager and encrypted file vault with serverless Cloudflare Workers sync, built-in 2FA, Safety Numbers sharing, and CLI/MCP.
+licenses:
+  - AGPL-3.0
+platforms:
+  - Nodejs
+tags:
+  - Password Managers
+source_code_url: https://github.com/Liso-Vault/liso
+depends_3rdparty: true

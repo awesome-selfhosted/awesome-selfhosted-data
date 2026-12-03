@@ -1,0 +1,15 @@
+name: "AI-Git-Bot"
+website_url: "https://gitbot.eu"
+source_code_url: "https://github.com/tmseidel/ai-git-bot/"
+description: "AI workflow automation for Git repositories — PR reviews, test generation, issue refinement, coding agents, docs and translation sync for Gitea, GitHub, GitLab, Bitbucket and Azure DevOps."
+licenses:
+  - MIT
+platforms:
+  - Java
+  - Docker
+tags:
+  - Automation
+  - Software Development - Continuous Integration & Deployment
+  - Software Development - Testing
+depends_3rdparty: true
+icon_url: "https://gitbot.eu/images/logo.png"

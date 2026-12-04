@@ -1,0 +1,11 @@
+name: health-os
+website_url: https://github.com/andronaft/health-os
+source_code_url: https://github.com/andronaft/health-os
+description: Personal health record (labs, medications, diagnoses, wearables, food log) in your own PostgreSQL, exposed over MCP for local or remote AI clients.
+licenses:
+  - AGPL-3.0
+platforms:
+  - Python
+  - Docker
+tags:
+  - Health and Fitness

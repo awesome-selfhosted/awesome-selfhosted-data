@@ -1,7 +1,7 @@
 name: ph-intercept
 website_url: https://github.com/m00grin/ph-intercept
 source_code_url: https://github.com/m00grin/ph-intercept
-description: Real-time Pi-hole, AdGuard Home and Technitium dashboard that renders DNS queries as a pixel-art space shooter.
+description: Real-time Pi-hole, AdGuard Home, Technitium, and Blocky dashboard that renders DNS queries as a pixel-art space shooter.
 licenses:
   - MIT
 platforms:

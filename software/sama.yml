@@ -1,7 +1,7 @@
 name: SAMA
 website_url: https://samacloud.io
 source_code_url: https://github.com/SAMA-Communications/sama-server
-description: Next-Gen self-hosted chat server and clients.
+description: Chat server for web and mobile apps with built-in clustering and push notifications.
 licenses:
   - GPL-3.0
 platforms:

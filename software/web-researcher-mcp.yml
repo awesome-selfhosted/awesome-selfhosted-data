@@ -1,0 +1,16 @@
+name: "web-researcher-mcp"
+website_url: "https://zoharbabin.com/web-researcher-mcp/"
+source_code_url: "https://github.com/zoharbabin/web-researcher-mcp"
+description: "Provides web research MCP tools for AI assistants. Searches sources: web, academic papers, patents, legal, filings, clinical trials. Verifies citations and flags retracted papers. Sets up multi-step research sessions and multi-model research panels."
+licenses:
+  - MIT
+platforms:
+  - Go
+  - Python
+  - Docker
+tags:
+  - Search Engines
+  - Generative Artificial Intelligence (GenAI)
+depends_3rdparty: true
+related_software_url: "https://zoharbabin.com/web-researcher-mcp/docs/deployment/#client-configurations"
+icon_url: "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/web-researcher-mcp-logo.svg"

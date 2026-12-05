@@ -1,0 +1,13 @@
+name: "TryPost"
+website_url: "https://trypost.it"
+source_code_url: "https://github.com/trypostit/trypost"
+description: "TryPost is an agentic social media scheduler for planning, writing and publishing on autopilot with your favorite AI."
+licenses:
+  - "AGPL-3.0"
+platforms:
+  - "Docker"
+tags:
+  - "Analytics"
+  - "Automation"
+depends_3rdparty: true
+icon_url: "https://raw.githubusercontent.com/trypostit/trypost/main/public/images/trypost/icon.png"

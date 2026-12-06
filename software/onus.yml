@@ -1,0 +1,13 @@
+name: ONUS
+website_url: https://tryonus.tech
+source_code_url: https://github.com/maverickaayush/ONUS
+description: "Automated vulnerability assessment and penetration testing (VAPT) tool. Scans an authorized target across 8 parallel modules, scores findings with CVSS v3.1, and explains them in plain English so you can act without security knowledge."
+licenses:
+  - MIT
+platforms:
+  - Python
+  - Nodejs
+  - Docker
+tags:
+  - Network Utilities
+depends_3rdparty: false

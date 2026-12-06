@@ -1,0 +1,12 @@
+name: Debrid Media Manager
+website_url: https://debridmediamanager.com
+source_code_url: https://github.com/debridmediamanager/debrid-media-manager
+description: Web app to search for torrents, add them to debrid services (Real-Debrid, AllDebrid, TorBox, Premiumize, ...) and manage the resulting library, with Trakt sync and Stremio integration.
+licenses:
+  - AGPL-3.0
+platforms:
+  - Nodejs
+  - Docker
+tags:
+  - Media Management
+depends_3rdparty: true

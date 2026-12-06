@@ -1,0 +1,11 @@
+name: Telegram Media Downloader
+website_url: https://botnick.github.io/telegram-media-downloader/
+description: Download and back up photos, videos and files from the Telegram channels, groups and chats your own account can read, with a web dashboard, live monitoring, history backfill and deduplication.
+licenses:
+  - MIT
+platforms:
+  - Go
+  - Docker
+tags:
+  - Archiving and Digital Preservation (DP)
+source_code_url: https://github.com/botnick/telegram-media-downloader

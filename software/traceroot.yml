@@ -1,0 +1,11 @@
+name: "traceroot"
+website_url: "https://traceroot.ai"
+source_code_url: "https://github.com/traceroot-ai/traceroot"
+description: "Observability and evaluation platform for AI agents that traces runs, detects failures in production, finds the root cause in your code and opens fix pull requests (alternative to Langfuse, LangSmith, Braintrust)."
+licenses:
+  - Apache-2.0
+platforms:
+  - Docker
+tags:
+  - Monitoring & Status Pages
+  - Generative Artificial Intelligence (GenAI)

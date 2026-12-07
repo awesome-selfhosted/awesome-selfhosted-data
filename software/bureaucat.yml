@@ -1,0 +1,16 @@
+name: BureauCat
+website_url: https://www.bureaucat.org
+source_code_url: https://github.com/bureaucatorg/bureaucat
+description: Project management platform that ships as a single Go binary, runs anywhere, even in a fully air-gapped network, with kanban boards, approval workflows, audit logs, an AI assistant and an MCP server (alternative to Jira, Linear, Monday, ClickUp).
+licenses:
+  - AGPL-3.0
+platforms:
+  - Go
+  - Docker
+tags:
+  - Software Development - Project Management
+  - Task Management & To-do Lists
+  - Ticketing
+depends_3rdparty: false
+demo_url: https://demo.bureaucat.org
+icon_url: https://www.bureaucat.org/logo.svg

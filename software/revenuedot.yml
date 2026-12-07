@@ -1,0 +1,11 @@
+name: RevenueDot
+website_url: https://revenuedot.app/
+description: Open-source in-app purchase and subscription backend for iOS, Android, and web apps with paywalls, experiments, analytics, and RevenueCat SDK compatibility.
+licenses:
+  - AGPL-3.0
+platforms:
+  - Docker
+  - Nodejs
+tags:
+  - Money, Budgeting & Management
+source_code_url: https://github.com/revenuedot/revenuedot

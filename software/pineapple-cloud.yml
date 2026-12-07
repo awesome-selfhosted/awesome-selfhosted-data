@@ -1,0 +1,10 @@
+name: Pineapple Cloud
+website_url: https://github.com/jaganganesh/pineapple-cloud
+source_code_url: https://github.com/jaganganesh/pineapple-cloud
+description: Lightweight Docker stack for syncing Apple Notes, Calendars, Contacts, and Reminders via CalDAV, CardDAV, and IMAP (alternative to iCloud).
+licenses:
+  - GPL-3.0
+platforms:
+  - Docker
+tags:
+  - Groupware

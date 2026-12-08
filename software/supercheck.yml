@@ -1,7 +1,7 @@
 name: Supercheck
 website_url: https://supercheck.io
 source_code_url: https://github.com/supercheck-io/supercheck
-description: Supercheck runs Playwright browser and API tests, k6 load tests, and uptime, SSL and synthetic monitors from one app you host yourself. Failed checks alert through email, Slack, Discord, Telegram, Teams or webhooks, and public status pages keep users informed. A CLI manages tests and monitors as code, and an MCP server lets AI assistants read results and work incidents. It is AGPL-3.0 licensed and runs with Docker Compose or k3s.
+description: Run Playwright browser tests, k6 load tests and uptime monitors from one dashboard, with alerts, incidents and public status pages.
 licenses:
   - AGPL-3.0
 platforms:

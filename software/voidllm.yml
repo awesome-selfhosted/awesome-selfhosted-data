@@ -1,0 +1,22 @@
+name: "VoidLLM"
+website_url: "https://voidllm.ai/"
+source_code_url: "https://github.com/voidmind-io/voidllm"
+description: "Privacy-first LLM proxy and AI gateway - load balancing, multi-provider routing, API key management, usage tracking, rate limiting. Self-hosted. Zero knowledge of your prompts."
+licenses:
+  - BUSL-1.1
+platforms:
+  - Docker
+  - Go
+  - K8s
+  - Windows
+  - MacOS
+  - Linux
+tags:
+  - AI
+  - AI-Gateway
+  - AI-Proxy
+  - LLM-Gateway
+  - LLM-Proxy
+  - Privacy
+depends_3rdparty: false
+icon_url: "https://dashboardicons.com/pb/api/files/community_gallery/4zakbbv91vuzina/voidllm_3i5rlbwt5x_vkksf68cw1.svg"

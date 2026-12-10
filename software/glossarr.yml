@@ -1,0 +1,12 @@
+name: Glossarr
+website_url: https://github.com/matt-rgx/Glossarr
+description: Transparent HTTP proxy for Sonarr that translates show, season, and episode metadata using TVDB, TMDB, AniList, or Kitsu.
+licenses:
+  - MIT
+platforms:
+  - Nodejs
+  - Docker
+tags:
+  - Media Management
+source_code_url: https://github.com/matt-rgx/Glossarr
+depends_3rdparty: true

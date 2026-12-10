@@ -10,14 +10,13 @@ tags:
   - Document Management - E-books
 source_code_url: https://github.com/gotson/komga
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/komga.webp
-stargazers_count: 6887
-updated_at: '2026-11-24'
+stargazers_count: 6917
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: 1.30.2
-  published_at: '2026-11-24'
+  tag: 1.30.3
+  published_at: '2026-12-08'
 commit_history:
-  2025-12: 5
   2026-01: 15
   2026-02: 9
   2026-03: 26
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 113
   2026-09: 196
   2026-10: 112
-  2026-11: 88
+  2026-11: 89
+  2026-12: 22

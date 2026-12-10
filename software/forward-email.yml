@@ -10,14 +10,13 @@ platforms:
   - Docker
 tags:
   - Communication - Email - Complete Solutions
-stargazers_count: 1727
-updated_at: '2026-11-28'
+stargazers_count: 1737
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v2.19.39
-  published_at: '2026-11-25'
+  tag: v2.19.51
+  published_at: '2026-12-10'
 commit_history:
-  2025-12: 105
   2026-01: 248
   2026-02: 142
   2026-03: 159
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 87
   2026-09: 82
   2026-10: 88
-  2026-11: 156
+  2026-11: 161
+  2026-12: 45

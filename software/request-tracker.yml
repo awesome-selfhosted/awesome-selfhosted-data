@@ -8,14 +8,13 @@ platforms:
 tags:
   - Ticketing
 source_code_url: https://github.com/bestpractical/rt
-stargazers_count: 1175
+stargazers_count: 1178
 updated_at: '2026-11-16'
 archived: false
 current_release:
   tag: rt-6.0.4
   published_at: '2026-10-29'
 commit_history:
-  2025-12: 58
   2026-01: 70
   2026-02: 71
   2026-03: 107
@@ -27,3 +26,4 @@ commit_history:
   2026-09: 20
   2026-10: 290
   2026-11: 15
+  2026-12: 0

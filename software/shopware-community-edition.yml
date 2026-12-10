@@ -9,14 +9,13 @@ tags:
   - E-commerce
 source_code_url: https://github.com/shopware/shopware
 demo_url: https://www.shopware.com/en/test-demo/
-stargazers_count: 3479
-updated_at: '2026-11-27'
+stargazers_count: 3487
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v6.7.16.2
-  published_at: '2026-11-24'
+  tag: v6.7.17.0
+  published_at: '2026-12-07'
 commit_history:
-  2025-12: 148
   2026-01: 142
   2026-02: 223
   2026-03: 227
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 424
   2026-09: 362
   2026-10: 490
-  2026-11: 439
+  2026-11: 462
+  2026-12: 230

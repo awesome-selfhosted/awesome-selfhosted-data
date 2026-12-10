@@ -11,14 +11,13 @@ tags:
   - Money, Budgeting & Management
 demo_url: https://github.com/ellite/wallos?tab=readme-ov-file#demo
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wallos.webp
-stargazers_count: 8917
-updated_at: '2026-11-20'
+stargazers_count: 8976
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v5.11.3
-  published_at: '2026-11-20'
+  tag: v6.1.0
+  published_at: '2026-12-09'
 commit_history:
-  2025-12: 7
   2026-01: 0
   2026-02: 3
   2026-03: 17
@@ -29,4 +28,5 @@ commit_history:
   2026-08: 6
   2026-09: 73
   2026-10: 46
-  2026-11: 45
+  2026-11: 51
+  2026-12: 8

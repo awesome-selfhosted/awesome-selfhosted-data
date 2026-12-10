@@ -10,14 +10,13 @@ platforms:
 tags:
   - Note-taking & Editors
 source_code_url: https://github.com/TriliumNext/Trilium
-stargazers_count: 39121
-updated_at: '2026-11-28'
+stargazers_count: 39406
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v0.107.0
-  published_at: '2026-11-08'
+  tag: v0.108.0
+  published_at: '2026-11-29'
 commit_history:
-  2025-12: 1712
   2026-01: 996
   2026-02: 981
   2026-03: 1214
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 2272
   2026-09: 1968
   2026-10: 3800
-  2026-11: 1699
+  2026-11: 2133
+  2026-12: 795

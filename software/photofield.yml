@@ -10,14 +10,13 @@ platforms:
 tags:
   - Photo Galleries
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/photofield.webp
-stargazers_count: 621
+stargazers_count: 625
 updated_at: '2026-11-19'
 archived: false
 current_release:
   tag: v0.25.1
   published_at: '2026-11-12'
 commit_history:
-  2025-12: 47
   2026-01: 44
   2026-02: 0
   2026-03: 0
@@ -29,3 +28,4 @@ commit_history:
   2026-09: 7
   2026-10: 7
   2026-11: 12
+  2026-12: 0

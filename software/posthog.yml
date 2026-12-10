@@ -10,14 +10,13 @@ tags:
   - Software Development - Feature Toggle
 source_code_url: https://github.com/posthog/posthog
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/posthog.webp
-stargazers_count: 41217
-updated_at: '2026-11-28'
+stargazers_count: 41482
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: desktop-v0.61.1144
-  published_at: '2026-11-28'
+  tag: desktop-v0.61.1180
+  published_at: '2026-12-03'
 commit_history:
-  2025-12: 1350
   2026-01: 1616
   2026-02: 2149
   2026-03: 2586
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 4814
   2026-09: 6111
   2026-10: 7466
-  2026-11: 7987
+  2026-11: 8487
+  2026-12: 2372

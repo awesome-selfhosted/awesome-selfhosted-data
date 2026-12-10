@@ -10,14 +10,13 @@ tags:
   - Self-hosting Solutions
 source_code_url: https://github.com/nextcloud/nextcloudpi
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/nextcloudpi.webp
-stargazers_count: 2962
+stargazers_count: 2961
 updated_at: '2026-11-06'
 archived: false
 current_release:
   tag: v1.59.0
   published_at: '2026-11-07'
 commit_history:
-  2025-12: 0
   2026-01: 0
   2026-02: 0
   2026-03: 0
@@ -29,3 +28,4 @@ commit_history:
   2026-09: 4
   2026-10: 0
   2026-11: 9
+  2026-12: 0

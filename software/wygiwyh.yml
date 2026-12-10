@@ -11,14 +11,13 @@ platforms:
 tags:
   - Money, Budgeting & Management
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/wygiwyh.webp
-stargazers_count: 912
-updated_at: '2026-11-22'
+stargazers_count: 914
+updated_at: '2026-12-05'
 archived: false
 current_release:
   tag: 0.28.0
   published_at: '2026-11-22'
 commit_history:
-  2025-12: 116
   2026-01: 61
   2026-02: 31
   2026-03: 13
@@ -29,4 +28,5 @@ commit_history:
   2026-08: 43
   2026-09: 42
   2026-10: 75
-  2026-11: 246
+  2026-11: 248
+  2026-12: 18

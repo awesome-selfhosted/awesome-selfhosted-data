@@ -10,14 +10,13 @@ tags:
   - Communication - Social Networks and Forums
 source_code_url: https://github.com/LemmyNet/lemmy
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/lemmy.webp
-stargazers_count: 14694
-updated_at: '2026-11-27'
+stargazers_count: 14709
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: 0.19.21
-  published_at: '2026-10-26'
+  tag: 0.19.22
+  published_at: '2026-12-08'
 commit_history:
-  2025-12: 59
   2026-01: 21
   2026-02: 26
   2026-03: 32
@@ -29,3 +28,4 @@ commit_history:
   2026-09: 17
   2026-10: 34
   2026-11: 19
+  2026-12: 26

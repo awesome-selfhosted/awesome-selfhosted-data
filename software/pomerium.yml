@@ -10,14 +10,13 @@ tags:
   - Web Servers
 source_code_url: https://github.com/pomerium/pomerium
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/pomerium.webp
-stargazers_count: 5124
-updated_at: '2026-11-27'
+stargazers_count: 5137
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v0.34.2
-  published_at: '2026-11-25'
+  tag: v0.34.3
+  published_at: '2026-12-10'
 commit_history:
-  2025-12: 48
   2026-01: 50
   2026-02: 64
   2026-03: 55
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 38
   2026-09: 68
   2026-10: 80
-  2026-11: 85
+  2026-11: 89
+  2026-12: 49

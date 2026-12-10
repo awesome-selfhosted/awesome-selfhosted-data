@@ -11,13 +11,12 @@ tags:
 depends_3rdparty: true
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/lidify.webp
 stargazers_count: 615
-updated_at: '2026-08-21'
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: v0.2.11
-  published_at: '2026-08-21'
+  tag: v0.2.13
+  published_at: '2026-12-08'
 commit_history:
-  2025-12: 0
   2026-01: 0
   2026-02: 7
   2026-03: 0
@@ -29,3 +28,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 0
+  2026-12: 4

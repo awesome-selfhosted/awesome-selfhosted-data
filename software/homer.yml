@@ -12,14 +12,13 @@ tags:
 source_code_url: https://github.com/homer-dashboard/homer
 demo_url: https://homer-demo.netlify.app
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/homer.webp
-stargazers_count: 11768
-updated_at: '2026-11-19'
+stargazers_count: 11788
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: v26.11.4
-  published_at: '2026-11-19'
+  tag: v26.12.1
+  published_at: '2026-12-07'
 commit_history:
-  2025-12: 1
   2026-01: 1
   2026-02: 0
   2026-03: 0
@@ -30,4 +29,5 @@ commit_history:
   2026-08: 16
   2026-09: 9
   2026-10: 0
-  2026-11: 55
+  2026-11: 57
+  2026-12: 8

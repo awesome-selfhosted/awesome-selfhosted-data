@@ -13,14 +13,13 @@ tags:
 depends_3rdparty: true
 demo_url: https://statistics-for-strava.robiningelbrecht.be/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dreeve.webp
-stargazers_count: 2227
-updated_at: '2026-11-26'
+stargazers_count: 2244
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v5.9.2
-  published_at: '2026-11-25'
+  tag: v5.9.4
+  published_at: '2026-12-06'
 commit_history:
-  2025-12: 195
   2026-01: 139
   2026-02: 199
   2026-03: 112
@@ -31,4 +30,5 @@ commit_history:
   2026-08: 323
   2026-09: 126
   2026-10: 540
-  2026-11: 400
+  2026-11: 474
+  2026-12: 139

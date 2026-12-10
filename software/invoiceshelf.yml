@@ -10,14 +10,13 @@ platforms:
 tags:
   - Money, Budgeting & Management
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/invoiceshelf.webp
-stargazers_count: 2092
-updated_at: '2026-11-22'
+stargazers_count: 2122
+updated_at: '2026-12-06'
 archived: false
 current_release:
-  tag: 2.4.8
-  published_at: '2026-11-22'
+  tag: 2.4.9
+  published_at: '2026-12-05'
 commit_history:
-  2025-12: 0
   2026-01: 2
   2026-02: 12
   2026-03: 76
@@ -29,3 +28,4 @@ commit_history:
   2026-09: 312
   2026-10: 92
   2026-11: 38
+  2026-12: 13

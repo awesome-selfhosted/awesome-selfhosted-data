@@ -10,14 +10,13 @@ platforms:
 tags:
   - Recipe Management
 demo_url: https://app.tamariapp.com
-stargazers_count: 149
+stargazers_count: 150
 updated_at: '2026-11-26'
 archived: false
 current_release:
   tag: v1.7.4
   published_at: '2026-11-24'
 commit_history:
-  2025-12: 0
   2026-01: 7
   2026-02: 0
   2026-03: 0
@@ -29,3 +28,4 @@ commit_history:
   2026-09: 5
   2026-10: 9
   2026-11: 17
+  2026-12: 0

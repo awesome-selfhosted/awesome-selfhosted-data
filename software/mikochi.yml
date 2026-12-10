@@ -11,14 +11,13 @@ platforms:
 tags:
   - File Transfer - Web-based File Managers
   - Media Streaming - Multimedia Streaming
-stargazers_count: 383
+stargazers_count: 385
 updated_at: '2026-11-24'
 archived: false
 current_release:
   tag: 1.14.1
   published_at: '2026-11-24'
 commit_history:
-  2025-12: 0
   2026-01: 1
   2026-02: 23
   2026-03: 4
@@ -30,3 +29,4 @@ commit_history:
   2026-09: 20
   2026-10: 12
   2026-11: 70
+  2026-12: 0

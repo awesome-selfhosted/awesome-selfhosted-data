@@ -10,11 +10,11 @@ tags:
 source_code_url: https://github.com/Islandora/islandora
 demo_url: https://sandbox.islandora.ca/
 stargazers_count: 159
-updated_at: '2026-11-23'
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: 2.19.2
-  published_at: '2026-11-23'
+  tag: 2.19.3
+  published_at: '2026-12-08'
 commit_history:
   2026-01: 2
   2026-02: 2
@@ -27,3 +27,4 @@ commit_history:
   2026-09: 3
   2026-10: 0
   2026-11: 2
+  2026-12: 1

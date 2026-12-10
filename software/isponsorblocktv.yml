@@ -10,14 +10,13 @@ platforms:
 tags:
   - Miscellaneous
 depends_3rdparty: true
-stargazers_count: 7347
+stargazers_count: 7416
 updated_at: '2026-11-27'
 archived: false
 current_release:
   tag: v2.11.0
   published_at: '2026-08-21'
 commit_history:
-  2025-12: 8
   2026-01: 0
   2026-02: 0
   2026-03: 23
@@ -29,3 +28,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 17
+  2026-12: 0

@@ -8,12 +8,12 @@ platforms:
 tags:
   - Calendar & Contacts
 source_code_url: https://github.com/ridafkih/keeper.sh
-stargazers_count: 1490
-updated_at: '2026-11-28'
+stargazers_count: 1499
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v2.34.6
-  published_at: '2026-11-27'
+  tag: v2.34.13
+  published_at: '2026-12-10'
 commit_history:
   2026-04: 19
   2026-05: 11
@@ -22,4 +22,5 @@ commit_history:
   2026-08: 227
   2026-09: 31
   2026-10: 40
-  2026-11: 106
+  2026-11: 108
+  2026-12: 9

@@ -11,14 +11,13 @@ tags:
 source_code_url: https://github.com/home-assistant/core
 demo_url: https://home-assistant.io/demo/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/home-assistant.webp
-stargazers_count: 92496
-updated_at: '2026-11-28'
+stargazers_count: 92760
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: 2026.11.3
-  published_at: '2026-11-23'
+  tag: 2026.12.2
+  published_at: '2026-12-10'
 commit_history:
-  2025-12: 1379
   2026-01: 1024
   2026-02: 1524
   2026-03: 1623
@@ -29,4 +28,5 @@ commit_history:
   2026-08: 2235
   2026-09: 1749
   2026-10: 4603
-  2026-11: 3779
+  2026-11: 4174
+  2026-12: 1281

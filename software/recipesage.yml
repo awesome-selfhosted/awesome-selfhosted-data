@@ -11,14 +11,13 @@ tags:
 source_code_url: https://github.com/julianpoy/recipesage
 demo_url: https://recipesage.com
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/recipesage.webp
-stargazers_count: 1016
-updated_at: '2026-11-28'
+stargazers_count: 1032
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: v4.1.6
   published_at: '2026-11-14'
 commit_history:
-  2025-12: 86
   2026-01: 273
   2026-02: 88
   2026-03: 88
@@ -29,4 +28,5 @@ commit_history:
   2026-08: 559
   2026-09: 468
   2026-10: 170
-  2026-11: 171
+  2026-11: 185
+  2026-12: 71

@@ -9,14 +9,13 @@ tags:
   - Communication - Custom Communication Systems
 source_code_url: https://github.com/zulip/zulip
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/zulip.webp
-stargazers_count: 26323
-updated_at: '2026-11-27'
+stargazers_count: 26425
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: '13.3'
-  published_at: '2026-11-19'
+  tag: '13.4'
+  published_at: '2026-12-08'
 commit_history:
-  2025-12: 530
   2026-01: 576
   2026-02: 618
   2026-03: 619
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 209
   2026-09: 280
   2026-10: 357
-  2026-11: 177
+  2026-11: 198
+  2026-12: 173

@@ -11,13 +11,12 @@ tags:
   - Money, Budgeting & Management
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/monetr.webp
 stargazers_count: 691
-updated_at: '2026-11-28'
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v1.22.2
-  published_at: '2026-11-17'
+  tag: v1.22.4
+  published_at: '2026-12-04'
 commit_history:
-  2025-12: 39
   2026-01: 57
   2026-02: 56
   2026-03: 107
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 40
   2026-09: 115
   2026-10: 279
-  2026-11: 148
+  2026-11: 150
+  2026-12: 36

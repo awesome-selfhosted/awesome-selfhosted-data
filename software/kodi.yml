@@ -10,14 +10,13 @@ tags:
   - Media Streaming - Multimedia Streaming
 source_code_url: https://github.com/xbmc/xbmc
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/kodi.webp
-stargazers_count: 21559
-updated_at: '2026-11-28'
+stargazers_count: 21606
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: 21.3-Omega
   published_at: '2025-10-31'
 commit_history:
-  2025-12: 209
   2026-01: 232
   2026-02: 321
   2026-03: 249
@@ -27,5 +26,6 @@ commit_history:
   2026-07: 336
   2026-08: 630
   2026-09: 652
-  2026-10: 1006
-  2026-11: 923
+  2026-10: 1014
+  2026-11: 1104
+  2026-12: 264

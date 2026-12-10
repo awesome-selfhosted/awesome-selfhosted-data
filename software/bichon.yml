@@ -10,12 +10,12 @@ platforms:
 tags:
   - Archiving and Digital Preservation (DP)
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/bichon.webp
-stargazers_count: 2112
-updated_at: '2026-11-28'
+stargazers_count: 2140
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: 2.4.4
-  published_at: '2026-11-23'
+  tag: 2.4.8
+  published_at: '2026-12-07'
 commit_history:
   2026-04: 28
   2026-05: 110
@@ -24,4 +24,5 @@ commit_history:
   2026-08: 34
   2026-09: 34
   2026-10: 74
-  2026-11: 94
+  2026-11: 113
+  2026-12: 38

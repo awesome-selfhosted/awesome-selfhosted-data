@@ -10,14 +10,13 @@ platforms:
 tags:
   - Recipe Management
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/vanilla-cookbook.webp
-stargazers_count: 157
-updated_at: '2026-11-23'
+stargazers_count: 159
+updated_at: '2026-12-01'
 archived: false
 current_release:
-  tag: v1.8.0
-  published_at: '2026-11-23'
+  tag: v1.10.0
+  published_at: '2026-12-01'
 commit_history:
-  2025-12: 83
   2026-01: 76
   2026-02: 100
   2026-03: 43
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 0
   2026-09: 3
   2026-10: 67
-  2026-11: 91
+  2026-11: 112
+  2026-12: 4

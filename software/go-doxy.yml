@@ -10,14 +10,13 @@ platforms:
 tags:
   - Web Servers
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/godoxy.webp
-stargazers_count: 4195
-updated_at: '2026-11-20'
+stargazers_count: 4202
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v0.34.1
-  published_at: '2026-11-24'
+  tag: v0.35.1
+  published_at: '2026-12-10'
 commit_history:
-  2025-12: 90
   2026-01: 181
   2026-02: 111
   2026-03: 9
@@ -29,3 +28,4 @@ commit_history:
   2026-09: 33
   2026-10: 82
   2026-11: 27
+  2026-12: 41

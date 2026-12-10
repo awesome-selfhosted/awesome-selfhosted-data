@@ -11,14 +11,13 @@ platforms:
 tags:
   - Internet of Things (IoT)
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/evcc.webp
-stargazers_count: 7664
-updated_at: '2026-11-28'
+stargazers_count: 7717
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: 0.320.0
   published_at: '2026-11-28'
 commit_history:
-  2025-12: 155
   2026-01: 213
   2026-02: 162
   2026-03: 180
@@ -29,4 +28,5 @@ commit_history:
   2026-08: 325
   2026-09: 272
   2026-10: 381
-  2026-11: 315
+  2026-11: 341
+  2026-12: 98

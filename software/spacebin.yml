@@ -1,7 +1,7 @@
-name: "Spacebin"
-website_url: "https://spaceb.in"
-source_code_url: "https://github.com/lukewhrit/spacebin"
-description: "Pastebin server with server-side syntax highlighting, a JavaScript-free interface, password-encrypted pastes, collections and optional user accounts."
+name: Spacebin
+website_url: https://spaceb.in
+source_code_url: https://github.com/lukewhrit/spacebin
+description: Pastebin server with server-side syntax highlighting, a JavaScript-free interface, password-encrypted pastes, collections and optional user accounts.
 licenses:
   - Apache-2.0
 platforms:
@@ -9,4 +9,14 @@ platforms:
   - Docker
 tags:
   - Pastebins
-demo_url: "https://spaceb.in"
+demo_url: https://spaceb.in
+stargazers_count: 167
+updated_at: '2026-11-18'
+archived: false
+current_release:
+  tag: v1.2.2
+  published_at: '2026-11-18'
+commit_history:
+  2026-10: 45
+  2026-11: 8
+  2026-12: 0

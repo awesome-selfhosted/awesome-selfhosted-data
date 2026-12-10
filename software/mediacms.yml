@@ -10,14 +10,13 @@ tags:
   - Media Streaming - Video Streaming
   - Content Management Systems (CMS)
 source_code_url: https://github.com/mediacms-io/mediacms
-stargazers_count: 5200
-updated_at: '2026-11-25'
+stargazers_count: 5209
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v9.7.0
-  published_at: '2026-11-25'
+  tag: v9.10.1
+  published_at: '2026-12-09'
 commit_history:
-  2025-12: 9
   2026-01: 2
   2026-02: 10
   2026-03: 0
@@ -29,3 +28,4 @@ commit_history:
   2026-09: 0
   2026-10: 23
   2026-11: 17
+  2026-12: 44

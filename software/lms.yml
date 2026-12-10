@@ -10,14 +10,13 @@ platforms:
 tags:
   - Media Streaming - Audio Streaming
 source_code_url: https://github.com/epoupon/lms
-stargazers_count: 1702
-updated_at: '2026-11-05'
+stargazers_count: 1706
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v3.82.0
-  published_at: '2026-11-05'
+  tag: v3.84.0
+  published_at: '2026-12-10'
 commit_history:
-  2025-12: 29
   2026-01: 11
   2026-02: 32
   2026-03: 15
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 39
   2026-09: 23
   2026-10: 15
-  2026-11: 17
+  2026-11: 106
+  2026-12: 36

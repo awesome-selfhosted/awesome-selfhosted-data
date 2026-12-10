@@ -10,15 +10,16 @@ tags:
   - Document Management
 demo_url: https://demo.snapotter.com
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/snapotter.webp
-stargazers_count: 3018
-updated_at: '2026-11-28'
+stargazers_count: 3086
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v2.3.0
-  published_at: '2026-11-03'
+  tag: v2.4.0
+  published_at: '2026-12-03'
 commit_history:
   2026-07: 250
   2026-08: 91
   2026-09: 252
   2026-10: 1283
-  2026-11: 533
+  2026-11: 556
+  2026-12: 346

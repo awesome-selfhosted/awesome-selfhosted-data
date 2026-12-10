@@ -10,14 +10,13 @@ platforms:
 tags:
   - Web Servers
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/zoraxy.webp
-stargazers_count: 5598
-updated_at: '2026-11-20'
+stargazers_count: 5610
+updated_at: '2026-12-03'
 archived: false
 current_release:
   tag: v3.3.5
   published_at: '2026-11-13'
 commit_history:
-  2025-12: 71
   2026-01: 65
   2026-02: 31
   2026-03: 31
@@ -27,5 +26,6 @@ commit_history:
   2026-07: 55
   2026-08: 31
   2026-09: 46
-  2026-10: 28
-  2026-11: 9
+  2026-10: 41
+  2026-11: 37
+  2026-12: 9

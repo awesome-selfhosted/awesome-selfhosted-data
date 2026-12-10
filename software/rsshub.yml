@@ -11,11 +11,10 @@ tags:
   - Feed Readers
 demo_url: https://rsshub.app
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/rsshub.webp
-stargazers_count: 47433
-updated_at: '2026-11-28'
+stargazers_count: 47637
+updated_at: '2026-12-10'
 archived: false
 commit_history:
-  2025-12: 168
   2026-01: 186
   2026-02: 199
   2026-03: 253
@@ -26,7 +25,8 @@ commit_history:
   2026-08: 199
   2026-09: 318
   2026-10: 2324
-  2026-11: 597
+  2026-11: 636
+  2026-12: 103
 current_release:
-  tag: v2026.11.28-8777.gf9b4010
-  published_at: '2026-11-28'
+  tag: v2026.12.10-8833.gd9fed43
+  published_at: '2026-12-10'

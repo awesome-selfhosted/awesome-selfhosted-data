@@ -11,16 +11,17 @@ tags:
   - Task Management & To-do Lists
   - Calendar & Contacts
 related_software_url: https://github.com/glance-apps/glance-vault
-stargazers_count: 192
-updated_at: '2026-11-28'
+stargazers_count: 204
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v5.16.0
-  published_at: '2026-11-24'
+  tag: v5.19.0
+  published_at: '2026-12-08'
 commit_history:
   2026-06: 475
   2026-07: 520
   2026-08: 517
   2026-09: 942
   2026-10: 825
-  2026-11: 405
+  2026-11: 425
+  2026-12: 172

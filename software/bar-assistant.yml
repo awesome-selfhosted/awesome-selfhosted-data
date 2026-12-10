@@ -11,14 +11,13 @@ tags:
 source_code_url: https://github.com/karlomikus/bar-assistant
 demo_url: https://demo.barassistant.app/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/bar-assistant.webp
-stargazers_count: 1120
-updated_at: '2026-11-25'
+stargazers_count: 1125
+updated_at: '2026-12-07'
 archived: false
 current_release:
-  tag: v6.13.1
-  published_at: '2026-11-26'
+  tag: v6.16.0
+  published_at: '2026-12-05'
 commit_history:
-  2025-12: 27
   2026-01: 41
   2026-02: 3
   2026-03: 12
@@ -28,5 +27,6 @@ commit_history:
   2026-07: 23
   2026-08: 61
   2026-09: 25
-  2026-10: 38
-  2026-11: 39
+  2026-10: 41
+  2026-11: 53
+  2026-12: 32

@@ -8,14 +8,13 @@ platforms:
 tags:
   - Games
 source_code_url: https://github.com/lichess-org/lila
-stargazers_count: 19037
-updated_at: '2026-11-28'
+stargazers_count: 19110
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: v1.1.0
   published_at: '2017-08-31'
 commit_history:
-  2025-12: 706
   2026-01: 869
   2026-02: 1145
   2026-03: 713
@@ -26,4 +25,5 @@ commit_history:
   2026-08: 942
   2026-09: 1159
   2026-10: 1198
-  2026-11: 784
+  2026-11: 879
+  2026-12: 165

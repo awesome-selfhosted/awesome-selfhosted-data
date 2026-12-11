@@ -1,0 +1,12 @@
+name: Foldergram
+website_url: https://foldergram.app/
+description: Folder-based photo and video gallery with an Instagram-style feed, Reels, and optional read-only Immich integration.
+licenses:
+  - AGPL-3.0
+platforms:
+  - Docker
+  - Nodejs
+tags:
+  - Photo Galleries
+source_code_url: https://github.com/foldergram/foldergram
+demo_url: https://demo.foldergram.app/

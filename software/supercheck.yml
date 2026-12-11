@@ -1,0 +1,12 @@
+name: Supercheck
+website_url: https://supercheck.io
+source_code_url: https://github.com/supercheck-io/supercheck
+description: Run Playwright browser tests, k6 load tests and uptime monitors from one dashboard, with alerts, incidents and public status pages.
+licenses:
+  - AGPL-3.0
+platforms:
+  - Docker
+  - K8S
+tags:
+  - Monitoring & Status Pages
+  - Software Development - Testing

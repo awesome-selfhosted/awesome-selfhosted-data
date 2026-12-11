@@ -9,12 +9,12 @@ platforms:
   - Docker
 tags:
   - Software Development - Low Code
-stargazers_count: 162793
-updated_at: '2026-12-10'
+stargazers_count: 162836
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: 1.20.0
-  published_at: '2026-11-18'
+  tag: 1.21.0
+  published_at: '2026-12-11'
 commit_history:
   2026-01: 355
   2026-02: 271
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 782
   2026-10: 919
   2026-11: 1014
-  2026-12: 441
+  2026-12: 477

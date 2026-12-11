@@ -9,12 +9,12 @@ tags:
   - Communication - Custom Communication Systems
 source_code_url: https://github.com/simplex-chat/simplex-chat
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/simplex-chat.webp
-stargazers_count: 19880
-updated_at: '2026-12-10'
+stargazers_count: 19881
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v7.1.5
-  published_at: '2026-11-25'
+  tag: v7.1.7
+  published_at: '2026-12-07'
 commit_history:
   2026-01: 6
   2026-02: 16
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 146
   2026-10: 203
   2026-11: 290
-  2026-12: 53
+  2026-12: 54

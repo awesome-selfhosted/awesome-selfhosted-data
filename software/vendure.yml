@@ -10,11 +10,11 @@ tags:
 source_code_url: https://github.com/vendurehq/vendure
 demo_url: https://demo.vendure.io
 stargazers_count: 8647
-updated_at: '2026-12-10'
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v3.8.2
-  published_at: '2026-11-12'
+  tag: v3.8.3
+  published_at: '2026-12-11'
 commit_history:
   2026-01: 78
   2026-02: 94
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 297
   2026-10: 279
   2026-11: 129
-  2026-12: 35
+  2026-12: 39

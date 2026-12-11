@@ -1,0 +1,31 @@
+name: Nightingale
+website_url: https://nightingale.cafe/
+description: Machine learning powered karaoke app with synchronized lyrics, pitch scoring, and self-hosted web mode.
+licenses:
+  - GPL-3.0
+platforms:
+  - Docker
+  - Rust
+tags:
+  - Media Streaming - Audio Streaming
+source_code_url: https://github.com/rzru/nightingale
+icon_url: https://raw.githubusercontent.com/rzru/nightingale/master/client/src/assets/images/logo_square.png
+stargazers_count: 1585
+updated_at: '2026-12-08'
+archived: false
+current_release:
+  tag: 1.5.0
+  published_at: '2026-12-08'
+commit_history:
+  2026-01: 0
+  2026-02: 0
+  2026-03: 72
+  2026-04: 13
+  2026-05: 73
+  2026-06: 5
+  2026-07: 27
+  2026-08: 68
+  2026-09: 21
+  2026-10: 66
+  2026-11: 64
+  2026-12: 11

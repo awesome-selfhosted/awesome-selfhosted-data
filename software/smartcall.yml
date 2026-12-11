@@ -1,0 +1,14 @@
+name: SmartCall
+website_url: https://qidiangk.com
+description: AI call center system with SIP/Asterisk telephony, LiveKit real-time voice, streaming speech-to-text, LLM and text-to-speech, visual IVR, outbound campaigns and human transfer.
+licenses:
+  - Apache-2.0
+platforms:
+  - Java
+  - Python
+  - Docker
+tags:
+  - Communication - SIP
+  - Generative AI
+source_code_url: https://github.com/g-mr/SmartCall
+demo_url: https://smartcall.qidiangk.com

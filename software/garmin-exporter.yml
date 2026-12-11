@@ -1,0 +1,14 @@
+name: "Garmin Exporter"
+website_url: "https://github.com/barnes-c/garmin_exporter"
+source_code_url: "https://github.com/barnes-c/garmin_exporter"
+description: "Export Garmin health and fitness data, collect metrics with Prometheus, and visualize activity trends over time using Grafana dashboards."
+licenses:
+  - Apache-2.0
+platforms:
+  - Go
+  - Docker
+tags:
+  - Health and Fitness
+  - Analytics
+depends_3rdparty: true
+icon_url: "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/garmin.webp"

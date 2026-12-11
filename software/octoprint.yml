@@ -10,14 +10,13 @@ tags:
   - Manufacturing
 source_code_url: https://github.com/OctoPrint/OctoPrint
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/octoprint.webp
-stargazers_count: 9218
-updated_at: '2026-11-19'
+stargazers_count: 9259
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: 2.0.1
-  published_at: '2026-11-18'
+  tag: 2.0.3
+  published_at: '2026-12-08'
 commit_history:
-  2025-12: 17
   2026-01: 50
   2026-02: 96
   2026-03: 119
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 26
   2026-09: 24
   2026-10: 107
-  2026-11: 47
+  2026-11: 71
+  2026-12: 43

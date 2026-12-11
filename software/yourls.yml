@@ -9,14 +9,13 @@ tags:
   - URL Shorteners
 source_code_url: https://github.com/YOURLS/YOURLS
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/yourls.webp
-stargazers_count: 12314
-updated_at: '2026-11-19'
+stargazers_count: 12327
+updated_at: '2026-12-06'
 archived: false
 current_release:
   tag: 1.10.6
   published_at: '2026-08-30'
 commit_history:
-  2025-12: 15
   2026-01: 11
   2026-02: 7
   2026-03: 12
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 14
   2026-09: 6
   2026-10: 9
-  2026-11: 10
+  2026-11: 12
+  2026-12: 10

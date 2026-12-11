@@ -10,14 +10,13 @@ tags:
 source_code_url: https://github.com/babybuddy/babybuddy
 demo_url: https://github.com/babybuddy/babybuddy#-demo
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/babybuddy.webp
-stargazers_count: 2951
-updated_at: '2026-11-14'
+stargazers_count: 2964
+updated_at: '2026-12-08'
 archived: false
 current_release:
   tag: v2.11.0
   published_at: '2026-09-19'
 commit_history:
-  2025-12: 0
   2026-01: 0
   2026-02: 1
   2026-03: 3
@@ -29,3 +28,4 @@ commit_history:
   2026-09: 69
   2026-10: 10
   2026-11: 11
+  2026-12: 1

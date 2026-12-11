@@ -10,14 +10,13 @@ platforms:
   - Docker
 tags:
   - Booking and Scheduling
-stargazers_count: 850
-updated_at: '2026-11-22'
+stargazers_count: 866
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v7.2.0
-  published_at: '2026-11-03'
+  tag: v8.0.0
+  published_at: '2026-12-03'
 commit_history:
-  2025-12: 25
   2026-01: 7
   2026-02: 146
   2026-03: 123
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 28
   2026-09: 34
   2026-10: 86
-  2026-11: 206
+  2026-11: 246
+  2026-12: 110

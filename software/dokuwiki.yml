@@ -9,14 +9,13 @@ tags:
   - Wikis
 source_code_url: https://github.com/dokuwiki/dokuwiki
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dokuwiki.webp
-stargazers_count: 4745
-updated_at: '2026-11-11'
+stargazers_count: 4760
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: release-2026-07-14c
-  published_at: '2026-09-02'
+  tag: release-2026-07-14d
+  published_at: '2026-12-08'
 commit_history:
-  2025-12: 14
   2026-01: 1
   2026-02: 2
   2026-03: 50
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 31
   2026-09: 21
   2026-10: 6
-  2026-11: 22
+  2026-11: 52
+  2026-12: 1

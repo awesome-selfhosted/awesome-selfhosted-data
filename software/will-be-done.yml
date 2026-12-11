@@ -11,12 +11,12 @@ tags:
   - Task Management & To-do Lists
 demo_url: https://demo.will-be-done.app/
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/will-be-done.webp
-stargazers_count: 216
-updated_at: '2026-11-21'
+stargazers_count: 230
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v0.15.0
-  published_at: '2026-11-10'
+  tag: v0.17.0
+  published_at: '2026-12-09'
 commit_history:
   2026-05: 40
   2026-06: 173
@@ -24,4 +24,5 @@ commit_history:
   2026-08: 108
   2026-09: 5
   2026-10: 125
-  2026-11: 208
+  2026-11: 226
+  2026-12: 133

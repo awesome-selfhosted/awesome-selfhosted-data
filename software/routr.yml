@@ -9,14 +9,13 @@ platforms:
 tags:
   - Communication - SIP
 source_code_url: https://github.com/fonoster/routr
-stargazers_count: 1740
-updated_at: '2026-11-21'
+stargazers_count: 1746
+updated_at: '2026-12-07'
 archived: false
 current_release:
   tag: v3.1.2
   published_at: '2026-11-19'
 commit_history:
-  2025-12: 29
   2026-01: 0
   2026-02: 0
   2026-03: 3
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 3
   2026-09: 19
   2026-10: 372
-  2026-11: 476
+  2026-11: 478
+  2026-12: 1

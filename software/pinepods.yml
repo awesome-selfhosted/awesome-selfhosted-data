@@ -10,14 +10,13 @@ tags:
   - Media Streaming - Audio Streaming
 demo_url: https://try.pinepods.online
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/pinepods.webp
-stargazers_count: 1078
-updated_at: '2026-11-23'
+stargazers_count: 1133
+updated_at: '2026-12-06'
 archived: false
 current_release:
   tag: 0.9.2
   published_at: '2026-11-04'
 commit_history:
-  2025-12: 6
   2026-01: 0
   2026-02: 3
   2026-03: 5
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 7
   2026-09: 9
   2026-10: 202
-  2026-11: 102
+  2026-11: 178
+  2026-12: 21

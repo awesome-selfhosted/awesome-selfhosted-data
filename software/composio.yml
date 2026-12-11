@@ -9,14 +9,13 @@ platforms:
 tags:
   - Software Development - API Management
 depends_3rdparty: true
-stargazers_count: 31238
-updated_at: '2026-11-22'
+stargazers_count: 31549
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: '@composio/cli@0.6.3'
-  published_at: '2026-11-20'
+  tag: '@composio/cli@0.6.6'
+  published_at: '2026-12-08'
 commit_history:
-  2025-12: 247
   2026-01: 668
   2026-02: 790
   2026-03: 621
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 502
   2026-09: 492
   2026-10: 434
-  2026-11: 311
+  2026-11: 492
+  2026-12: 168

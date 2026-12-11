@@ -11,14 +11,13 @@ platforms:
 tags:
   - Web Servers
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/caddy.webp
-stargazers_count: 79416
-updated_at: '2026-11-19'
+stargazers_count: 80196
+updated_at: '2026-12-02'
 archived: false
 current_release:
   tag: v2.11.9
   published_at: '2026-11-05'
 commit_history:
-  2025-12: 19
   2026-01: 16
   2026-02: 53
   2026-03: 36
@@ -29,4 +28,5 @@ commit_history:
   2026-08: 29
   2026-09: 44
   2026-10: 88
-  2026-11: 95
+  2026-11: 96
+  2026-12: 1

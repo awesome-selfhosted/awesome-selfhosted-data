@@ -10,14 +10,13 @@ tags:
 source_code_url: https://github.com/bludit/bludit
 depends_3rdparty: true
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/bludit.webp
-stargazers_count: 1477
-updated_at: '2026-11-22'
+stargazers_count: 1482
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: 3.22.0
   published_at: '2026-05-11'
 commit_history:
-  2025-12: 0
   2026-01: 0
   2026-02: 70
   2026-03: 56
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 7
   2026-09: 4
   2026-10: 63
-  2026-11: 157
+  2026-11: 185
+  2026-12: 39

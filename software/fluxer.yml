@@ -1,5 +1,5 @@
 name: Fluxer
-website_url: https://fluxer.app
+website_url: https://fluxer.com
 source_code_url: https://github.com/fluxerapp/fluxer
 description: Instant messaging and VoIP platform built for friends, groups, and communities (alternative to Discord).
 licenses:
@@ -8,18 +8,19 @@ platforms:
   - Docker
 tags:
   - Communication - Custom Communication Systems
-demo_url: https://fluxer.app
+demo_url: https://fluxer.com
 related_software_url: https://github.com/awesome-fluxer/awesome-fluxer
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/fluxer.webp
-stargazers_count: 10958
-updated_at: '2026-11-23'
+stargazers_count: 11565
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: fluxer-release@2026.1123.15517
-  published_at: '2026-11-23'
+  tag: fluxer-release@2026.1211.21323
+  published_at: '2026-12-11'
 commit_history:
   2026-07: 59
   2026-08: 692
   2026-09: 587
   2026-10: 1553
-  2026-11: 493
+  2026-11: 743
+  2026-12: 289

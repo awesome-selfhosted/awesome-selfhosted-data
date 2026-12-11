@@ -9,12 +9,12 @@ platforms:
   - Docker
 tags:
   - Remote Access
-stargazers_count: 37
-updated_at: '2026-11-02'
+stargazers_count: 39
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: v1.9.3
-  published_at: '2026-11-02'
+  tag: v1.10.0
+  published_at: '2026-12-08'
 commit_history:
   2026-03: 71
   2026-04: 47
@@ -24,4 +24,5 @@ commit_history:
   2026-08: 2
   2026-09: 18
   2026-10: 2
-  2026-11: 7
+  2026-11: 9
+  2026-12: 34

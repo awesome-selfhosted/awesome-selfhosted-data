@@ -8,14 +8,13 @@ platforms:
 tags:
   - Feed Readers
 source_code_url: https://github.com/fossar/selfoss
-stargazers_count: 2478
-updated_at: '2026-11-22'
+stargazers_count: 2483
+updated_at: '2026-12-06'
 archived: false
 current_release:
   tag: '2.19'
   published_at: '2022-10-12'
 commit_history:
-  2025-12: 105
   2026-01: 1
   2026-02: 1
   2026-03: 5
@@ -27,3 +26,4 @@ commit_history:
   2026-09: 29
   2026-10: 23
   2026-11: 8
+  2026-12: 5

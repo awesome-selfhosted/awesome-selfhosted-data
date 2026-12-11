@@ -9,14 +9,13 @@ tags:
   - Conference Management
 source_code_url: https://github.com/indico/indico
 demo_url: https://sandbox.getindico.io/
-stargazers_count: 2134
-updated_at: '2026-11-20'
+stargazers_count: 2139
+updated_at: '2026-12-09'
 archived: false
 current_release:
   tag: v3.3.14
   published_at: '2026-10-13'
 commit_history:
-  2025-12: 41
   2026-01: 44
   2026-02: 74
   2026-03: 49
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 58
   2026-09: 22
   2026-10: 50
-  2026-11: 25
+  2026-11: 51
+  2026-12: 14

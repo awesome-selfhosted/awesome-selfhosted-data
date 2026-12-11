@@ -9,14 +9,13 @@ tags:
   - Automation
 source_code_url: https://github.com/OliveTin/OliveTin
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/olivetin.webp
-stargazers_count: 3892
-updated_at: '2026-11-13'
+stargazers_count: 3916
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: 3000.22.0
-  published_at: '2026-11-13'
+  tag: 3000.24.1
+  published_at: '2026-12-10'
 commit_history:
-  2025-12: 48
   2026-01: 79
   2026-02: 76
   2026-03: 58
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 21
   2026-09: 62
   2026-10: 32
-  2026-11: 49
+  2026-11: 170
+  2026-12: 102

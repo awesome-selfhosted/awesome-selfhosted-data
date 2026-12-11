@@ -10,14 +10,13 @@ tags:
   - Network Utilities
 source_code_url: https://github.com/seriousm4x/UpSnap
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/upsnap.webp
-stargazers_count: 6448
-updated_at: '2026-11-06'
+stargazers_count: 6501
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: 5.7.3
-  published_at: '2026-11-06'
+  tag: 5.7.5
+  published_at: '2026-12-09'
 commit_history:
-  2025-12: 42
   2026-01: 45
   2026-02: 52
   2026-03: 54
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 6
   2026-09: 14
   2026-10: 2
-  2026-11: 2
+  2026-11: 3
+  2026-12: 5

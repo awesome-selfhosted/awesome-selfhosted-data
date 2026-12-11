@@ -12,14 +12,13 @@ platforms:
 tags:
   - Communication - Custom Communication Systems
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/globaleaks.webp
-stargazers_count: 1529
-updated_at: '2026-11-20'
+stargazers_count: 1535
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: v5.0.101
   published_at: '2026-10-28'
 commit_history:
-  2025-12: 33
   2026-01: 23
   2026-02: 63
   2026-03: 25
@@ -30,4 +29,5 @@ commit_history:
   2026-08: 54
   2026-09: 32
   2026-10: 28
-  2026-11: 42
+  2026-11: 43
+  2026-12: 6

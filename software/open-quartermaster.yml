@@ -9,14 +9,13 @@ platforms:
   - Docker
 tags:
   - Inventory Management
-stargazers_count: 79
-updated_at: '2026-11-22'
+stargazers_count: 84
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: core-base+station-1.22.0
-  published_at: '2026-11-12'
+  tag: core-base+station-1.22.1
+  published_at: '2026-12-08'
 commit_history:
-  2025-12: 98
   2026-01: 168
   2026-02: 219
   2026-03: 201
@@ -26,5 +25,6 @@ commit_history:
   2026-07: 73
   2026-08: 154
   2026-09: 199
-  2026-10: 142
-  2026-11: 42
+  2026-10: 143
+  2026-11: 105
+  2026-12: 61

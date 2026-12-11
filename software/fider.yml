@@ -10,14 +10,13 @@ tags:
 source_code_url: https://github.com/getfider/fider
 demo_url: https://demo.fider.io
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/fider.webp
-stargazers_count: 4632
-updated_at: '2026-11-18'
+stargazers_count: 4676
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v0.40.0
-  published_at: '2026-11-15'
+  tag: v0.42.0
+  published_at: '2026-12-02'
 commit_history:
-  2025-12: 62
   2026-01: 39
   2026-02: 11
   2026-03: 26
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 1
   2026-09: 61
   2026-10: 89
-  2026-11: 70
+  2026-11: 94
+  2026-12: 42

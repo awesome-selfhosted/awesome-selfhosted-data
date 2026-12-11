@@ -9,14 +9,13 @@ platforms:
 tags:
   - Money, Budgeting & Management
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/vouchervault.webp
-stargazers_count: 516
+stargazers_count: 518
 updated_at: '2026-11-19'
 archived: false
 current_release:
   tag: v1.32.0
   published_at: '2026-11-19'
 commit_history:
-  2025-12: 2
   2026-01: 21
   2026-02: 32
   2026-03: 9
@@ -28,3 +27,4 @@ commit_history:
   2026-09: 0
   2026-10: 7
   2026-11: 12
+  2026-12: 0

@@ -8,15 +8,16 @@ platforms:
   - Docker
 tags:
   - Software Development - Feature Toggle
-stargazers_count: 52
-updated_at: '2026-11-03'
+stargazers_count: 53
+updated_at: '2026-12-01'
 archived: false
 current_release:
-  tag: 4.1.0
-  published_at: '2026-09-28'
+  tag: 4.1.1
+  published_at: '2026-11-30'
 commit_history:
   2026-07: 199
   2026-08: 137
   2026-09: 89
   2026-10: 0
-  2026-11: 2
+  2026-11: 9
+  2026-12: 14

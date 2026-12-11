@@ -1,0 +1,22 @@
+name: SlopTotal
+website_url: https://sloptotal.com
+description: Detect AI-generated text by running 23 open detectors on your own hardware and showing every engine's score.
+licenses:
+  - MIT
+platforms:
+  - Python
+  - Docker
+tags:
+  - Generative Artificial Intelligence (GenAI)
+source_code_url: https://github.com/pablocaeg/sloptotal
+demo_url: https://sloptotal.com
+stargazers_count: 215
+updated_at: '2026-12-08'
+archived: false
+current_release:
+  tag: v1.4.0
+  published_at: '2026-12-08'
+commit_history:
+  2026-10: 76
+  2026-11: 24
+  2026-12: 4

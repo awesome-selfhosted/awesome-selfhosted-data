@@ -9,14 +9,13 @@ platforms:
 tags:
   - Software Development - API Management
 source_code_url: https://github.com/erudika/para
-stargazers_count: 575
-updated_at: '2026-11-20'
+stargazers_count: 576
+updated_at: '2026-12-06'
 archived: false
 current_release:
   tag: 1.57.1
   published_at: '2026-11-20'
 commit_history:
-  2025-12: 15
   2026-01: 28
   2026-02: 15
   2026-03: 15
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 16
   2026-09: 14
   2026-10: 18
-  2026-11: 22
+  2026-11: 23
+  2026-12: 22

@@ -12,14 +12,13 @@ tags:
   - Password Managers
 source_code_url: https://github.com/passbolt/passbolt_api
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/passbolt.webp
-stargazers_count: 6241
-updated_at: '2026-11-12'
+stargazers_count: 6273
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v5.18.0
-  published_at: '2026-11-12'
+  tag: v5.19.0
+  published_at: '2026-12-10'
 commit_history:
-  2025-12: 87
   2026-01: 45
   2026-02: 59
   2026-03: 209
@@ -30,4 +29,5 @@ commit_history:
   2026-08: 184
   2026-09: 276
   2026-10: 132
-  2026-11: 53
+  2026-11: 149
+  2026-12: 70

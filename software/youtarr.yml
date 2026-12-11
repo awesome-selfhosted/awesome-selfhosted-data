@@ -10,12 +10,12 @@ tags:
   - Media Management
 depends_3rdparty: true
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/youtarr.webp
-stargazers_count: 1835
-updated_at: '2026-11-22'
+stargazers_count: 1884
+updated_at: '2026-11-30'
 archived: false
 current_release:
-  tag: v1.95.0
-  published_at: '2026-11-22'
+  tag: v1.97.2
+  published_at: '2026-11-30'
 commit_history:
   2026-03: 57
   2026-04: 311
@@ -23,6 +23,7 @@ commit_history:
   2026-06: 80
   2026-07: 117
   2026-08: 53
-  2026-09: 227
-  2026-10: 117
-  2026-11: 135
+  2026-09: 287
+  2026-10: 132
+  2026-11: 242
+  2026-12: 0

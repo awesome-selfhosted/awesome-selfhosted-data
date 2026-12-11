@@ -9,14 +9,15 @@ platforms:
 tags:
   - Health and Fitness
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/sparkyfitness.webp
-stargazers_count: 6854
-updated_at: '2026-11-23'
+stargazers_count: 7055
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v1.12.1
-  published_at: '2026-11-10'
+  tag: v1.13.2
+  published_at: '2026-11-30'
 commit_history:
   2026-08: 1126
   2026-09: 1056
   2026-10: 2363
-  2026-11: 423
+  2026-11: 595
+  2026-12: 236

@@ -11,14 +11,13 @@ tags:
 demo_url: https://langfuse.com/docs/demo
 related_software_url: https://langfuse.com/docs/integrations/overview
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/langfuse.webp
-stargazers_count: 37734
-updated_at: '2026-11-22'
+stargazers_count: 38498
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v4.83.0
-  published_at: '2026-11-19'
+  tag: v4.97.0
+  published_at: '2026-12-10'
 commit_history:
-  2025-12: 247
   2026-01: 179
   2026-02: 222
   2026-03: 256
@@ -29,4 +28,5 @@ commit_history:
   2026-08: 643
   2026-09: 748
   2026-10: 878
-  2026-11: 739
+  2026-11: 1122
+  2026-12: 485

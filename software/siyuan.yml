@@ -10,14 +10,13 @@ platforms:
 tags:
   - Knowledge Management Tools
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/siyuan.webp
-stargazers_count: 47344
-updated_at: '2026-11-19'
+stargazers_count: 47649
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v3.8.11
-  published_at: '2026-11-19'
+  tag: v3.9.0
+  published_at: '2026-12-10'
 commit_history:
-  2025-12: 443
   2026-01: 390
   2026-02: 339
   2026-03: 438
@@ -27,5 +26,6 @@ commit_history:
   2026-07: 1766
   2026-08: 1409
   2026-09: 1898
-  2026-10: 1815
-  2026-11: 898
+  2026-10: 1825
+  2026-11: 1391
+  2026-12: 331

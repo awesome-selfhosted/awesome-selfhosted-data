@@ -11,14 +11,13 @@ tags:
   - Software Development - Localization
 source_code_url: https://github.com/WeblateOrg/weblate
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/weblate.webp
-stargazers_count: 6177
-updated_at: '2026-11-22'
+stargazers_count: 6206
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: weblate-2026.11.2
-  published_at: '2026-11-12'
+  tag: weblate-2026.12.1
+  published_at: '2026-12-04'
 commit_history:
-  2025-12: 757
   2026-01: 584
   2026-02: 713
   2026-03: 841
@@ -29,4 +28,5 @@ commit_history:
   2026-08: 1042
   2026-09: 1397
   2026-10: 1487
-  2026-11: 1373
+  2026-11: 1910
+  2026-12: 679

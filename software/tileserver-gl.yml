@@ -9,14 +9,13 @@ platforms:
 tags:
   - Maps and Global Positioning System (GPS)
 source_code_url: https://github.com/maptiler/tileserver-gl
-stargazers_count: 2924
-updated_at: '2026-11-01'
+stargazers_count: 2931
+updated_at: '2026-12-05'
 archived: false
 current_release:
   tag: v5.7.0
   published_at: '2026-10-23'
 commit_history:
-  2025-12: 67
   2026-01: 48
   2026-02: 58
   2026-03: 68
@@ -28,3 +27,4 @@ commit_history:
   2026-09: 10
   2026-10: 10
   2026-11: 2
+  2026-12: 2

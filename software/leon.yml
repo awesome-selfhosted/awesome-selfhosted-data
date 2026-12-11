@@ -8,14 +8,13 @@ platforms:
 tags:
   - Automation
 source_code_url: https://github.com/leon-ai/leon
-stargazers_count: 17705
-updated_at: '2026-11-22'
+stargazers_count: 17775
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: tcp-server_v2.0.0
   published_at: '2026-02-19'
 commit_history:
-  2025-12: 5
   2026-01: 25
   2026-02: 109
   2026-03: 196
@@ -26,4 +25,5 @@ commit_history:
   2026-08: 104
   2026-09: 52
   2026-10: 465
-  2026-11: 609
+  2026-11: 799
+  2026-12: 103

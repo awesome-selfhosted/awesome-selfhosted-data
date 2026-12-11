@@ -9,14 +9,13 @@ platforms:
   - Docker
 tags:
   - Communication - Social Networks and Forums
-stargazers_count: 2368
-updated_at: '2026-11-22'
+stargazers_count: 2383
+updated_at: '2026-12-07'
 archived: false
 current_release:
   tag: v2.10.1
   published_at: '2026-10-25'
 commit_history:
-  2025-12: 0
   2026-01: 0
   2026-02: 0
   2026-03: 0
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 0
   2026-09: 0
   2026-10: 20
-  2026-11: 59
+  2026-11: 52
+  2026-12: 3

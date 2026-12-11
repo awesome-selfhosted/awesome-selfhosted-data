@@ -10,8 +10,8 @@ tags:
   - Task Management & To-do Lists
   - Time Tracking
 demo_url: https://pwa.openhabittracker.net
-stargazers_count: 311
-updated_at: '2026-11-27'
+stargazers_count: 313
+updated_at: '2026-12-11'
 archived: false
 commit_history:
   2026-01: 0
@@ -24,7 +24,8 @@ commit_history:
   2026-08: 82
   2026-09: 60
   2026-10: 3
-  2026-11: 118
+  2026-11: 142
+  2026-12: 21
 current_release:
-  tag: 1.2.6
-  published_at: '2026-11-23'
+  tag: 1.2.7
+  published_at: '2026-12-10'

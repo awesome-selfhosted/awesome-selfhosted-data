@@ -8,14 +8,13 @@ platforms:
 tags:
   - Content Management Systems (CMS)
 source_code_url: https://github.com/wagtail/wagtail
-stargazers_count: 20676
-updated_at: '2026-11-27'
+stargazers_count: 20734
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v8.1
-  published_at: '2026-11-02'
+  tag: v8.1.1
+  published_at: '2026-12-07'
 commit_history:
-  2025-12: 69
   2026-01: 118
   2026-02: 105
   2026-03: 88
@@ -27,3 +26,4 @@ commit_history:
   2026-09: 47
   2026-10: 147
   2026-11: 79
+  2026-12: 27

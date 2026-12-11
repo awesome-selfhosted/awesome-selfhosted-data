@@ -11,14 +11,13 @@ tags:
   - Task Management & To-do Lists
 demo_url: https://app.donetick.com/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/donetick.webp
-stargazers_count: 2788
-updated_at: '2026-11-28'
+stargazers_count: 2816
+updated_at: '2026-12-02'
 archived: false
 current_release:
-  tag: v0.1.89
-  published_at: '2026-11-23'
+  tag: v0.1.91
+  published_at: '2026-12-02'
 commit_history:
-  2025-12: 1
   2026-01: 36
   2026-02: 57
   2026-03: 19
@@ -29,4 +28,5 @@ commit_history:
   2026-08: 19
   2026-09: 32
   2026-10: 90
-  2026-11: 64
+  2026-11: 67
+  2026-12: 6

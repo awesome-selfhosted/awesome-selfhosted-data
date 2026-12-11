@@ -9,14 +9,13 @@ tags:
   - Photo Galleries
 source_code_url: https://github.com/Piwigo/Piwigo
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/piwigo.webp
-stargazers_count: 3891
-updated_at: '2026-11-27'
+stargazers_count: 3894
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: 16.5.0
   published_at: '2026-11-09'
 commit_history:
-  2025-12: 15
   2026-01: 12
   2026-02: 13
   2026-03: 7
@@ -28,3 +27,4 @@ commit_history:
   2026-09: 2
   2026-10: 8
   2026-11: 36
+  2026-12: 22

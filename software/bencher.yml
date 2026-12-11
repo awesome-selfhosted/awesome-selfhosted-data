@@ -9,14 +9,13 @@ platforms:
 tags:
   - Software Development - Testing
 source_code_url: https://github.com/bencherdev/bencher
-stargazers_count: 936
-updated_at: '2026-11-28'
+stargazers_count: 943
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v0.6.17
-  published_at: '2026-11-14'
+  tag: v0.6.19
+  published_at: '2026-11-30'
 commit_history:
-  2025-12: 75
   2026-01: 98
   2026-02: 32
   2026-03: 62
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 86
   2026-09: 44
   2026-10: 284
-  2026-11: 82
+  2026-11: 147
+  2026-12: 11

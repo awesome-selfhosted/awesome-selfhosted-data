@@ -9,14 +9,13 @@ tags:
   - Communication - Email - Complete Solutions
 source_code_url: https://github.com/docker-mailserver/docker-mailserver
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/docker-mailserver.webp
-stargazers_count: 19785
-updated_at: '2026-11-26'
+stargazers_count: 19804
+updated_at: '2026-12-07'
 archived: false
 current_release:
   tag: v17.0.0
   published_at: '2026-11-05'
 commit_history:
-  2025-12: 8
   2026-01: 5
   2026-02: 5
   2026-03: 11
@@ -28,3 +27,4 @@ commit_history:
   2026-09: 26
   2026-10: 14
   2026-11: 32
+  2026-12: 6

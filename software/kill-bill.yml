@@ -9,14 +9,13 @@ platforms:
 tags:
   - Money, Budgeting & Management
 source_code_url: https://github.com/killbill/killbill
-stargazers_count: 5873
-updated_at: '2026-11-26'
+stargazers_count: 5888
+updated_at: '2026-12-07'
 archived: false
 current_release:
   tag: killbill-0.25.7
   published_at: '2026-11-23'
 commit_history:
-  2025-12: 0
   2026-01: 0
   2026-02: 0
   2026-03: 2
@@ -28,3 +27,4 @@ commit_history:
   2026-09: 15
   2026-10: 23
   2026-11: 17
+  2026-12: 5

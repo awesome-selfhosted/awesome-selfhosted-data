@@ -10,14 +10,13 @@ platforms:
   - Go
 tags:
   - Software Development - Feature Toggle
-stargazers_count: 4954
-updated_at: '2026-11-27'
+stargazers_count: 4962
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: v2.14.2
   published_at: '2026-11-18'
 commit_history:
-  2025-12: 48
   2026-01: 43
   2026-02: 68
   2026-03: 86
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 39
   2026-09: 83
   2026-10: 65
-  2026-11: 29
+  2026-11: 30
+  2026-12: 20

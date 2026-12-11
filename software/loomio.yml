@@ -8,14 +8,13 @@ platforms:
 tags:
   - Communication - Social Networks and Forums
 source_code_url: https://github.com/loomio/loomio
-stargazers_count: 2636
-updated_at: '2026-11-27'
+stargazers_count: 2639
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v3.17.0
-  published_at: '2026-11-19'
+  tag: v3.19.1
+  published_at: '2026-12-10'
 commit_history:
-  2025-12: 66
   2026-01: 119
   2026-02: 131
   2026-03: 100
@@ -26,4 +25,5 @@ commit_history:
   2026-08: 371
   2026-09: 598
   2026-10: 451
-  2026-11: 449
+  2026-11: 476
+  2026-12: 58

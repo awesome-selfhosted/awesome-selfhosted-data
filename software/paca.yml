@@ -9,15 +9,16 @@ platforms:
   - K8S
 tags:
   - Software Development - Project Management
-stargazers_count: 2112
-updated_at: '2026-11-28'
+stargazers_count: 2181
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v0.22.1
-  published_at: '2026-11-27'
+  tag: v0.22.3
+  published_at: '2026-12-07'
 commit_history:
   2026-07: 264
   2026-08: 314
   2026-09: 237
   2026-10: 313
-  2026-11: 592
+  2026-11: 603
+  2026-12: 201

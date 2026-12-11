@@ -13,14 +13,13 @@ source_code_url: https://github.com/jellyfin/jellyfin
 demo_url: https://demo.jellyfin.org/stable
 related_software_url: https://github.com/awesome-jellyfin/awesome-jellyfin
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/jellyfin.webp
-stargazers_count: 59848
-updated_at: '2026-11-26'
+stargazers_count: 60388
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: v12.4
   published_at: '2026-10-26'
 commit_history:
-  2025-12: 98
   2026-01: 89
   2026-02: 77
   2026-03: 152
@@ -30,5 +29,6 @@ commit_history:
   2026-07: 265
   2026-08: 332
   2026-09: 205
-  2026-10: 89
-  2026-11: 71
+  2026-10: 90
+  2026-11: 74
+  2026-12: 14

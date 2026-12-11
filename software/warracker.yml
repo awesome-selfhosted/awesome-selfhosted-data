@@ -9,14 +9,13 @@ platforms:
 tags:
   - Miscellaneous
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/warracker.webp
-stargazers_count: 1574
-updated_at: '2026-11-27'
+stargazers_count: 1588
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: 1.0.7
-  published_at: '2026-11-23'
+  tag: 1.0.9
+  published_at: '2026-12-06'
 commit_history:
-  2025-12: 0
   2026-01: 0
   2026-02: 0
   2026-03: 5
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 0
   2026-09: 5
   2026-10: 124
-  2026-11: 154
+  2026-11: 178
+  2026-12: 48

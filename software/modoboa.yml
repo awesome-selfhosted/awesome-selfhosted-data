@@ -8,14 +8,13 @@ platforms:
 tags:
   - Communication - Email - Complete Solutions
 source_code_url: https://github.com/modoboa/modoboa
-stargazers_count: 3540
-updated_at: '2026-11-27'
+stargazers_count: 3546
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: 2.13.1
-  published_at: '2026-11-25'
+  tag: 2.14.0
+  published_at: '2026-12-08'
 commit_history:
-  2025-12: 75
   2026-01: 81
   2026-02: 105
   2026-03: 73
@@ -27,3 +26,4 @@ commit_history:
   2026-09: 136
   2026-10: 192
   2026-11: 118
+  2026-12: 39

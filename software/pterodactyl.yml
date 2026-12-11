@@ -9,14 +9,13 @@ tags:
   - Games - Administrative Utilities & Control Panels
 source_code_url: https://github.com/pterodactyl/panel
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/pterodactyl.webp
-stargazers_count: 9553
-updated_at: '2026-11-18'
+stargazers_count: 9583
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v1.15.2
-  published_at: '2026-10-21'
+  tag: v1.15.3
+  published_at: '2026-11-30'
 commit_history:
-  2025-12: 18
   2026-01: 14
   2026-02: 12
   2026-03: 7
@@ -26,5 +25,6 @@ commit_history:
   2026-07: 4
   2026-08: 6
   2026-09: 0
-  2026-10: 3
-  2026-11: 1
+  2026-10: 352
+  2026-11: 18
+  2026-12: 5

@@ -10,12 +10,12 @@ tags:
   - Analytics
 source_code_url: https://github.com/HitKeep/hitkeep
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/hitkeep.webp
-stargazers_count: 108
-updated_at: '2026-11-28'
+stargazers_count: 115
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v2.18.3
-  published_at: '2026-11-25'
+  tag: v2.21.1
+  published_at: '2026-12-10'
 commit_history:
   2026-02: 92
   2026-03: 137
@@ -26,4 +26,5 @@ commit_history:
   2026-08: 59
   2026-09: 82
   2026-10: 47
-  2026-11: 34
+  2026-11: 41
+  2026-12: 33

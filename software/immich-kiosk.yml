@@ -11,14 +11,13 @@ tags:
   - Photo Galleries
 related_software_url: https://github.com/immich-app/immich
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/immich-kiosk.webp
-stargazers_count: 1767
-updated_at: '2026-11-26'
+stargazers_count: 1784
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v0.48.0
-  published_at: '2026-11-23'
+  tag: v0.48.1
+  published_at: '2026-11-30'
 commit_history:
-  2025-12: 108
   2026-01: 82
   2026-02: 141
   2026-03: 70
@@ -29,4 +28,5 @@ commit_history:
   2026-08: 40
   2026-09: 102
   2026-10: 68
-  2026-11: 22
+  2026-11: 25
+  2026-12: 16

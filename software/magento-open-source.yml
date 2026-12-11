@@ -8,14 +8,13 @@ platforms:
 tags:
   - E-commerce
 source_code_url: https://github.com/magento/magento2
-stargazers_count: 12246
-updated_at: '2026-11-27'
+stargazers_count: 12250
+updated_at: '2026-12-08'
 archived: false
 current_release:
   tag: 2.4.10-alpha1
   published_at: '2026-10-13'
 commit_history:
-  2025-12: 806
   2026-01: 609
   2026-02: 318
   2026-03: 431
@@ -25,5 +24,6 @@ commit_history:
   2026-07: 299
   2026-08: 450
   2026-09: 422
-  2026-10: 356
-  2026-11: 142
+  2026-10: 357
+  2026-11: 186
+  2026-12: 27

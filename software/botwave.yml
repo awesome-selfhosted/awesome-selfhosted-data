@@ -9,11 +9,11 @@ platforms:
 tags:
   - Media Streaming - Audio Streaming
 stargazers_count: 149
-updated_at: '2026-11-25'
+updated_at: '2026-12-05'
 archived: false
 current_release:
-  tag: v1.2.14-olax
-  published_at: '2026-11-24'
+  tag: v1.2.14-olax-rev-1
+  published_at: '2026-12-05'
 commit_history:
   2026-03: 128
   2026-04: 68
@@ -24,3 +24,4 @@ commit_history:
   2026-09: 133
   2026-10: 57
   2026-11: 25
+  2026-12: 7

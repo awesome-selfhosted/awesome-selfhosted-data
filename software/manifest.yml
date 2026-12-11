@@ -10,14 +10,13 @@ tags:
 source_code_url: https://github.com/mnfst/llm-gateway
 demo_url: https://manifest.new
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/manifest.webp
-stargazers_count: 7660
-updated_at: '2026-11-26'
+stargazers_count: 7701
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: manifest@6.29.4
-  published_at: '2026-11-24'
+  tag: manifest@6.32.0
+  published_at: '2026-12-10'
 commit_history:
-  2025-12: 190
   2026-01: 354
   2026-02: 538
   2026-03: 910
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 128
   2026-09: 243
   2026-10: 75
-  2026-11: 34
+  2026-11: 71
+  2026-12: 22

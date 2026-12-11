@@ -11,14 +11,13 @@ tags:
 source_code_url: https://github.com/wger-project/wger
 demo_url: https://wger.de/en/dashboard
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wger.webp
-stargazers_count: 7328
-updated_at: '2026-11-27'
+stargazers_count: 7389
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: '2.7'
   published_at: '2026-09-03'
 commit_history:
-  2025-12: 62
   2026-01: 81
   2026-02: 76
   2026-03: 112
@@ -29,4 +28,5 @@ commit_history:
   2026-08: 240
   2026-09: 52
   2026-10: 120
-  2026-11: 102
+  2026-11: 104
+  2026-12: 51

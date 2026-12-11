@@ -8,14 +8,13 @@ platforms:
 tags:
   - Automation
 source_code_url: https://github.com/StackStorm/st2
-stargazers_count: 6568
-updated_at: '2026-11-20'
+stargazers_count: 6577
+updated_at: '2026-12-08'
 archived: false
 current_release:
   tag: v3.9.0
   published_at: '2026-01-12'
 commit_history:
-  2025-12: 1
   2026-01: 4
   2026-02: 1
   2026-03: 0
@@ -27,3 +26,4 @@ commit_history:
   2026-09: 1
   2026-10: 5
   2026-11: 9
+  2026-12: 1

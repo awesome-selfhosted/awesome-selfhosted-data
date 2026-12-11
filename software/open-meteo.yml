@@ -9,14 +9,13 @@ tags:
   - Miscellaneous
 source_code_url: https://github.com/open-meteo/open-meteo
 demo_url: https://open-meteo.com/en/docs
-stargazers_count: 6735
-updated_at: '2026-11-26'
+stargazers_count: 6801
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: 1.8.0
   published_at: '2026-11-03'
 commit_history:
-  2025-12: 21
   2026-01: 21
   2026-02: 20
   2026-03: 34
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 32
   2026-09: 49
   2026-10: 56
-  2026-11: 53
+  2026-11: 57
+  2026-12: 25

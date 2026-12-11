@@ -9,12 +9,12 @@ platforms:
   - Docker
 tags:
   - Software Development - API Management
-stargazers_count: 25
-updated_at: '2026-11-06'
+stargazers_count: 26
+updated_at: '2026-12-05'
 archived: false
 current_release:
-  tag: v0.11.1
-  published_at: '2026-10-03'
+  tag: v0.12.0
+  published_at: '2026-11-29'
 commit_history:
   2026-03: 15
   2026-04: 40
@@ -23,5 +23,6 @@ commit_history:
   2026-07: 26
   2026-08: 30
   2026-09: 11
-  2026-10: 8
-  2026-11: 4
+  2026-10: 10
+  2026-11: 9
+  2026-12: 1

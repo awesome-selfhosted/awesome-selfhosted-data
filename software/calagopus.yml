@@ -11,8 +11,8 @@ platforms:
 tags:
   - Games - Administrative Utilities & Control Panels
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/calagopus.webp
-stargazers_count: 939
-updated_at: '2026-11-28'
+stargazers_count: 961
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: release-1.2.11
@@ -25,4 +25,5 @@ commit_history:
   2026-08: 198
   2026-09: 173
   2026-10: 139
-  2026-11: 126
+  2026-11: 134
+  2026-12: 30

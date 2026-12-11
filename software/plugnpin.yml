@@ -9,11 +9,11 @@ platforms:
 tags:
   - Network Utilities
 stargazers_count: 70
-updated_at: '2026-11-27'
+updated_at: '2026-12-05'
 archived: false
 current_release:
-  tag: v1.0.1
-  published_at: '2026-11-15'
+  tag: v1.1.0
+  published_at: '2026-12-02'
 commit_history:
   2026-06: 9
   2026-07: 5
@@ -21,3 +21,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 2
+  2026-12: 1

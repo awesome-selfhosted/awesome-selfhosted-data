@@ -9,12 +9,12 @@ platforms:
 tags:
   - Database Management
   - Content Management Systems (CMS)
-stargazers_count: 187
-updated_at: '2026-11-27'
+stargazers_count: 188
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v12.0.29
-  published_at: '2026-11-27'
+  tag: v12.0.32
+  published_at: '2026-12-09'
 commit_history:
   2026-04: 14
   2026-05: 3
@@ -24,3 +24,4 @@ commit_history:
   2026-09: 8
   2026-10: 63
   2026-11: 28
+  2026-12: 14

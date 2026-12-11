@@ -9,14 +9,13 @@ tags:
   - E-commerce
 source_code_url: https://github.com/gp247-official/s-cart
 demo_url: https://demo.s-cart.org/
-stargazers_count: 736
-updated_at: '2026-11-28'
+stargazers_count: 739
+updated_at: '2026-12-02'
 archived: false
 current_release:
-  tag: 3.12.0
-  published_at: '2026-11-25'
+  tag: 3.14.0
+  published_at: '2026-12-02'
 commit_history:
-  2025-12: 0
   2026-01: 0
   2026-02: 0
   2026-03: 0
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 5
   2026-09: 10
   2026-10: 11
-  2026-11: 41
+  2026-11: 42
+  2026-12: 1

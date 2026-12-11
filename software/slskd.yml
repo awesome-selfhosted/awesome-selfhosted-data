@@ -11,14 +11,13 @@ tags:
   - File Transfer - Peer-to-peer Filesharing
 depends_3rdparty: true
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/slskd.webp
-stargazers_count: 4352
-updated_at: '2026-11-24'
+stargazers_count: 4426
+updated_at: '2026-12-06'
 archived: false
 current_release:
   tag: 0.26.2
   published_at: '2026-10-23'
 commit_history:
-  2025-12: 122
   2026-01: 111
   2026-02: 99
   2026-03: 96
@@ -28,5 +27,6 @@ commit_history:
   2026-07: 58
   2026-08: 43
   2026-09: 53
-  2026-10: 235
-  2026-11: 70
+  2026-10: 246
+  2026-11: 89
+  2026-12: 9

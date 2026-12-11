@@ -9,14 +9,13 @@ platforms:
 tags:
   - File Transfer - Single-click & Drag-n-drop Upload
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/slink.webp
-stargazers_count: 1627
-updated_at: '2026-11-06'
+stargazers_count: 1639
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v1.14.6
-  published_at: '2026-11-06'
+  tag: v1.14.7
+  published_at: '2026-12-07'
 commit_history:
-  2025-12: 68
   2026-01: 67
   2026-02: 118
   2026-03: 55
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 14
   2026-09: 33
   2026-10: 50
-  2026-11: 10
+  2026-11: 11
+  2026-12: 34

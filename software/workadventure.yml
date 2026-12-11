@@ -11,14 +11,13 @@ tags:
 source_code_url: https://github.com/workadventure/workadventure
 demo_url: https://play.staging.workadventu.re/@/tcm/workadventure/wa-village
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/workadventure.webp
-stargazers_count: 5959
-updated_at: '2026-11-27'
+stargazers_count: 5984
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v1.35.2
-  published_at: '2026-11-27'
+  tag: v1.35.4
+  published_at: '2026-12-09'
 commit_history:
-  2025-12: 118
   2026-01: 122
   2026-02: 88
   2026-03: 108
@@ -29,4 +28,5 @@ commit_history:
   2026-08: 47
   2026-09: 249
   2026-10: 348
-  2026-11: 130
+  2026-11: 131
+  2026-12: 61

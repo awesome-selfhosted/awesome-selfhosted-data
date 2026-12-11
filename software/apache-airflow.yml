@@ -10,14 +10,13 @@ tags:
   - Automation
 source_code_url: https://github.com/apache/airflow/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/apache-airflow.webp
-stargazers_count: 47725
-updated_at: '2026-11-28'
+stargazers_count: 47890
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: 3.4.0
   published_at: '2026-11-06'
 commit_history:
-  2025-12: 487
   2026-01: 590
   2026-02: 593
   2026-03: 946
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 614
   2026-09: 829
   2026-10: 1137
-  2026-11: 761
+  2026-11: 786
+  2026-12: 349

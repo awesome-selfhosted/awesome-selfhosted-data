@@ -10,14 +10,13 @@ tags:
 source_code_url: https://github.com/pymedusa/Medusa
 related_software_url: https://github.com/medusajs/nextjs-starter-medusa
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/medusa.webp
-stargazers_count: 2001
-updated_at: '2026-10-18'
+stargazers_count: 2007
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v1.0.27
-  published_at: '2026-10-18'
+  tag: v1.0.28
+  published_at: '2026-12-10'
 commit_history:
-  2025-12: 0
   2026-01: 0
   2026-02: 0
   2026-03: 0
@@ -27,5 +26,6 @@ commit_history:
   2026-07: 2
   2026-08: 32
   2026-09: 6
-  2026-10: 9
-  2026-11: 0
+  2026-10: 20
+  2026-11: 23
+  2026-12: 59

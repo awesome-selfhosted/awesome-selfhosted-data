@@ -10,15 +10,16 @@ platforms:
 tags:
   - Customer Relationship Management (CRM)
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/relaticle.webp
-stargazers_count: 1944
-updated_at: '2026-11-27'
+stargazers_count: 1971
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v3.14.0
-  published_at: '2026-11-26'
+  tag: v3.17.0
+  published_at: '2026-12-10'
 commit_history:
   2026-07: 18
   2026-08: 349
   2026-09: 832
   2026-10: 1706
-  2026-11: 1786
+  2026-11: 1833
+  2026-12: 394

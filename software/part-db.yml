@@ -12,14 +12,13 @@ tags:
   - Inventory Management
 demo_url: https://demo.part-db.de/en/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/part-db.webp
-stargazers_count: 1871
-updated_at: '2026-11-28'
+stargazers_count: 1881
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v2.21.2
-  published_at: '2026-11-23'
+  tag: v2.22.0
+  published_at: '2026-12-09'
 commit_history:
-  2025-12: 41
   2026-01: 103
   2026-02: 163
   2026-03: 79
@@ -30,4 +29,5 @@ commit_history:
   2026-08: 122
   2026-09: 146
   2026-10: 115
-  2026-11: 104
+  2026-11: 139
+  2026-12: 46

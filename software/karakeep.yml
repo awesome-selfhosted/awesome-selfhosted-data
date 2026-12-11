@@ -11,14 +11,13 @@ tags:
   - Pastebins
 demo_url: https://try.karakeep.app/signin
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/karakeep.webp
-stargazers_count: 30898
-updated_at: '2026-11-28'
+stargazers_count: 31181
+updated_at: '2026-12-06'
 archived: false
 current_release:
-  tag: v0.35.0
-  published_at: '2026-11-15'
+  tag: v0.36.0
+  published_at: '2026-12-06'
 commit_history:
-  2025-12: 100
   2026-01: 53
   2026-02: 126
   2026-03: 68
@@ -29,4 +28,5 @@ commit_history:
   2026-08: 95
   2026-09: 38
   2026-10: 122
-  2026-11: 154
+  2026-11: 179
+  2026-12: 48

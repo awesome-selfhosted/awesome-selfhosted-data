@@ -9,14 +9,13 @@ tags:
   - Communication - Social Networks and Forums
 source_code_url: https://github.com/flarum/flarum
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/flarum.webp
-stargazers_count: 16444
+stargazers_count: 16452
 updated_at: '2026-11-21'
 archived: false
 current_release:
   tag: v2.0.0
   published_at: '2026-10-09'
 commit_history:
-  2025-12: 1
   2026-01: 0
   2026-02: 2
   2026-03: 1
@@ -28,3 +27,4 @@ commit_history:
   2026-09: 0
   2026-10: 1
   2026-11: 2
+  2026-12: 0

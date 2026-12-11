@@ -11,14 +11,13 @@ tags:
 source_code_url: https://github.com/Admidio/admidio
 demo_url: https://www.admidio.org/demo/
 icon_url: https://raw.githubusercontent.com/Admidio/admidio/master/system/logo/admidio_logo_512.png
-stargazers_count: 491
-updated_at: '2026-11-28'
+stargazers_count: 492
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: v5.0.19
   published_at: '2026-11-21'
 commit_history:
-  2025-12: 28
   2026-01: 50
   2026-02: 82
   2026-03: 80
@@ -28,5 +27,6 @@ commit_history:
   2026-07: 23
   2026-08: 304
   2026-09: 299
-  2026-10: 680
-  2026-11: 250
+  2026-10: 686
+  2026-11: 290
+  2026-12: 65

@@ -10,15 +10,16 @@ platforms:
 tags:
   - Note-taking & Editors
 demo_url: https://app.neverkin.com/guest-login
-stargazers_count: 25
-updated_at: '2026-11-24'
+stargazers_count: 28
+updated_at: '2026-12-07'
 archived: false
 current_release:
-  tag: v2.74.0
-  published_at: '2026-11-19'
+  tag: v2.75.1
+  published_at: '2026-12-04'
 commit_history:
   2026-07: 0
   2026-08: 233
   2026-09: 260
   2026-10: 219
-  2026-11: 95
+  2026-11: 104
+  2026-12: 25

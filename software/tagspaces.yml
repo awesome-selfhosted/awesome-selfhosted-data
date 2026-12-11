@@ -9,14 +9,13 @@ tags:
   - File Transfer - Web-based File Managers
 source_code_url: https://github.com/tagspaces/tagspaces
 demo_url: https://demo.tagspaces.com
-stargazers_count: 5397
-updated_at: '2026-11-23'
+stargazers_count: 5426
+updated_at: '2026-12-06'
 archived: false
 current_release:
   tag: v6.15.1
   published_at: '2026-11-16'
 commit_history:
-  2025-12: 35
   2026-01: 97
   2026-02: 76
   2026-03: 118
@@ -28,3 +27,4 @@ commit_history:
   2026-09: 5
   2026-10: 13
   2026-11: 46
+  2026-12: 5

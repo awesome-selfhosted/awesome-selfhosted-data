@@ -10,14 +10,13 @@ tags:
   - Communication - Email - Complete Solutions
 source_code_url: https://github.com/Mailu/Mailu
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mailu.webp
-stargazers_count: 7648
-updated_at: '2026-11-28'
+stargazers_count: 7658
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: 2024.06.75
-  published_at: '2026-11-27'
+  tag: 2024.06.79
+  published_at: '2026-12-10'
 commit_history:
-  2025-12: 4
   2026-01: 4
   2026-02: 0
   2026-03: 8
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 15
   2026-09: 69
   2026-10: 95
-  2026-11: 124
+  2026-11: 172
+  2026-12: 49

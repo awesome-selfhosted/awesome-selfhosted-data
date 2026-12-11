@@ -11,14 +11,13 @@ tags:
   - Software Development - Project Management
 demo_url: https://demo.reviewboard.org/
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/review-board.webp
-stargazers_count: 1736
+stargazers_count: 1739
 updated_at: '2026-11-20'
 archived: false
 current_release:
   tag: release-8.0
   published_at: '2026-06-09'
 commit_history:
-  2025-12: 18
   2026-01: 5
   2026-02: 67
   2026-03: 79
@@ -30,3 +29,4 @@ commit_history:
   2026-09: 60
   2026-10: 78
   2026-11: 85
+  2026-12: 0

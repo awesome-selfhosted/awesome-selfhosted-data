@@ -1,0 +1,13 @@
+name: Phase
+website_url: https://phase.dev
+source_code_url: https://github.com/phasehq/phase
+description: Secrets manager for storing, managing, and delivering application secrets across development and deployment environments.
+licenses:
+  - MIT
+platforms:
+  - Docker
+  - K8S
+tags:
+  - Miscellaneous
+  - Password Managers
+  - Software Development

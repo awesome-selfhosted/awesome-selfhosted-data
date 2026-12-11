@@ -1,0 +1,10 @@
+name: Frappe Learning
+website_url: https://frappe.io/learning
+source_code_url: https://github.com/frappe/lms
+description: Learning management software to create courses, manage learners, conduct assessments, and track learning progress (alternative to Moodle).
+licenses:
+  - AGPL-3.0
+platforms:
+  - Docker
+tags:
+  - Learning and Courses

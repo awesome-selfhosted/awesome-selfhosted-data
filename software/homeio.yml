@@ -1,12 +1,13 @@
 name: Homeio
-website_url: https://homeio.app
-description: Home server dashboard for managing Docker apps, files, terminal access, and system resources.
+website_url: "https://homeio.app"
+source_code_url: "https://github.com/doctor-io/homeio"
+description: "Web desktop for Docker home servers with an app store, file manager, backups and remote access."
 licenses:
   - AGPL-3.0
 platforms:
-  - Nodejs
   - Docker
+  - Nodejs
+  - TypeScript
 tags:
-  - Miscellaneous
-source_code_url: https://github.com/doctor-io/homeio
-demo_url: https://demo.homeio.app
+  - Self-hosting Solutions
+demo_url: "https://demo.homeio.app"

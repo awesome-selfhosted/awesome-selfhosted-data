@@ -1,0 +1,12 @@
+name: "BerryKeep"
+website_url: "https://github.com/cre4ture/berrykeep"
+source_code_url: "https://github.com/cre4ture/berrykeep"
+description: "You hook up old PCs, laptops or Raspberry Pis with USB drives and they turn into one private cloud for your files and photos. Your files get stored 3 times on different machines. Still experimental though, so keep backups."
+licenses:
+  - MIT
+platforms:
+  - Rust
+  - deb
+tags:
+  - File Transfer & Synchronization
+  - Photo Galleries

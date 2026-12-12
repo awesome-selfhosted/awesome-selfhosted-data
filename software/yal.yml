@@ -1,0 +1,16 @@
+name: "yal - Yet Another Landingpage"
+website_url: "https://github.com/timo-reymann/yal"
+source_code_url: "https://github.com/timo-reymann/yal"
+description: "A simple link hub, to display and search links. Allows easy branding, runs with the least privileges and is simple to use."
+licenses:
+  - GPL-3.0
+platforms:
+  - Go
+  - Docker
+tags:
+  - Personal Dashboards
+  - Bookmarks and Link Sharing
+depends_3rdparty: false
+demo_url: "https://timo-reymann.github.io/yal/"
+# https://dashboardicons.com/ request is pending
+icon_url: "https://github.com/timo-reymann/yal/blob/main/images/logo.png"

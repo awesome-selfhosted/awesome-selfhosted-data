@@ -10,12 +10,12 @@ platforms:
 tags:
   - Software Development - API Management
 depends_3rdparty: true
-stargazers_count: 23601
-updated_at: '2026-12-10'
+stargazers_count: 23605
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: 2.4.15
-  published_at: '2026-12-10'
+  tag: 2.4.17
+  published_at: '2026-12-11'
 commit_history:
   2026-01: 329
   2026-02: 308
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 413
   2026-10: 533
   2026-11: 399
-  2026-12: 242
+  2026-12: 261

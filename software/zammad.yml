@@ -10,8 +10,8 @@ tags:
   - Ticketing
 source_code_url: https://github.com/zammad/zammad
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/zammad.webp
-stargazers_count: 6193
-updated_at: '2026-12-10'
+stargazers_count: 6197
+updated_at: '2026-12-11'
 archived: false
 commit_history:
   2026-01: 162
@@ -25,7 +25,7 @@ commit_history:
   2026-09: 241
   2026-10: 323
   2026-11: 449
-  2026-12: 150
+  2026-12: 157
 current_release:
   tag: 7.3.1
   published_at: '2026-12-07'

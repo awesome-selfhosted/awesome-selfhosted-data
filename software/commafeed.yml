@@ -11,12 +11,12 @@ tags:
 source_code_url: https://github.com/Athou/commafeed
 demo_url: https://www.commafeed.com/#/app/category/all
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/commafeed.webp
-stargazers_count: 3662
-updated_at: '2026-12-09'
+stargazers_count: 3661
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: 7.6.2
-  published_at: '2026-12-02'
+  tag: 7.7.0
+  published_at: '2026-12-11'
 commit_history:
   2026-01: 87
   2026-02: 101
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 80
   2026-10: 134
   2026-11: 167
-  2026-12: 37
+  2026-12: 38

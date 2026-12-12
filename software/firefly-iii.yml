@@ -12,11 +12,11 @@ source_code_url: https://github.com/firefly-iii/firefly-iii
 demo_url: https://demo.firefly-iii.org/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/firefly-iii.webp
 stargazers_count: 25463
-updated_at: '2026-12-01'
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v6.7.15
-  published_at: '2026-12-01'
+  tag: v6.7.17
+  published_at: '2026-12-11'
 commit_history:
   2026-01: 291
   2026-02: 320
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 498
   2026-10: 331
   2026-11: 292
-  2026-12: 21
+  2026-12: 107

@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - Customer Relationship Management (CRM)
-stargazers_count: 62114
-updated_at: '2026-12-10'
+stargazers_count: 62141
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: twenty/v2.70.0
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 1145
   2026-10: 1597
   2026-11: 1841
-  2026-12: 841
+  2026-12: 872

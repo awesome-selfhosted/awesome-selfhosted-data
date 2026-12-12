@@ -9,16 +9,18 @@ platforms:
   - Docker
 tags:
   - Polls and Events
-stargazers_count: 89
-updated_at: '2026-10-16'
+stargazers_count: 108
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v1.0.136
-  published_at: '2026-10-16'
+  tag: v1.0.154
+  published_at: '2026-12-07'
 commit_history:
   2026-05: 93
   2026-06: 70
   2026-07: 109
   2026-08: 137
   2026-09: 336
-  2026-10: 182
+  2026-10: 274
+  2026-11: 461
+  2026-12: 639

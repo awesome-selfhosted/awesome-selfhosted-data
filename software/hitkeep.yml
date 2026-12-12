@@ -8,13 +8,14 @@ platforms:
   - Docker
 tags:
   - Analytics
-source_code_url: https://github.com/pascalebeier/hitkeep
-stargazers_count: 97
-updated_at: '2026-10-06'
+source_code_url: https://github.com/HitKeep/hitkeep
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/hitkeep.webp
+stargazers_count: 115
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v2.14.1
-  published_at: '2026-10-06'
+  tag: v2.21.1
+  published_at: '2026-12-10'
 commit_history:
   2026-02: 92
   2026-03: 137
@@ -24,4 +25,6 @@ commit_history:
   2026-07: 160
   2026-08: 59
   2026-09: 82
-  2026-10: 12
+  2026-10: 47
+  2026-11: 41
+  2026-12: 33

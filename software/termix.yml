@@ -9,15 +9,13 @@ platforms:
 tags:
   - Remote Access
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/termix.webp
-stargazers_count: 15548
-updated_at: '2026-10-16'
+stargazers_count: 16231
+updated_at: '2026-12-02'
 archived: false
 current_release:
-  tag: v26.10.2-beta.1
-  published_at: '2026-10-16'
+  tag: v26.12.0
+  published_at: '2026-12-02'
 commit_history:
-  2025-11: 8
-  2025-12: 1
   2026-01: 20
   2026-02: 6
   2026-03: 23
@@ -27,4 +25,6 @@ commit_history:
   2026-07: 23
   2026-08: 22
   2026-09: 13
-  2026-10: 32
+  2026-10: 52
+  2026-11: 25
+  2026-12: 2

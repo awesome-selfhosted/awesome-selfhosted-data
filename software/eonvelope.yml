@@ -9,8 +9,9 @@ platforms:
   - Docker
 tags:
   - Archiving and Digital Preservation (DP)
-stargazers_count: 9
-updated_at: '2026-10-14'
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/eonvelope.webp
+stargazers_count: 10
+updated_at: '2026-10-20'
 archived: false
 current_release:
   tag: 0.8.1

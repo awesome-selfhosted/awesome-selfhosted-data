@@ -9,16 +9,18 @@ platforms:
   - Docker
 tags:
   - Media Streaming - Video Streaming
-stargazers_count: 143
-updated_at: '2026-10-15'
+stargazers_count: 168
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v1.11.7
-  published_at: '2026-10-15'
+  tag: v1.14.6
+  published_at: '2026-12-08'
 commit_history:
   2026-05: 0
   2026-06: 15
   2026-07: 69
   2026-08: 60
   2026-09: 175
-  2026-10: 30
+  2026-10: 31
+  2026-11: 192
+  2026-12: 31

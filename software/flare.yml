@@ -1,7 +1,7 @@
 name: Flare
 website_url: https://github.com/FlintSH/Flare
 source_code_url: https://github.com/FlintSH/Flare
-description: A nonbloated, modern, and highly configurable file/screenshot vault server with support for ShareX, Flameshot, and Spectacle. Offers OCR search and more.
+description: Nonbloated, modern, and highly configurable file/screenshot vault server with support for ShareX, Flameshot, and Spectacle. Offers OCR search and more.
 licenses:
   - MIT
 platforms:
@@ -12,15 +12,13 @@ tags:
   - File Transfer - Web-based File Managers
   - File Transfer - Object Storage & File Servers
   - URL Shorteners
-stargazers_count: 138
-updated_at: '2026-10-12'
+stargazers_count: 140
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v3.0.0
-  published_at: '2026-10-12'
+  tag: v3.1.0
+  published_at: '2026-11-13'
 commit_history:
-  2025-11: 0
-  2025-12: 7
   2026-01: 3
   2026-02: 9
   2026-03: 15
@@ -30,4 +28,6 @@ commit_history:
   2026-07: 7
   2026-08: 9
   2026-09: 30
-  2026-10: 12
+  2026-10: 42
+  2026-11: 59
+  2026-12: 74

@@ -1,0 +1,32 @@
+name: Apache Superset
+website_url: https://superset.apache.org/
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/apache-superset.webp
+description: Modern data exploration platform for visualization and business intelligence.
+licenses:
+  - Apache-2.0
+platforms:
+  - Python
+  - K8S
+  - Docker
+tags:
+  - Analytics
+source_code_url: https://github.com/apache/superset
+stargazers_count: 75885
+updated_at: '2026-12-11'
+archived: false
+current_release:
+  tag: 6.1.0
+  published_at: '2026-05-13'
+commit_history:
+  2026-01: 343
+  2026-02: 330
+  2026-03: 322
+  2026-04: 410
+  2026-05: 474
+  2026-06: 751
+  2026-07: 808
+  2026-08: 728
+  2026-09: 841
+  2026-10: 784
+  2026-11: 558
+  2026-12: 460

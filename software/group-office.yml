@@ -9,15 +9,13 @@ tags:
   - Groupware
   - Customer Relationship Management (CRM)
 source_code_url: https://github.com/Intermesh/groupoffice/
-stargazers_count: 283
-updated_at: '2026-10-16'
+stargazers_count: 290
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v26.0.54
-  published_at: '2026-10-15'
+  tag: v26.0.67
+  published_at: '2026-12-07'
 commit_history:
-  2025-11: 225
-  2025-12: 135
   2026-01: 248
   2026-02: 208
   2026-03: 348
@@ -26,5 +24,7 @@ commit_history:
   2026-06: 268
   2026-07: 64
   2026-08: 130
-  2026-09: 150
-  2026-10: 212
+  2026-09: 157
+  2026-10: 337
+  2026-11: 734
+  2026-12: 178

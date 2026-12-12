@@ -7,7 +7,6 @@ licenses:
 platforms:
   - Docker
   - Nodejs
-  - TypeScript
 tags:
   - Self-hosting Solutions
 demo_url: "https://demo.homeio.app"

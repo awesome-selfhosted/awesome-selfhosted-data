@@ -10,13 +10,12 @@ tags:
 source_code_url: https://github.com/hitobito/hitobito
 demo_url: https://demo.hitobito.com/en/users/sign_in
 stargazers_count: 485
-updated_at: '2026-11-18'
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: 2.10.0
-  published_at: '2026-07-07'
+  tag: 2.11.0
+  published_at: '2026-11-24'
 commit_history:
-  2025-12: 69
   2026-01: 163
   2026-02: 95
   2026-03: 146
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 105
   2026-09: 90
   2026-10: 135
-  2026-11: 87
+  2026-11: 131
+  2026-12: 44

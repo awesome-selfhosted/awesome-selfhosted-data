@@ -9,14 +9,13 @@ platforms:
 tags:
   - Communication - Social Networks and Forums
 source_code_url: https://github.com/coralproject/talk
-stargazers_count: 2003
-updated_at: '2026-11-19'
+stargazers_count: 2008
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v9.11.9
-  published_at: '2026-11-06'
+  tag: v10.0.0
+  published_at: '2026-12-07'
 commit_history:
-  2025-12: 22
   2026-01: 9
   2026-02: 0
   2026-03: 4
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 0
   2026-09: 0
   2026-10: 3
-  2026-11: 16
+  2026-11: 27
+  2026-12: 35

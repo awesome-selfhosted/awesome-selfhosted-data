@@ -10,12 +10,12 @@ platforms:
   - K8S
 tags:
   - Generative Artificial Intelligence (GenAI)
-stargazers_count: 267
-updated_at: '2026-11-20'
+stargazers_count: 283
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v0.10.19
-  published_at: '2026-11-18'
+  tag: v0.11.1
+  published_at: '2026-12-07'
 commit_history:
   2026-02: 40
   2026-03: 42
@@ -26,4 +26,5 @@ commit_history:
   2026-08: 192
   2026-09: 128
   2026-10: 200
-  2026-11: 138
+  2026-11: 157
+  2026-12: 29

@@ -9,14 +9,13 @@ tags:
   - Customer Relationship Management (CRM)
 source_code_url: https://github.com/cortezaproject/corteza
 demo_url: https://latest.cortezaproject.org
-stargazers_count: 2190
-updated_at: '2026-10-20'
+stargazers_count: 2198
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: 2026.9.0
-  published_at: '2026-10-19'
+  tag: 2026.9.1
+  published_at: '2026-12-10'
 commit_history:
-  2025-12: 39
   2026-01: 33
   2026-02: 13
   2026-03: 31
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 44
   2026-09: 69
   2026-10: 149
-  2026-11: 0
+  2026-11: 4
+  2026-12: 23

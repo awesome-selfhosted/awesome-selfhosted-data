@@ -10,15 +10,16 @@ platforms:
   - K8S
 tags:
   - Personal Dashboards
-stargazers_count: 102
-updated_at: '2026-11-05'
+stargazers_count: 107
+updated_at: '2026-12-06'
 archived: false
 current_release:
-  tag: 0.14.0
-  published_at: '2026-11-05'
+  tag: 0.14.1
+  published_at: '2026-12-04'
 commit_history:
   2026-07: 9
   2026-08: 20
   2026-09: 20
   2026-10: 7
-  2026-11: 32
+  2026-11: 34
+  2026-12: 15

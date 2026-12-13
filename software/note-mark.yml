@@ -9,14 +9,13 @@ platforms:
 tags:
   - Note-taking & Editors
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/note-mark.webp
-stargazers_count: 780
-updated_at: '2026-11-07'
+stargazers_count: 779
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v1.1.2
-  published_at: '2026-11-07'
+  tag: v1.1.3
+  published_at: '2026-12-10'
 commit_history:
-  2025-12: 0
   2026-01: 9
   2026-02: 0
   2026-03: 1
@@ -28,3 +27,4 @@ commit_history:
   2026-09: 4
   2026-10: 2
   2026-11: 3
+  2026-12: 3

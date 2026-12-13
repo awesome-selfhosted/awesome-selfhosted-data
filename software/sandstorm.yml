@@ -8,14 +8,13 @@ platforms:
   - Shell
 tags:
   - Self-hosting Solutions
-source_code_url: https://github.com/sandstorm-io/sandstorm
+source_code_url: https://github.com/sandstorm-org/sandstorm
 demo_url: https://demo.sandstorm.io/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/sandstorm.webp
-stargazers_count: 7082
-updated_at: '2026-05-26'
+stargazers_count: 7081
+updated_at: '2026-12-08'
 archived: false
 commit_history:
-  2025-12: 0
   2026-01: 1
   2026-02: 6
   2026-03: 0
@@ -25,5 +24,6 @@ commit_history:
   2026-07: 0
   2026-08: 0
   2026-09: 0
-  2026-10: 0
-  2026-11: 0
+  2026-10: 27
+  2026-11: 7
+  2026-12: 52

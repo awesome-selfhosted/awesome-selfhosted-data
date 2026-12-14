@@ -10,12 +10,12 @@ tags:
   - Document Management
 demo_url: https://demo.docuseal.tech/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/docuseal.webp
-stargazers_count: 19322
-updated_at: '2026-12-07'
+stargazers_count: 19333
+updated_at: '2026-12-14'
 archived: false
 current_release:
-  tag: 3.4.2
-  published_at: '2026-12-07'
+  tag: 3.4.3
+  published_at: '2026-12-14'
 commit_history:
   2026-01: 96
   2026-02: 79
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 164
   2026-10: 89
   2026-11: 84
-  2026-12: 8
+  2026-12: 26

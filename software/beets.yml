@@ -10,8 +10,8 @@ tags:
   - Media Streaming - Audio Streaming
 source_code_url: https://github.com/beetbox/beets
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/beets.webp
-stargazers_count: 16073
-updated_at: '2026-12-07'
+stargazers_count: 16081
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: v2.15.0
@@ -27,5 +27,5 @@ commit_history:
   2026-08: 146
   2026-09: 184
   2026-10: 149
-  2026-11: 165
-  2026-12: 14
+  2026-11: 168
+  2026-12: 23

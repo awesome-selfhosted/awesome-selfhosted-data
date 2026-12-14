@@ -9,8 +9,8 @@ platforms:
 tags:
   - Communication - IRC
 source_code_url: https://github.com/ngircd/ngircd
-stargazers_count: 587
-updated_at: '2026-12-10'
+stargazers_count: 588
+updated_at: '2026-12-13'
 archived: false
 current_release:
   tag: rel-29
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 0
   2026-10: 5
   2026-11: 92
-  2026-12: 2
+  2026-12: 15

@@ -9,12 +9,12 @@ tags:
   - E-commerce
 source_code_url: https://github.com/spree/spree
 demo_url: https://demo.spreecommerce.org/
-stargazers_count: 15884
-updated_at: '2026-12-11'
+stargazers_count: 15891
+updated_at: '2026-12-14'
 archived: false
 current_release:
-  tag: v6.0.7
-  published_at: '2026-11-27'
+  tag: v6.1.0
+  published_at: '2026-12-12'
 commit_history:
   2026-01: 206
   2026-02: 354
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 562
   2026-10: 532
   2026-11: 544
-  2026-12: 432
+  2026-12: 464

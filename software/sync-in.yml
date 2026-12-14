@@ -14,12 +14,12 @@ tags:
 demo_url: https://sync-in.com/docs/demo
 related_software_url: https://github.com/Sync-in/desktop
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/sync-in.webp
-stargazers_count: 2019
-updated_at: '2026-12-10'
+stargazers_count: 2034
+updated_at: '2026-12-14'
 archived: false
 current_release:
-  tag: v2.7.0
-  published_at: '2026-11-30'
+  tag: v2.7.1
+  published_at: '2026-12-14'
 commit_history:
   2026-01: 33
   2026-02: 78
@@ -32,4 +32,4 @@ commit_history:
   2026-09: 101
   2026-10: 107
   2026-11: 72
-  2026-12: 20
+  2026-12: 36

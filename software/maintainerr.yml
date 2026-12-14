@@ -1,7 +1,7 @@
 name: Maintainerr
 website_url: https://maintainerr.info
 source_code_url: https://github.com/Maintainerr/Maintainerr
-description: "Rule-based library maintenance tool that automates media cleanup for Plex, Jellyfin and Emby."
+description: Rule-based library maintenance tool that automates media cleanup for Plex, Jellyfin and Emby.
 licenses:
   - MIT
 platforms:
@@ -9,3 +9,13 @@ platforms:
   - K8S
 tags:
   - Media Management
+stargazers_count: 2480
+updated_at: '2026-12-13'
+archived: false
+current_release:
+  tag: v3.34.0
+  published_at: '2026-12-09'
+commit_history:
+  2026-10: 191
+  2026-11: 169
+  2026-12: 92

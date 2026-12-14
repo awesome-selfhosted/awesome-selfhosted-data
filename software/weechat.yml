@@ -10,12 +10,12 @@ platforms:
 tags:
   - Communication - IRC
 source_code_url: https://github.com/weechat/weechat
-stargazers_count: 3424
-updated_at: '2026-12-11'
+stargazers_count: 3426
+updated_at: '2026-12-13'
 archived: false
 current_release:
-  tag: v4.10.5
-  published_at: '2026-11-26'
+  tag: v4.10.6
+  published_at: '2026-12-13'
 commit_history:
   2026-01: 13
   2026-02: 26
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 88
   2026-10: 264
   2026-11: 422
-  2026-12: 117
+  2026-12: 214

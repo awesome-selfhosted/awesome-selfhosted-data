@@ -9,8 +9,8 @@ tags:
   - Communication - SIP
 source_code_url: https://github.com/fusionpbx/fusionpbx
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/fusionpbx.webp
-stargazers_count: 1106
-updated_at: '2026-12-11'
+stargazers_count: 1110
+updated_at: '2026-12-13'
 archived: false
 current_release:
   tag: 5.6.5
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 160
   2026-10: 76
   2026-11: 255
-  2026-12: 40
+  2026-12: 47

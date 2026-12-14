@@ -10,8 +10,8 @@ platforms:
 tags:
   - Ticketing
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/bugsink.webp
-stargazers_count: 2247
-updated_at: '2026-12-09'
+stargazers_count: 2255
+updated_at: '2026-12-14'
 archived: false
 current_release:
   tag: 2.7.2
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 63
   2026-10: 129
   2026-11: 151
-  2026-12: 110
+  2026-12: 111

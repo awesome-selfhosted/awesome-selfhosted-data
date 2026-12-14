@@ -10,12 +10,12 @@ tags:
   - Time Tracking
 source_code_url: https://github.com/muety/wakapi
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wakapi.webp
-stargazers_count: 4488
-updated_at: '2026-12-06'
+stargazers_count: 4489
+updated_at: '2026-12-13'
 archived: false
 current_release:
-  tag: 2.19.0
-  published_at: '2026-12-06'
+  tag: 2.19.1
+  published_at: '2026-12-13'
 commit_history:
   2026-01: 43
   2026-02: 42
@@ -27,5 +27,5 @@ commit_history:
   2026-08: 25
   2026-09: 25
   2026-10: 58
-  2026-11: 20
-  2026-12: 3
+  2026-11: 21
+  2026-12: 9

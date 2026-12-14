@@ -1,7 +1,7 @@
-name: "AI-Git-Bot"
-website_url: "https://gitbot.eu"
-source_code_url: "https://github.com/tmseidel/ai-git-bot/"
-description: "AI workflow automation for Git repositories — PR reviews, test generation, issue refinement, coding agents, docs and translation sync for Gitea, GitHub, GitLab, Bitbucket and Azure DevOps."
+name: AI-Git-Bot
+website_url: https://gitbot.eu
+source_code_url: https://github.com/tmseidel/ai-git-bot/
+description: AI workflow automation for Git repositories — PR reviews, test generation, issue refinement, coding agents, docs and translation sync for Gitea, GitHub, GitLab, Bitbucket and Azure DevOps.
 licenses:
   - MIT
 platforms:
@@ -11,4 +11,14 @@ tags:
   - Automation
   - Software Development - Testing
 depends_3rdparty: true
-icon_url: "https://gitbot.eu/images/logo.png"
+icon_url: https://gitbot.eu/images/logo.png
+stargazers_count: 212
+updated_at: '2026-12-04'
+archived: false
+current_release:
+  tag: 1.34.0
+  published_at: '2026-12-04'
+commit_history:
+  2026-10: 240
+  2026-11: 201
+  2026-12: 67

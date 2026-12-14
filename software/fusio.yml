@@ -10,12 +10,12 @@ tags:
   - Software Development - API Management
 source_code_url: https://github.com/apioo/fusio
 demo_url: https://fusio-project.org/demo
-stargazers_count: 2134
-updated_at: '2026-12-10'
+stargazers_count: 2133
+updated_at: '2026-12-12'
 archived: false
 current_release:
-  tag: v7.2.1
-  published_at: '2026-10-21'
+  tag: v7.3.0
+  published_at: '2026-12-12'
 commit_history:
   2026-01: 5
   2026-02: 5
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 3
   2026-10: 12
   2026-11: 5
-  2026-12: 10
+  2026-12: 15

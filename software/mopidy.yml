@@ -10,8 +10,8 @@ tags:
   - Media Streaming - Audio Streaming
 source_code_url: https://github.com/mopidy/mopidy
 depends_3rdparty: true
-stargazers_count: 8619
-updated_at: '2026-12-06'
+stargazers_count: 8618
+updated_at: '2026-12-13'
 archived: false
 current_release:
   tag: v4.0.5
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 82
   2026-10: 128
   2026-11: 54
-  2026-12: 17
+  2026-12: 59

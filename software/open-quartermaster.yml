@@ -10,11 +10,11 @@ platforms:
 tags:
   - Inventory Management
 stargazers_count: 84
-updated_at: '2026-12-08'
+updated_at: '2026-12-12'
 archived: false
 current_release:
-  tag: core-base+station-1.22.1
-  published_at: '2026-12-08'
+  tag: plugin-image+search-1.0.1
+  published_at: '2026-12-12'
 commit_history:
   2026-01: 168
   2026-02: 219
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 199
   2026-10: 143
   2026-11: 105
-  2026-12: 61
+  2026-12: 97

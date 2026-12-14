@@ -10,12 +10,12 @@ tags:
   - Media Streaming - Multimedia Streaming
 source_code_url: https://github.com/stashapp/stash
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/stash.webp
-stargazers_count: 13551
-updated_at: '2026-12-06'
+stargazers_count: 13572
+updated_at: '2026-12-14'
 archived: false
 current_release:
-  tag: v0.32.0
-  published_at: '2026-11-02'
+  tag: v0.32.1
+  published_at: '2026-12-13'
 commit_history:
   2026-01: 43
   2026-02: 55
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 7
   2026-10: 14
   2026-11: 34
-  2026-12: 6
+  2026-12: 18

@@ -10,14 +10,14 @@ tags:
   - Document Management - E-books
 related_software_url: https://github.com/bndct-devops/tome/blob/main/docs/koreader-plugin.md
 icon_url: https://raw.githubusercontent.com/bndct-devops/tome/main/frontend/public/pwa-512x512.png
-stargazers_count: 143
-updated_at: '2026-12-10'
+stargazers_count: 145
+updated_at: '2026-12-13'
 archived: false
 current_release:
-  tag: v3.4.0
-  published_at: '2026-12-01'
+  tag: v3.5.0
+  published_at: '2026-12-13'
 commit_history:
   2026-09: 25
   2026-10: 45
   2026-11: 52
-  2026-12: 8
+  2026-12: 11

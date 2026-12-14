@@ -9,12 +9,12 @@ platforms:
 tags:
   - Software Development - Project Management
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/ideon.webp
-stargazers_count: 715
-updated_at: '2026-11-26'
+stargazers_count: 716
+updated_at: '2026-12-13'
 archived: false
 current_release:
-  tag: v1.2.1
-  published_at: '2026-11-26'
+  tag: v1.2.2
+  published_at: '2026-12-13'
 commit_history:
   2026-04: 29
   2026-05: 28
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 4
   2026-10: 27
   2026-11: 38
-  2026-12: 0
+  2026-12: 6

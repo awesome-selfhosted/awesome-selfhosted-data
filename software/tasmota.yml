@@ -10,8 +10,8 @@ platforms:
 tags:
   - Internet of Things (IoT)
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/tasmota.webp
-stargazers_count: 25075
-updated_at: '2026-12-11'
+stargazers_count: 25082
+updated_at: '2026-12-14'
 archived: false
 current_release:
   tag: v16.0.0
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 91
   2026-10: 119
   2026-11: 175
-  2026-12: 39
+  2026-12: 48

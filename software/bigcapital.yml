@@ -10,12 +10,12 @@ tags:
   - Inventory Management
 source_code_url: https://github.com/bigcapitalhq/bigcapital
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/bigcapital.webp
-stargazers_count: 4314
-updated_at: '2026-12-10'
+stargazers_count: 4324
+updated_at: '2026-12-13'
 archived: false
 current_release:
-  tag: v0.25.53
-  published_at: '2026-12-09'
+  tag: v0.25.54
+  published_at: '2026-12-12'
 commit_history:
   2026-01: 67
   2026-02: 92
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 185
   2026-10: 137
   2026-11: 349
-  2026-12: 142
+  2026-12: 198

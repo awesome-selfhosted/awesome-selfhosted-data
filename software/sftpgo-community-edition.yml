@@ -11,8 +11,8 @@ platforms:
 tags:
   - File Transfer - Object Storage & File Servers
 source_code_url: https://github.com/drakkan/sftpgo
-stargazers_count: 12926
-updated_at: '2026-12-09'
+stargazers_count: 12942
+updated_at: '2026-12-13'
 archived: false
 current_release:
   tag: v2.8.0
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 20
   2026-10: 31
   2026-11: 133
-  2026-12: 63
+  2026-12: 101

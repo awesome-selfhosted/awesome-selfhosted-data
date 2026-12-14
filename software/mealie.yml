@@ -10,12 +10,12 @@ tags:
 source_code_url: https://github.com/mealie-recipes/mealie
 demo_url: https://demo.mealie.io
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mealie.webp
-stargazers_count: 14145
-updated_at: '2026-12-11'
+stargazers_count: 14161
+updated_at: '2026-12-14'
 archived: false
 current_release:
-  tag: v3.32.0
-  published_at: '2026-12-02'
+  tag: v3.33.0
+  published_at: '2026-12-12'
 commit_history:
   2026-01: 95
   2026-02: 129
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 242
   2026-10: 223
   2026-11: 276
-  2026-12: 81
+  2026-12: 100

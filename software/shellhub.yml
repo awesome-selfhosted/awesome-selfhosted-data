@@ -9,12 +9,12 @@ tags:
   - Remote Access
 source_code_url: https://github.com/shellhub-io/shellhub
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/shellhub.webp
-stargazers_count: 2267
-updated_at: '2026-12-11'
+stargazers_count: 2269
+updated_at: '2026-12-13'
 archived: false
 current_release:
-  tag: v0.32.2
-  published_at: '2026-12-03'
+  tag: v0.33.0
+  published_at: '2026-12-11'
 commit_history:
   2026-01: 120
   2026-02: 228
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 498
   2026-10: 780
   2026-11: 563
-  2026-12: 215
+  2026-12: 243

@@ -9,12 +9,12 @@ platforms:
 tags:
   - Communication - Email - Complete Solutions
 source_code_url: https://github.com/zone-eu/wildduck
-stargazers_count: 2116
-updated_at: '2026-12-09'
+stargazers_count: 2115
+updated_at: '2026-12-14'
 archived: false
 current_release:
-  tag: v1.56.0
-  published_at: '2026-12-09'
+  tag: v1.56.1
+  published_at: '2026-12-14'
 commit_history:
   2026-01: 31
   2026-02: 13
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 21
   2026-10: 103
   2026-11: 16
-  2026-12: 4
+  2026-12: 7

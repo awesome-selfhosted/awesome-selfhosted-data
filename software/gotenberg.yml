@@ -10,12 +10,12 @@ tags:
   - Document Management
   - Automation
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/gotenberg.webp
-stargazers_count: 13765
-updated_at: '2026-12-11'
+stargazers_count: 13785
+updated_at: '2026-12-13'
 archived: false
 current_release:
-  tag: v9.13.0
-  published_at: '2026-12-08'
+  tag: v9.13.1
+  published_at: '2026-12-13'
 commit_history:
   2026-01: 13
   2026-02: 21
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 50
   2026-10: 40
   2026-11: 283
-  2026-12: 12
+  2026-12: 14

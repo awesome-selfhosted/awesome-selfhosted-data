@@ -9,12 +9,12 @@ tags:
   - Password Managers
 source_code_url: https://github.com/nilsteampassnet/TeamPass
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/teampass.webp
-stargazers_count: 1915
-updated_at: '2026-12-10'
+stargazers_count: 1916
+updated_at: '2026-12-13'
 archived: false
 current_release:
-  tag: 3.2.4.8
-  published_at: '2026-12-10'
+  tag: 3.2.5.0
+  published_at: '2026-12-13'
 commit_history:
   2026-01: 331
   2026-02: 205
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 263
   2026-10: 387
   2026-11: 357
-  2026-12: 144
+  2026-12: 225

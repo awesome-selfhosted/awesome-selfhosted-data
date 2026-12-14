@@ -12,12 +12,12 @@ tags:
   - Polls and Events
 demo_url: https://opnform.com/forms/create/guest
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/opnform.webp
-stargazers_count: 4062
-updated_at: '2026-12-09'
+stargazers_count: 4069
+updated_at: '2026-12-12'
 archived: false
 current_release:
-  tag: v2.8.8
-  published_at: '2026-12-08'
+  tag: v2.8.9
+  published_at: '2026-12-12'
 commit_history:
   2026-01: 39
   2026-02: 20
@@ -30,4 +30,4 @@ commit_history:
   2026-09: 21
   2026-10: 40
   2026-11: 42
-  2026-12: 13
+  2026-12: 26

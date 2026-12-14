@@ -1,7 +1,7 @@
 name: "Open Quality Hub"
 website_url: "https://github.com/saadfikri/OpenQualityHub"
 source_code_url: "https://github.com/saadfikri/OpenQualityHub"
-description: "Test management platform for teams running JUnit, Playwright, Cypress, TestNG or Maestro. Aggregates results, tracks flaky tests, surfaces AI failure analysis, and blocks releases when pass rate drops below threshold."
+description: "Quality gate and test reporting platform. Aggregates CI results from JUnit, Playwright, Cypress, TestNG and Maestro; tracks flaky tests; surfaces AI failure analysis; blocks releases when pass rate drops below threshold."
 licenses:
   - AGPL-3.0
 platforms:

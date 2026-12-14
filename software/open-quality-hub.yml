@@ -1,7 +1,7 @@
 name: "Open Quality Hub"
 website_url: "https://github.com/saadfikri/OpenQualityHub"
 source_code_url: "https://github.com/saadfikri/OpenQualityHub"
-description: "Quality engineering and test management platform with multi-framework test import (JUnit, Playwright, Cypress, TestNG, Maestro), flaky test detection, AI-powered failure analysis, release quality gates, and Slack/Teams notifications."
+description: "Test management platform for teams running JUnit, Playwright, Cypress, TestNG or Maestro. Aggregates results, tracks flaky tests, surfaces AI failure analysis, and blocks releases when pass rate drops below threshold."
 licenses:
   - AGPL-3.0
 platforms:

@@ -1,0 +1,13 @@
+name: lifeGLANCE
+website_url: https://www.glance-apps.com/apps/lifeglance
+source_code_url: https://github.com/krelltunez/lifeGLANCE
+description: Zoomable personal timeline of life milestones, past and future, for your own life or other people's. Works offline in the browser, with optional WebDAV or GLANCEvault sync.
+licenses:
+  - MIT
+platforms:
+  - Javascript
+  - Docker
+tags:
+  - Miscellaneous
+demo_url: https://lifeglance.app
+related_software_url: https://github.com/glance-apps/glance-vault

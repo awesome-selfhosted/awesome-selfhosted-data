@@ -10,12 +10,12 @@ tags:
   - Communication - Custom Communication Systems
 source_code_url: https://github.com/novuhq/novu/
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/novu.webp
-stargazers_count: 40510
-updated_at: '2026-12-14'
+stargazers_count: 40512
+updated_at: '2026-12-15'
 archived: false
 current_release:
-  tag: '@novu/framework@v2.15.1'
-  published_at: '2026-12-07'
+  tag: '@novu/react-native@v3.22.0'
+  published_at: '2026-12-15'
 commit_history:
   2026-01: 114
   2026-02: 104
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 144
   2026-10: 265
   2026-11: 296
-  2026-12: 166
+  2026-12: 195

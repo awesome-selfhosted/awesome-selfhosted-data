@@ -10,11 +10,11 @@ tags:
 source_code_url: https://github.com/fccview/cronmaster
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/cronmaster.webp
 stargazers_count: 1420
-updated_at: '2026-12-13'
+updated_at: '2026-12-15'
 archived: false
 current_release:
-  tag: 2.5.0
-  published_at: '2026-12-13'
+  tag: 2.5.1
+  published_at: '2026-12-15'
 commit_history:
   2026-01: 13
   2026-02: 3
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 0
   2026-10: 74
   2026-11: 7
-  2026-12: 16
+  2026-12: 20

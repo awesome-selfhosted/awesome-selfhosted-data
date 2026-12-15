@@ -11,8 +11,8 @@ platforms:
 tags:
   - Content Management Systems (CMS)
 depends_3rdparty: true
-stargazers_count: 761
-updated_at: '2026-12-14'
+stargazers_count: 760
+updated_at: '2026-12-15'
 archived: false
 current_release:
   tag: v3.6
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 22
   2026-10: 23
   2026-11: 39
-  2026-12: 20
+  2026-12: 21

@@ -13,12 +13,12 @@ tags:
 depends_3rdparty: true
 icon_url: https://gitbot.eu/images/logo.png
 stargazers_count: 212
-updated_at: '2026-12-04'
+updated_at: '2026-12-15'
 archived: false
 current_release:
-  tag: 1.34.0
-  published_at: '2026-12-04'
+  tag: 1.35.0
+  published_at: '2026-12-15'
 commit_history:
   2026-10: 240
   2026-11: 201
-  2026-12: 67
+  2026-12: 156

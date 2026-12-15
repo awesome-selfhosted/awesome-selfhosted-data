@@ -10,11 +10,11 @@ tags:
   - Automation
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/gocron.webp
 stargazers_count: 631
-updated_at: '2026-12-12'
+updated_at: '2026-12-15'
 archived: false
 current_release:
-  tag: v0.15.1
-  published_at: '2026-12-11'
+  tag: v0.15.3
+  published_at: '2026-12-15'
 commit_history:
   2026-01: 13
   2026-02: 7
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 58
   2026-10: 33
   2026-11: 12
-  2026-12: 23
+  2026-12: 39

@@ -10,8 +10,8 @@ tags:
 source_code_url: https://github.com/btcpayserver/btcpayserver
 demo_url: https://mainnet.demo.btcpayserver.org/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/btcpay-server.webp
-stargazers_count: 7971
-updated_at: '2026-12-14'
+stargazers_count: 7977
+updated_at: '2026-12-15'
 archived: false
 current_release:
   tag: v2.5.0
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 79
   2026-10: 247
   2026-11: 118
-  2026-12: 87
+  2026-12: 88

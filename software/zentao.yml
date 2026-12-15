@@ -8,12 +8,12 @@ platforms:
 tags:
   - Software Development - Project Management
 source_code_url: https://github.com/easysoft/zentaopms
-stargazers_count: 1739
-updated_at: '2026-11-04'
+stargazers_count: 1740
+updated_at: '2026-12-15'
 archived: false
 current_release:
-  tag: zentaopms_22.6_20260917
-  published_at: '2026-10-21'
+  tag: zentaopms_23.0_20261214
+  published_at: '2026-12-15'
 commit_history:
   2026-01: 567
   2026-02: 361
@@ -24,6 +24,6 @@ commit_history:
   2026-07: 1146
   2026-08: 994
   2026-09: 1289
-  2026-10: 675
-  2026-11: 57
-  2026-12: 0
+  2026-10: 1055
+  2026-11: 1583
+  2026-12: 557

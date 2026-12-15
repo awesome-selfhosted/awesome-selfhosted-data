@@ -10,12 +10,12 @@ platforms:
   - Docker
 tags:
   - Web Servers
-stargazers_count: 2446
+stargazers_count: 2448
 updated_at: '2026-12-06'
 archived: false
 current_release:
-  tag: v2.44.3
-  published_at: '2026-11-15'
+  tag: v2.44.4
+  published_at: '2026-12-15'
 commit_history:
   2026-01: 5
   2026-02: 14

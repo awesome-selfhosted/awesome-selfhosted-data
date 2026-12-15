@@ -11,8 +11,8 @@ tags:
   - Search Engines
 source_code_url: https://github.com/meilisearch/MeiliSearch
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/meilisearch.webp
-stargazers_count: 60214
-updated_at: '2026-12-10'
+stargazers_count: 60224
+updated_at: '2026-12-14'
 archived: false
 current_release:
   tag: v1.60.1
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 132
   2026-10: 152
   2026-11: 141
-  2026-12: 79
+  2026-12: 85

@@ -10,11 +10,11 @@ tags:
   - Content Management Systems (CMS)
 source_code_url: https://github.com/pimcore/pimcore
 stargazers_count: 3899
-updated_at: '2026-12-14'
+updated_at: '2026-12-15'
 archived: false
 current_release:
-  tag: v2026.3.9
-  published_at: '2026-12-10'
+  tag: v2026.4.0
+  published_at: '2026-12-15'
 commit_history:
   2026-01: 28
   2026-02: 14
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 91
   2026-10: 175
   2026-11: 200
-  2026-12: 64
+  2026-12: 76

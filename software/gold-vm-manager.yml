@@ -1,0 +1,11 @@
+name: Gold VM Manager
+website_url: "https://goldvmmanager.com/"
+source_code_url: "https://github.com/wbw20000/gold-vm-manager"
+description: "Free, open-source VM manager that runs AI coding agents (Claude Code, Codex) in isolated Debian/macOS VMs on Apple Silicon Macs and Windows, with anti-ban session infrastructure and optional sub-agent orchestration."
+licenses:
+  - MIT
+platforms:
+  - deb
+  - unknown
+tags:
+  - Generative Artificial Intelligence (GenAI)

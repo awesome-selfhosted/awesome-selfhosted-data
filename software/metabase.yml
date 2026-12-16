@@ -10,12 +10,12 @@ tags:
   - Analytics
 source_code_url: https://github.com/metabase/metabase
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/metabase.webp
-stargazers_count: 50954
-updated_at: '2026-12-15'
+stargazers_count: 50966
+updated_at: '2026-12-16'
 archived: false
 current_release:
-  tag: v0.65.10
-  published_at: '2026-12-15'
+  tag: v0.66.1
+  published_at: '2026-12-16'
 commit_history:
   2026-01: 482
   2026-02: 492
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 666
   2026-10: 934
   2026-11: 862
-  2026-12: 630
+  2026-12: 642

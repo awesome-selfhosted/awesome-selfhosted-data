@@ -10,12 +10,12 @@ platforms:
 tags:
   - Maps and Global Positioning System (GPS)
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/air-trail.webp
-stargazers_count: 1764
+stargazers_count: 1765
 updated_at: '2026-12-15'
 archived: false
 current_release:
-  tag: v3.15.0
-  published_at: '2026-12-13'
+  tag: v3.15.1
+  published_at: '2026-12-15'
 commit_history:
   2026-01: 66
   2026-02: 31

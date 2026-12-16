@@ -9,8 +9,8 @@ tags:
   - Automation
 source_code_url: https://github.com/kestra-io/kestra
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/kestra.webp
-stargazers_count: 30530
-updated_at: '2026-12-15'
+stargazers_count: 30535
+updated_at: '2026-12-16'
 archived: false
 current_release:
   tag: v2.1.1
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 523
   2026-10: 905
   2026-11: 744
-  2026-12: 250
+  2026-12: 260

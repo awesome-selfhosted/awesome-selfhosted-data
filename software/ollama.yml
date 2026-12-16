@@ -10,8 +10,8 @@ platforms:
 tags:
   - Generative Artificial Intelligence (GenAI)
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/ollama.webp
-stargazers_count: 190273
-updated_at: '2026-12-15'
+stargazers_count: 190345
+updated_at: '2026-12-16'
 archived: false
 current_release:
   tag: v0.40.22
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 110
   2026-10: 155
   2026-11: 64
-  2026-12: 105
+  2026-12: 117

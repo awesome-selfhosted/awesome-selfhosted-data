@@ -9,11 +9,11 @@ tags:
   - Document Management - Institutional Repository and Digital Library Software
 source_code_url: https://github.com/DSpace/DSpace
 stargazers_count: 1121
-updated_at: '2026-12-09'
+updated_at: '2026-12-15'
 archived: false
 current_release:
-  tag: dspace-10.1
-  published_at: '2026-09-14'
+  tag: dspace-10.2
+  published_at: '2026-12-15'
 commit_history:
   2026-01: 45
   2026-02: 132
@@ -24,6 +24,6 @@ commit_history:
   2026-07: 183
   2026-08: 262
   2026-09: 257
-  2026-10: 58
-  2026-11: 40
-  2026-12: 46
+  2026-10: 237
+  2026-11: 153
+  2026-12: 205

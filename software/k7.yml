@@ -1,0 +1,12 @@
+name: K7
+website_url: https://github.com/kaybi-gh/K7
+description: Media server for movies, series, and music. Offers server-to-server federation, opt-in social features (reviews, history, lists), admin-defined defaults with user overrides, and native PostgreSQL and OIDC support.
+licenses:
+  - AGPL-3.0
+platforms:
+  - C#
+  - Docker
+tags:
+  - Media Streaming - Multimedia Streaming
+source_code_url: https://github.com/kaybi-gh/K7
+demo_url: https://k7.kaybi.dev

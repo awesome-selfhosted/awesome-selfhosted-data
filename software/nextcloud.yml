@@ -14,7 +14,7 @@ related_software_url: https://apps.nextcloud.com
 demo_url: https://try.nextcloud.com/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/nextcloud.webp
 stargazers_count: 37873
-updated_at: '2026-12-16'
+updated_at: '2026-12-17'
 archived: false
 current_release:
   tag: v35.0.4
@@ -30,5 +30,5 @@ commit_history:
   2026-08: 873
   2026-09: 919
   2026-10: 834
-  2026-11: 823
-  2026-12: 952
+  2026-11: 827
+  2026-12: 1054

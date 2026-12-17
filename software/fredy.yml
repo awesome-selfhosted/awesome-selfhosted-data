@@ -11,12 +11,12 @@ depends_3rdparty: true
 tags:
   - Automation
 demo_url: https://fredy-demo.orange-coding.net
-stargazers_count: 1714
-updated_at: '2026-12-15'
+stargazers_count: 1715
+updated_at: '2026-12-16'
 archived: false
 current_release:
-  tag: 32.1.0
-  published_at: '2026-12-15'
+  tag: 32.2.0
+  published_at: '2026-12-16'
 commit_history:
   2026-01: 29
   2026-02: 19
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 99
   2026-10: 49
   2026-11: 68
-  2026-12: 37
+  2026-12: 44

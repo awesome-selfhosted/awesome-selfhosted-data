@@ -10,11 +10,11 @@ tags:
   - Remote Access
 source_code_url: https://github.com/firezone/firezone
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/firezone.webp
-stargazers_count: 9223
-updated_at: '2026-12-16'
+stargazers_count: 9221
+updated_at: '2026-12-17'
 archived: false
 current_release:
-  tag: gateway-1.6.7
+  tag: gui-client-1.5.23
   published_at: '2026-12-16'
 commit_history:
   2026-01: 286
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 485
   2026-10: 435
   2026-11: 609
-  2026-12: 238
+  2026-12: 247

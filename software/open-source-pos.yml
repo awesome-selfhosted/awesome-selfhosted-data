@@ -8,12 +8,12 @@ platforms:
 tags:
   - E-commerce
 source_code_url: https://github.com/opensourcepos/opensourcepos
-stargazers_count: 4555
+stargazers_count: 4558
 updated_at: '2026-12-16'
 archived: false
 current_release:
-  tag: 3.4.3
-  published_at: '2026-10-22'
+  tag: 3.4.4
+  published_at: '2026-12-16'
 commit_history:
   2026-01: 1
   2026-02: 2
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 31
   2026-10: 92
   2026-11: 37
-  2026-12: 22
+  2026-12: 30

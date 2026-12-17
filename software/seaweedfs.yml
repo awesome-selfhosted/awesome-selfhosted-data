@@ -9,8 +9,8 @@ tags:
   - File Transfer - Object Storage & File Servers
 source_code_url: https://github.com/seaweedfs/seaweedfs
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/seaweedfs.webp
-stargazers_count: 36610
-updated_at: '2026-12-16'
+stargazers_count: 36624
+updated_at: '2026-12-17'
 archived: false
 current_release:
   tag: '4.58'
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 358
   2026-10: 620
   2026-11: 4260
-  2026-12: 1201
+  2026-12: 1215

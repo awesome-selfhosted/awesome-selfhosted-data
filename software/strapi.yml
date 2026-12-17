@@ -9,12 +9,12 @@ tags:
   - Content Management Systems (CMS)
 source_code_url: https://github.com/strapi/strapi
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/strapi.webp
-stargazers_count: 73630
+stargazers_count: 73629
 updated_at: '2026-12-16'
 archived: false
 current_release:
-  tag: v5.66.0
-  published_at: '2026-12-09'
+  tag: v5.67.0
+  published_at: '2026-12-16'
 commit_history:
   2026-01: 72
   2026-02: 93
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 195
   2026-10: 257
   2026-11: 509
-  2026-12: 238
+  2026-12: 258

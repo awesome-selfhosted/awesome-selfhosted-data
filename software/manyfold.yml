@@ -10,11 +10,11 @@ tags:
 source_code_url: https://github.com/manyfold3d/manyfold
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/manyfold.webp
 stargazers_count: 2291
-updated_at: '2026-12-15'
+updated_at: '2026-12-16'
 archived: false
 current_release:
-  tag: v0.154.4
-  published_at: '2026-11-24'
+  tag: v0.155.0
+  published_at: '2026-12-16'
 commit_history:
   2026-01: 366
   2026-02: 412
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 480
   2026-10: 514
   2026-11: 506
-  2026-12: 130
+  2026-12: 144

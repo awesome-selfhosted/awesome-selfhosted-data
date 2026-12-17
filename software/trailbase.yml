@@ -10,12 +10,12 @@ tags:
   - Software Development - Low Code
 source_code_url: https://github.com/trailbaseio/trailbase
 demo_url: https://demo.trailbase.io
-stargazers_count: 5808
-updated_at: '2026-12-14'
+stargazers_count: 5809
+updated_at: '2026-12-16'
 archived: false
 current_release:
-  tag: v0.37.7
-  published_at: '2026-12-14'
+  tag: v0.38.0
+  published_at: '2026-12-16'
 commit_history:
   2026-01: 74
   2026-02: 76
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 160
   2026-10: 107
   2026-11: 100
-  2026-12: 25
+  2026-12: 35

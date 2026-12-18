@@ -1,0 +1,13 @@
+name: Passky
+website_url: https://passky.org
+description: Password manager with encrypted vaults, passkeys, autofill, sharing, and apps for desktop, Android and browsers.
+licenses:
+  - EUPL-1.2
+platforms:
+  - Docker
+  - Bun
+tags:
+  - Password Managers
+source_code_url: https://github.com/Rabbit-Company/Passky-Server
+related_software_url: https://passky.org/download
+icon_url: https://passky.org/images/logo.png

@@ -9,7 +9,7 @@ platforms:
   - Docker
 tags:
   - Internet of Things (IoT)
-depends_3rdparty: false
+depends_3rdparty: true
 demo_url: "https://fugleramme.arnegiacomo.dev/"
 related_software_url: "https://github.com/fugleramme/clients"
 icon_url: "https://raw.githubusercontent.com/arnegiacomo/fugleramme/main/src/fugleramme/web/static/icon-512.png"

@@ -1,0 +1,12 @@
+name: Discuss
+website_url: https://karthikeyankc.github.io/discuss/
+source_code_url: https://github.com/karthikeyankc/discuss
+description: Ultra-lightweight, fast, and flexible SQLite commenting system with a customizable widget, headless mode, full moderation dashboard, spam controls, multi-site support, import/export, and plugins (alternative to Disqus, giscus, Isso, Remark42).
+licenses:
+- AGPL-3.0
+- MIT
+platforms:
+- Nodejs
+tags:
+- Communication - Social Networks and Forums
+demo_url: https://karthikeyankc.github.io/discuss/#live

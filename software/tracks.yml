@@ -8,12 +8,12 @@ platforms:
 tags:
   - Task Management & To-do Lists
 source_code_url: https://github.com/TracksApp/tracks
-stargazers_count: 1240
-updated_at: '2026-08-03'
+stargazers_count: 1239
+updated_at: '2026-12-16'
 archived: false
 current_release:
-  tag: v2.7.1
-  published_at: '2024-07-25'
+  tag: v2.8.0
+  published_at: '2026-12-16'
 commit_history:
   2026-01: 22
   2026-02: 5
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 0
-  2026-12: 0
+  2026-12: 21

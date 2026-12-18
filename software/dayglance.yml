@@ -1,5 +1,5 @@
 name: dayGLANCE
-website_url: https://dayglance.app
+website_url: https://www.glance-apps.com/apps/dayglance
 source_code_url: https://github.com/krelltunez/dayGLANCE
 description: Day planner with drag-and-drop time blocking, inbox, recurring tasks, habits, routines, goals, projects and Pomodoro focus mode, plus iCal and CalDAV calendar sync. Data stays in the browser, with optional WebDAV or GLANCEvault sync.
 licenses:
@@ -10,13 +10,14 @@ platforms:
 tags:
   - Task Management & To-do Lists
   - Calendar & Contacts
+demo_url: https://dayglance.app
 related_software_url: https://github.com/glance-apps/glance-vault
-stargazers_count: 205
-updated_at: '2026-12-11'
+stargazers_count: 208
+updated_at: '2026-12-17'
 archived: false
 current_release:
-  tag: v5.19.0
-  published_at: '2026-12-08'
+  tag: v5.20.0
+  published_at: '2026-12-14'
 commit_history:
   2026-06: 475
   2026-07: 520
@@ -24,4 +25,4 @@ commit_history:
   2026-09: 942
   2026-10: 825
   2026-11: 425
-  2026-12: 175
+  2026-12: 283

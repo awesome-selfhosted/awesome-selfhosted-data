@@ -9,12 +9,12 @@ platforms:
 tags:
   - Proxy
 source_code_url: https://github.com/OutlineFoundation/outline-server
-stargazers_count: 6263
-updated_at: '2026-12-07'
+stargazers_count: 6265
+updated_at: '2026-12-16'
 archived: false
 current_release:
-  tag: server-v1.12.3
-  published_at: '2025-02-24'
+  tag: server-v1.13.0
+  published_at: '2026-11-19'
 commit_history:
   2026-01: 7
   2026-02: 1
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 0
   2026-10: 1
   2026-11: 11
-  2026-12: 1
+  2026-12: 2

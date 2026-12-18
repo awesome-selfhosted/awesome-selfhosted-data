@@ -9,12 +9,12 @@ tags:
   - Internet of Things (IoT)
 source_code_url: https://github.com/openremote/core
 demo_url: https://demo.openremote.io/
-stargazers_count: 2228
-updated_at: '2026-12-11'
+stargazers_count: 2234
+updated_at: '2026-12-16'
 archived: false
 current_release:
-  tag: 1.35.1
-  published_at: '2026-12-01'
+  tag: 1.36.0
+  published_at: '2026-12-14'
 commit_history:
   2026-01: 46
   2026-02: 54
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 82
   2026-10: 96
   2026-11: 67
-  2026-12: 38
+  2026-12: 49

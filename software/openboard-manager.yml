@@ -1,0 +1,18 @@
+name: "OpenBoard Manager"
+website_url: "https://www.papayasfamily.com/OpenBoard"
+source_code_url: "https://github.com/jmatamoros99/OpenBoard-Manager/"
+description: "Self-hosted Product & Project Management solution featuring Kanban Boards, Roadmap & Sprint Planning, Retrospectives, Decision Log, Risk Management, Lean Canvas, Business Model Canvas and SWOT Analysis. No Board/Card limits. No tracking"
+licenses:
+  - AGPL-3.0
+platforms:
+  - Javasript
+  - Python
+  - Docker
+tags:
+  - resource-planning
+  - self-hosting-solutions
+  - software-development--project-management
+  - ticketing
+depends_3rdparty: false
+related_software_url: "https://www.papayasfamily.com/OpenBoard#modules"
+icon_url: "https://www.papayasfamily.com/OpenBoard_favicon.svg"

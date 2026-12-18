@@ -1,1 +1,11 @@
-
+name: sun2000-modbus-cache
+website_url: https://www.cloudapp.dev/caching-huawei-sun2000-modbus-home-assistant
+source_code_url: https://github.com/cloudapp-dev/sun2000-modbus-cache
+description: A Modbus TCP cache and write-through proxy for my Huawei SUN2000 inverter. Multiple clients share one polling loop. The proxy uses only the Python standard library.
+licenses:
+  - MIT
+platforms:
+  - Python
+  - Docker
+tags:
+  - Internet of Things (IoT)

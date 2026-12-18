@@ -1,7 +1,7 @@
 name: "Nightingale"
 website_url: "https://nightingale.cafe/"
 source_code_url: "https://github.com/rzru/nightingale"
-description: "Machine learning powered karaoke app with synchronized lyrics, pitch scoring, and self-hosted web mode."
+description: "Machine learning powered karaoke app with synchronized lyrics and pitch scoring."
 licenses:
   - GPL-3.0
 platforms:

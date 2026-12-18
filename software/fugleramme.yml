@@ -9,7 +9,6 @@ platforms:
   - Docker
 tags:
   - Internet of Things (IoT)
-  - Personal Dashboards
 depends_3rdparty: false
 demo_url: "https://fugleramme.arnegiacomo.dev/"
 related_software_url: "https://github.com/fugleramme/clients"

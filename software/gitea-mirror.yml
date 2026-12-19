@@ -1,0 +1,14 @@
+name: Gitea Mirror
+website_url: https://gitea-mirror.raylabs.io
+description: Mirror repositories from GitHub, GitLab, Gitea, Forgejo or any git URL into Gitea or Forgejo on a schedule, with issues, pull requests, releases, wikis and container images.
+licenses:
+  - AGPL-3.0
+platforms:
+  - Nodejs
+  - Docker
+  - K8S
+  - Nix
+tags:
+  - Archiving and Digital Preservation (DP)
+  - Software Development - Project Management
+source_code_url: https://github.com/RayLabsHQ/gitea-mirror

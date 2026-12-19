@@ -1,0 +1,13 @@
+name: "Kagelin"
+website_url: "https://kagelin.app"
+source_code_url: "https://github.com/Achyuth072/kagelin"
+description: "Local-first tasks, Loophabit style tracking, 15-minute calendar time-blocking, and focus timer with optional client-side E2EE sync and SQLite self-hosting (alternative to Todoist, TickTick)."
+licenses:
+  - AGPL-3.0
+platforms:
+  - Docker
+  - Nodejs
+tags:
+  - Task Management & To-do Lists
+demo_url: "https://app.kagelin.app/?start=guest"
+icon_url: "https://raw.githubusercontent.com/Achyuth072/kagelin/main/public/kagelin-icon.png"

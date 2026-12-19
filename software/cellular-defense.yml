@@ -1,0 +1,33 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# DRAFT submission for awesome-selfhosted/awesome-selfhosted-data
+# Submit this as:  software/cellular-defense.yml   (kebab-case filename)
+#
+# BEFORE SUBMITTING — two gates (see honest-traffic-plan.md):
+#   1. Maintainers ask AI agents NOT to open PRs/issues. Submit this yourself,
+#      as a human PR ("Create a new file" in the repo UI -> new branch -> PR),
+#      or open an issue if you'd rather not PR.
+#   2. Rule: "first released more than 4 months ago." The PUBLIC repo dates to
+#      2026-08-15, so it clears the bar ~2026-12-15 (or ~2026-11-18 if they
+#      accept the 2026-07-18 defensive-disclosure date). The older June repos
+#      are private and won't count as a public release.
+#
+# Verify before opening the PR:
+#   - platforms values match platforms/nodejs.yml and platforms/javascript.yml
+#     display names (expected "Node.js" / "JavaScript").
+#   - description is < 250 chars, sentence case, no "open-source/free/self-hosted".
+# ─────────────────────────────────────────────────────────────────────────────
+
+name: "Cellular Defense"
+website_url: "https://cellulardefense.net"
+source_code_url: "https://github.com/Enthropic-Data-LLC/cd-vanilla-public"
+description: "Encrypted document format (.cell): files are sealed in the browser, so the server stores only ciphertext, never the filename, type or size. Includes a reference implementation, a CLI and an independent verifier written from the spec."
+licenses:
+  - AGPL-3.0
+platforms:
+  - Node.js
+  - JavaScript
+tags:
+  # First tag is what single-page mode files it under — chosen deliberately.
+  - File Transfer & Synchronization
+  - Document Management
+depends_3rdparty: false

@@ -1,0 +1,12 @@
+name: LiteLLM
+website_url: https://docs.litellm.ai/?utm_source=awesome-list&utm_medium=curated-list&utm_campaign=bucket4-awesome-lists
+source_code_url: https://github.com/BerriAI/litellm
+description: Self-hosted AI and MCP Gateway unifying 140+ LLM providers with virtual keys, SSO, budgets, fallbacks, and guardrails.
+licenses:
+  - MIT
+platforms:
+  - Docker
+  - Python
+  - Rust
+tags:
+  - Generative Artificial Intelligence (GenAI)

@@ -1,0 +1,13 @@
+name: lastGLANCE
+website_url: https://www.glance-apps.com/apps/lastglance
+source_code_url: https://github.com/krelltunez/lastGLANCE
+description: Recency tracker for chores, upkeep and the people you mean to stay in touch with. Set a cadence per item, log completions and see what has slipped. Works offline in the browser, with optional WebDAV or GLANCEvault sync.
+licenses:
+  - MIT
+platforms:
+  - Javascript
+  - Docker
+tags:
+  - Task Management & To-do Lists
+demo_url: https://lastglance.app
+related_software_url: https://github.com/glance-apps/glance-vault

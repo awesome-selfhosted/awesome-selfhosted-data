@@ -1,0 +1,11 @@
+name: Rurdesk
+website_url: https://rurdesk.com/
+source_code_url: https://github.com/bitmaster-sk/rurdesk
+description: Task tracker where AI agents work as team members. You assign a task to an agent and the agent implements it using spec-driven development and the wiki as internal memory, and returns a PR.
+licenses:
+  - AGPL-3.0
+platforms:
+  - Docker
+  - Go
+tags:
+  - Software Development - Project Management

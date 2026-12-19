@@ -1,0 +1,12 @@
+name: Genfeed
+website_url: https://genfeed.ai
+description: Your content agent studio for everything you publish
+licenses:
+  - AGPL-3.0
+platforms:
+  - Docker
+tags:
+  - Generative Artificial Intelligence (GenAI)
+source_code_url: https://github.com/genfeedai/genfeed.ai
+icon_url: https://cdn.genfeed.ai/assets/branding/logo.jpg
+depends_3rdparty: true

@@ -7,8 +7,6 @@ licenses:
   - AGPL-3.0
 platforms:
   - Docker
-  - Go
-  - Rust
 tags:
   - Web Servers
 icon_url: https://raw.githubusercontent.com/Rain-kl/OpenFlare/main/frontend/public/icon.png

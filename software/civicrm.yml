@@ -1,0 +1,15 @@
+name: "CiviCRM"
+website_url: "https://civicrm.org"
+source_code_url: "https://github.com/civicrm/civicrm-core"
+description: "Enterprise-level CRM platform for nonprofits, NGOs, associations, clubs & churches. Rivals commercial software for fundraising, communications, events, memberships, volunteers, campaigns and cases. Fully customizable and extensible."
+licenses:
+  - AGPL-3.0
+platforms:
+  - PHP
+tags:
+  - Customer Relationship Management (CRM)
+  - Communication - Email - Mailing Lists and Newsletters
+  - Polls and Events
+demo_url: "https://civicrm.com/demo/"
+related_software_url: "https://civicrm.org/extensions"
+icon_url: "https://raw.githubusercontent.com/civicrm/civicrm-core/73a363159f108ef9c29ad06d635f9b67360772c0/i/logo_lg.png"

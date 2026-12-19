@@ -1,0 +1,11 @@
+name: tela
+website_url: https://telawiki.com
+source_code_url: https://github.com/zcag/tela
+description: Self-hostable, markdown-native team wiki with a built-in MCP. Its Atlas engine turns a git repo or Jira into cited, coverage-audited docs.
+licenses:
+  - AGPL-3.0
+platforms:
+  - Go
+  - Docker
+tags:
+  - Wikis

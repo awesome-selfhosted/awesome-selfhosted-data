@@ -1,0 +1,14 @@
+name: "Data Crow"
+website_url: "https://datacrow.org"
+source_code_url: "https://datacrow.org/code/"
+description: "Collection manager and inventory software for media and anything else."
+licenses:
+  - GPL-3.0
+platforms:
+  - Java
+  - Docker
+tags:
+  - Inventory Management
+  - Media Management
+  - Document Management
+icon_url: "https://datacrow.org/wp-content/uploads/datacrow.png"

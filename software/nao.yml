@@ -1,0 +1,14 @@
+name: nao
+website_url: https://getnao.io/
+description: Framework for data teams to build their analytics agent - define your data context layer, let anyone ask questions about your company data and build their dashboards with agents.
+licenses:
+  - Apache-2.0
+platforms:
+  - Docker
+  - K8S
+  - Python
+tags:
+  - Analytics
+  - Generative Artificial Intelligence (GenAI)
+source_code_url: https://github.com/getnao/nao
+icon_url: https://avatars.githubusercontent.com/u/174858057?s=256

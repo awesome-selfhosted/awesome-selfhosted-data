@@ -1,0 +1,14 @@
+name: "Mixpost"
+website_url: "https://mixpost.app"
+source_code_url: "https://github.com/inovector/mixpost"
+description: "Plan, publish and measure your social media in one place (alternative to Buffer, Hootsuite, Metricool, Sprout Social)."
+licenses:
+  - AGPL-3.0
+platforms:
+  - PHP
+  - Docker
+tags:
+  - Analytics
+  - Automation
+depends_3rdparty: true
+icon_url: "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mixpost.png"

@@ -1,0 +1,13 @@
+name: "Nightingale"
+website_url: "https://nightingale.cafe/"
+source_code_url: "https://github.com/rzru/nightingale"
+description: "Machine learning powered karaoke app with synchronized lyrics and pitch scoring."
+licenses:
+  - GPL-3.0
+platforms:
+  - Docker
+  - Rust
+tags:
+  - Media Management
+  - Media Streaming - Audio Streaming
+icon_url: "https://raw.githubusercontent.com/rzru/nightingale/master/client/src/assets/images/logo_square.png"

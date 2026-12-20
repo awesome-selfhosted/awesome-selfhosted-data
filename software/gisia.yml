@@ -4,7 +4,6 @@ description: Lightweight personal DevOps platform provides Git hosting, CI/CD, i
 licenses:
   - AGPL-3.0
 platforms:
-  - Ruby
   - Docker
 tags:
   - Software Development - Project Management

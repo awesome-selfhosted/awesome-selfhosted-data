@@ -1,0 +1,12 @@
+name: Gisia
+website_url: https://gisia.dev
+description: Lightweight personal DevOps platform provides Git hosting, CI/CD, issues and machine-readable skill files for AI agents.
+licenses:
+  - AGPL-3.0
+platforms:
+  - Ruby
+  - Docker
+tags:
+  - Software Development - Project Management
+source_code_url: https://github.com/gisiahq/gisia
+icon_url: https://raw.githubusercontent.com/gisiahq/gisia/main/public/icon.png

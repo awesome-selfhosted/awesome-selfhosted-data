@@ -8,12 +8,12 @@ platforms:
 tags:
   - Time Tracking
 source_code_url: https://github.com/ActivityWatch/activitywatch
-stargazers_count: 20110
-updated_at: '2026-12-16'
+stargazers_count: 20141
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: v0.14.3
-  published_at: '2026-11-15'
+  tag: v0.14.4
+  published_at: '2026-12-17'
 commit_history:
   2026-01: 0
   2026-02: 3
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 38
   2026-10: 44
   2026-11: 16
-  2026-12: 36
+  2026-12: 39

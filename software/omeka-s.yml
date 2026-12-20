@@ -8,12 +8,12 @@ platforms:
 tags:
   - Archiving and Digital Preservation (DP)
 source_code_url: https://github.com/omeka/omeka-s
-stargazers_count: 539
-updated_at: '2026-12-16'
+stargazers_count: 540
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: v4.2.1
-  published_at: '2026-06-18'
+  tag: v4.3.0
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 16
   2026-02: 5
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 20
   2026-10: 9
   2026-11: 11
-  2026-12: 32
+  2026-12: 45

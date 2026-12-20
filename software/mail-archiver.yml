@@ -9,12 +9,12 @@ licenses:
 tags:
   - Archiving and Digital Preservation (DP)
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mail-archiver.webp
-stargazers_count: 2351
-updated_at: '2026-12-11'
+stargazers_count: 2357
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: '2611.3'
-  published_at: '2026-11-26'
+  tag: '2612.1'
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 22
   2026-02: 24
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 94
   2026-10: 52
   2026-11: 284
-  2026-12: 8
+  2026-12: 29

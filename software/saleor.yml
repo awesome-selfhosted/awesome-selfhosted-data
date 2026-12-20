@@ -10,12 +10,12 @@ tags:
   - E-commerce
 source_code_url: https://github.com/saleor/saleor
 demo_url: https://demo.saleor.io/
-stargazers_count: 23670
-updated_at: '2026-12-15'
+stargazers_count: 23674
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: 3.23.54
-  published_at: '2026-12-11'
+  tag: 3.23.56
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 24
   2026-02: 62
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 34
   2026-10: 35
   2026-11: 18
-  2026-12: 15
+  2026-12: 21

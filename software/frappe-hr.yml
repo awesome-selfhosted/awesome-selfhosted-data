@@ -11,8 +11,8 @@ platforms:
 tags:
   - Human Resources Management (HRM)
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/frappe-hr.webp
-stargazers_count: 9282
-updated_at: '2026-12-16'
+stargazers_count: 9303
+updated_at: '2026-12-19'
 archived: false
 current_release:
   tag: v15.64.13
@@ -28,5 +28,5 @@ commit_history:
   2026-08: 124
   2026-09: 170
   2026-10: 240
-  2026-11: 187
-  2026-12: 297
+  2026-11: 206
+  2026-12: 328

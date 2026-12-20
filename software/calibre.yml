@@ -11,12 +11,12 @@ tags:
 source_code_url: https://github.com/kovidgoyal/calibre
 demo_url: https://calibre-ebook.com/demo
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/calibre.webp
-stargazers_count: 26763
-updated_at: '2026-12-16'
+stargazers_count: 26797
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: v9.20.0
-  published_at: '2026-12-04'
+  tag: v9.21.0
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 406
   2026-02: 151
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 259
   2026-10: 510
   2026-11: 425
-  2026-12: 986
+  2026-12: 1017

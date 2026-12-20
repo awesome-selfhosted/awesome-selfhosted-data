@@ -9,12 +9,12 @@ platforms:
 tags:
   - Resource Planning
 source_code_url: https://github.com/frappe/erpnext
-stargazers_count: 42220
-updated_at: '2026-12-16'
+stargazers_count: 42281
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: v15.129.1
-  published_at: '2026-12-16'
+  tag: v15.129.3
+  published_at: '2026-12-17'
 commit_history:
   2026-01: 463
   2026-02: 571
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 465
   2026-10: 4333
   2026-11: 4651
-  2026-12: 1832
+  2026-12: 2001

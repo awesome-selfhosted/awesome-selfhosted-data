@@ -10,8 +10,8 @@ tags:
   - Video Surveillance
 depends_3rdparty: false
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/viseron.webp
-stargazers_count: 3757
-updated_at: '2026-12-14'
+stargazers_count: 3761
+updated_at: '2026-12-17'
 archived: false
 current_release:
   tag: v3.7.0
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 158
   2026-10: 165
   2026-11: 103
-  2026-12: 47
+  2026-12: 50

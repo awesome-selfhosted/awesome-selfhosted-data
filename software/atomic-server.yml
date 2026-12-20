@@ -10,12 +10,12 @@ tags:
   - Knowledge Management Tools
 source_code_url: https://github.com/ontola/atomic-server
 demo_url: https://atomicdata.dev/
-stargazers_count: 1652
-updated_at: '2026-12-17'
+stargazers_count: 1656
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: v0.41.5
-  published_at: '2026-12-16'
+  tag: precompiled_671703558e3e0020e4d58761e80ae5b2
+  published_at: '2026-12-17'
 commit_history:
   2026-01: 5
   2026-02: 0
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 632
   2026-10: 144
   2026-11: 107
-  2026-12: 173
+  2026-12: 195

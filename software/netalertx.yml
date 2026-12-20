@@ -9,12 +9,12 @@ platforms:
 tags:
   - Network Utilities
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/netalertx.webp
-stargazers_count: 7529
-updated_at: '2026-12-16'
+stargazers_count: 7535
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: v26.11.1
-  published_at: '2026-11-30'
+  tag: v26.12.0
+  published_at: '2026-12-17'
 commit_history:
   2026-01: 335
   2026-02: 203
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 134
   2026-10: 105
   2026-11: 100
-  2026-12: 48
+  2026-12: 97

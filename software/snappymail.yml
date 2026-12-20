@@ -9,12 +9,12 @@ tags:
   - Communication - Email - Webmail Clients
 source_code_url: https://github.com/the-djmaze/snappymail
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/snappymail.webp
-stargazers_count: 1788
-updated_at: '2026-12-16'
+stargazers_count: 1792
+updated_at: '2026-12-17'
 archived: false
 current_release:
-  tag: v3.3.2
-  published_at: '2026-12-16'
+  tag: v3.3.3
+  published_at: '2026-12-17'
 commit_history:
   2026-01: 0
   2026-02: 0
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 3
   2026-10: 111
   2026-11: 357
-  2026-12: 202
+  2026-12: 212

@@ -9,12 +9,12 @@ tags:
   - Maps and Global Positioning System (GPS)
 source_code_url: https://github.com/Freika/dawarich
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dawarich.webp
-stargazers_count: 11155
-updated_at: '2026-12-10'
+stargazers_count: 11177
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: 1.25.0
-  published_at: '2026-12-10'
+  tag: 1.26.0
+  published_at: '2026-12-19'
 commit_history:
   2026-01: 73
   2026-02: 136
@@ -25,6 +25,6 @@ commit_history:
   2026-07: 437
   2026-08: 530
   2026-09: 652
-  2026-10: 727
-  2026-11: 477
-  2026-12: 48
+  2026-10: 730
+  2026-11: 500
+  2026-12: 319

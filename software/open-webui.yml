@@ -10,12 +10,12 @@ platforms:
 tags:
   - Generative Artificial Intelligence (GenAI)
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/open-webui.webp
-stargazers_count: 161283
-updated_at: '2026-12-07'
+stargazers_count: 161540
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: v0.14.0
-  published_at: '2026-12-07'
+  tag: v0.14.3
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 280
   2026-02: 505
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 508
   2026-10: 1252
   2026-11: 1337
-  2026-12: 434
+  2026-12: 979

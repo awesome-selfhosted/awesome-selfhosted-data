@@ -10,12 +10,12 @@ tags:
   - Resource Planning
 source_code_url: https://github.com/farmOS/farmOS
 demo_url: https://farmos-demo.rootedsolutions.io/
-stargazers_count: 1401
-updated_at: '2026-12-16'
+stargazers_count: 1405
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: 4.1.0
-  published_at: '2026-12-16'
+  tag: 4.1.1
+  published_at: '2026-12-17'
 commit_history:
   2026-01: 105
   2026-02: 40
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 37
   2026-10: 63
   2026-11: 18
-  2026-12: 79
+  2026-12: 94

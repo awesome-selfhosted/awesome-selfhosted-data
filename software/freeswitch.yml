@@ -8,8 +8,8 @@ platforms:
 tags:
   - Communication - SIP
 source_code_url: https://github.com/signalwire/freeswitch
-stargazers_count: 5374
-updated_at: '2026-12-14'
+stargazers_count: 5383
+updated_at: '2026-12-18'
 archived: false
 current_release:
   tag: v1.11.5
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 28
   2026-10: 9
   2026-11: 62
-  2026-12: 14
+  2026-12: 15

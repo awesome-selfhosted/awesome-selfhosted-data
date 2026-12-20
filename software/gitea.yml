@@ -12,12 +12,12 @@ tags:
 source_code_url: https://github.com/go-gitea/gitea
 demo_url: https://gitea.com/explore/repos
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/gitea.webp
-stargazers_count: 59669
-updated_at: '2026-12-16'
+stargazers_count: 59713
+updated_at: '2026-12-20'
 archived: false
 current_release:
-  tag: v28.4.0
-  published_at: '2026-11-15'
+  tag: v28.5.0
+  published_at: '2026-12-17'
 commit_history:
   2026-01: 95
   2026-02: 134
@@ -30,4 +30,4 @@ commit_history:
   2026-09: 151
   2026-10: 266
   2026-11: 242
-  2026-12: 125
+  2026-12: 187

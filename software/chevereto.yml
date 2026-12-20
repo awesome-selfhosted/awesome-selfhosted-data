@@ -10,12 +10,12 @@ tags:
   - Photo Galleries
 source_code_url: https://github.com/chevereto/chevereto
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/chevereto.webp
-stargazers_count: 1032
-updated_at: '2026-12-15'
+stargazers_count: 1040
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: 5.0.0
-  published_at: '2026-12-15'
+  tag: 5.0.2
+  published_at: '2026-12-19'
 commit_history:
   2026-01: 1
   2026-02: 0
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 3
   2026-10: 3
   2026-11: 1
-  2026-12: 3
+  2026-12: 5

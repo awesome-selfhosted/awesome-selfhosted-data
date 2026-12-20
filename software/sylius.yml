@@ -9,12 +9,12 @@ tags:
   - E-commerce
 source_code_url: https://github.com/Sylius/Sylius
 demo_url: https://sylius.com/try/
-stargazers_count: 8583
-updated_at: '2026-12-16'
+stargazers_count: 8584
+updated_at: '2026-12-17'
 archived: false
 current_release:
-  tag: v2.3.4
-  published_at: '2026-12-08'
+  tag: v2.3.5
+  published_at: '2026-12-17'
 commit_history:
   2026-01: 91
   2026-02: 182
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 89
   2026-10: 95
   2026-11: 96
-  2026-12: 52
+  2026-12: 65

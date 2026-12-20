@@ -9,12 +9,12 @@ platforms:
 tags:
   - Time Tracking
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/timetracker.webp
-stargazers_count: 656
-updated_at: '2026-12-16'
+stargazers_count: 658
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: v5.24.0
-  published_at: '2026-12-06'
+  tag: v5.25.0
+  published_at: '2026-12-18'
 commit_history:
   2026-06: 59
   2026-07: 67
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 85
   2026-10: 92
   2026-11: 425
-  2026-12: 99
+  2026-12: 147

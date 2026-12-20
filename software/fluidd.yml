@@ -10,12 +10,12 @@ tags:
   - Manufacturing
 source_code_url: https://github.com/fluidd-core/fluidd
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/fluidd.webp
-stargazers_count: 1864
-updated_at: '2026-12-16'
+stargazers_count: 1867
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: v1.38.2
-  published_at: '2026-12-10'
+  tag: v1.39.0
+  published_at: '2026-12-19'
 commit_history:
   2026-01: 5
   2026-02: 10
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 22
   2026-10: 32
   2026-11: 60
-  2026-12: 56
+  2026-12: 66

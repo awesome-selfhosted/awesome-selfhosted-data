@@ -11,8 +11,8 @@ tags:
 depends_3rdparty: true
 demo_url: https://demo.receiptwrangler.io
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/receipt-wrangler.webp
-stargazers_count: 309
-updated_at: '2026-12-17'
+stargazers_count: 310
+updated_at: '2026-12-20'
 archived: false
 current_release:
   tag: v7.3.0
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 39
   2026-10: 18
   2026-11: 22
-  2026-12: 13
+  2026-12: 14

@@ -10,12 +10,12 @@ platforms:
 tags:
   - Web Servers
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/traefik.webp
-stargazers_count: 65988
-updated_at: '2026-12-15'
+stargazers_count: 66038
+updated_at: '2026-12-17'
 archived: false
 current_release:
-  tag: v3.8.2
-  published_at: '2026-12-10'
+  tag: v3.8.3
+  published_at: '2026-12-17'
 commit_history:
   2026-01: 86
   2026-02: 53
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 109
   2026-10: 93
   2026-11: 93
-  2026-12: 37
+  2026-12: 64

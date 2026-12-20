@@ -10,12 +10,12 @@ tags:
 source_code_url: https://github.com/mastodon/mastodon
 related_software_url: https://github.com/hyperupcall/awesome-mastodon
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mastodon.webp
-stargazers_count: 50684
-updated_at: '2026-12-16'
+stargazers_count: 50754
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: v5.0.2
-  published_at: '2026-12-14'
+  tag: v5.0.4
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 219
   2026-02: 218
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 307
   2026-10: 447
   2026-11: 426
-  2026-12: 204
+  2026-12: 225

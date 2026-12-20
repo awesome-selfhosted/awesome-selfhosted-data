@@ -11,12 +11,12 @@ platforms:
 tags:
   - Network Utilities
 depends_3rdparty: true
-stargazers_count: 2301
+stargazers_count: 2305
 updated_at: '2026-12-15'
 archived: false
 current_release:
-  tag: v3.10.1
-  published_at: '2026-12-08'
+  tag: v3.10.2
+  published_at: '2026-12-17'
 commit_history:
   2026-01: 3
   2026-02: 8

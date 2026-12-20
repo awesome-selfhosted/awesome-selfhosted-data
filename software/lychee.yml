@@ -10,12 +10,12 @@ tags:
   - Photo Galleries
 source_code_url: https://github.com/LycheeOrg/Lychee
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/lychee.webp
-stargazers_count: 4350
-updated_at: '2026-12-16'
+stargazers_count: 4351
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: v7.13.1
-  published_at: '2026-11-20'
+  tag: v7.13.2
+  published_at: '2026-12-17'
 commit_history:
   2026-01: 108
   2026-02: 46
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 102
   2026-10: 88
   2026-11: 83
-  2026-12: 84
+  2026-12: 102

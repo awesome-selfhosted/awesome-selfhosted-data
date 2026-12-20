@@ -9,12 +9,12 @@ platforms:
 tags:
   - Remote Access
 source_code_url: https://github.com/engity-com/bifroest
-stargazers_count: 106
-updated_at: '2026-12-16'
+stargazers_count: 112
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: v1.2.2
-  published_at: '2026-12-16'
+  tag: v1.2.3
+  published_at: '2026-12-19'
 commit_history:
   2026-01: 16
   2026-02: 15
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 59
   2026-10: 63
   2026-11: 90
-  2026-12: 71
+  2026-12: 85

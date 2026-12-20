@@ -12,12 +12,12 @@ tags:
   - File Transfer - Web-based File Managers
   - File Transfer - Object Storage & File Servers
   - URL Shorteners
-stargazers_count: 140
-updated_at: '2026-12-15'
+stargazers_count: 141
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: v3.1.0
-  published_at: '2026-11-13'
+  tag: v3.2.0
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 3
   2026-02: 9
@@ -30,4 +30,4 @@ commit_history:
   2026-09: 30
   2026-10: 42
   2026-11: 59
-  2026-12: 84
+  2026-12: 91

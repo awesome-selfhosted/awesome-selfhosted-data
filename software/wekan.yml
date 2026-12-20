@@ -9,12 +9,12 @@ tags:
   - Task Management & To-do Lists
 source_code_url: https://github.com/wekan/wekan
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wekan.webp
-stargazers_count: 21189
-updated_at: '2026-12-16'
+stargazers_count: 21195
+updated_at: '2026-12-20'
 archived: false
 current_release:
-  tag: v13.64
-  published_at: '2026-12-16'
+  tag: v13.74
+  published_at: '2026-12-20'
 commit_history:
   2026-01: 250
   2026-02: 128
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 9247
   2026-10: 7288
   2026-11: 1817
-  2026-12: 5181
+  2026-12: 5696

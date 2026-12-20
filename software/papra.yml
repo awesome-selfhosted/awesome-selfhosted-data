@@ -11,12 +11,12 @@ tags:
   - Archiving and Digital Preservation (DP)
 demo_url: https://demo.papra.app/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/papra.webp
-stargazers_count: 5851
-updated_at: '2026-12-16'
+stargazers_count: 5854
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: '@papra/cli@0.2.6'
-  published_at: '2026-10-22'
+  tag: '@papra/app@26.8.0'
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 114
   2026-02: 41
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 69
   2026-10: 25
   2026-11: 18
-  2026-12: 15
+  2026-12: 18

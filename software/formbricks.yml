@@ -11,12 +11,12 @@ tags:
   - Polls and Events
 demo_url: https://app.formbricks.com
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/formbricks.webp
-stargazers_count: 13402
-updated_at: '2026-12-16'
+stargazers_count: 13418
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: 6.3.0
-  published_at: '2026-12-16'
+  tag: 6.3.1
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 65
   2026-02: 88
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 234
   2026-10: 243
   2026-11: 293
-  2026-12: 255
+  2026-12: 341

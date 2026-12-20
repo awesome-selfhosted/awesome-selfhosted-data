@@ -11,12 +11,12 @@ tags:
   - Games
 related_software_url: https://bananas.openttd.org/
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/openttd.webp
-stargazers_count: 8601
-updated_at: '2026-12-16'
+stargazers_count: 8610
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: '15.3'
-  published_at: '2026-04-04'
+  tag: '16.0'
+  published_at: '2026-12-19'
 commit_history:
   2026-01: 150
   2026-02: 159
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 87
   2026-10: 67
   2026-11: 108
-  2026-12: 31
+  2026-12: 37

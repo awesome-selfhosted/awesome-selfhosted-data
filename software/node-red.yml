@@ -10,12 +10,12 @@ tags:
   - Internet of Things (IoT)
 source_code_url: https://github.com/node-red/node-red
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/node-red.webp
-stargazers_count: 23979
-updated_at: '2026-12-16'
+stargazers_count: 23994
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: 5.0.11
-  published_at: '2026-12-16'
+  tag: 5.0.12
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 75
   2026-02: 30
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 45
   2026-10: 94
   2026-11: 111
-  2026-12: 40
+  2026-12: 55

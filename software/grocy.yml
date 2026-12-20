@@ -12,12 +12,12 @@ tags:
 source_code_url: https://github.com/grocy/grocy
 demo_url: https://en.demo.grocy.info/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/grocy.webp
-stargazers_count: 9769
-updated_at: '2026-12-13'
+stargazers_count: 9786
+updated_at: '2026-12-20'
 archived: false
 current_release:
-  tag: v4.7.1
-  published_at: '2026-09-04'
+  tag: v4.8.0
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 4
   2026-02: 5
@@ -30,4 +30,4 @@ commit_history:
   2026-09: 14
   2026-10: 0
   2026-11: 6
-  2026-12: 17
+  2026-12: 21

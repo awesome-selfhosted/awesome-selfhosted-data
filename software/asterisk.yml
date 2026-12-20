@@ -10,8 +10,8 @@ tags:
   - Communication - SIP
 source_code_url: https://github.com/asterisk/asterisk
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/asterisk.webp
-stargazers_count: 3763
-updated_at: '2026-12-10'
+stargazers_count: 3772
+updated_at: '2026-12-18'
 archived: false
 current_release:
   tag: certified-22.8-cert6
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 27
   2026-10: 28
   2026-11: 21
-  2026-12: 16
+  2026-12: 24

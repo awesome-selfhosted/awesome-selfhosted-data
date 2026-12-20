@@ -10,12 +10,12 @@ tags:
   - Communication - Email - Complete Solutions
 source_code_url: https://github.com/mailcow/mailcow-dockerized
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mailcow.webp
-stargazers_count: 13937
-updated_at: '2026-12-16'
+stargazers_count: 13951
+updated_at: '2026-12-17'
 archived: false
 current_release:
-  tag: 2026-12
-  published_at: '2026-12-16'
+  tag: 2026-12a
+  published_at: '2026-12-17'
 commit_history:
   2026-01: 25
   2026-02: 14
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 12
   2026-10: 87
   2026-11: 123
-  2026-12: 82
+  2026-12: 90

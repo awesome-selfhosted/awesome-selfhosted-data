@@ -9,12 +9,12 @@ platforms:
 tags:
   - Time Tracking
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/solidtime.webp
-stargazers_count: 9182
+stargazers_count: 9187
 updated_at: '2026-12-17'
 archived: false
 current_release:
-  tag: v0.24.0
-  published_at: '2026-12-10'
+  tag: v0.25.0
+  published_at: '2026-12-17'
 commit_history:
   2026-01: 8
   2026-02: 77
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 39
   2026-10: 68
   2026-11: 56
-  2026-12: 58
+  2026-12: 80

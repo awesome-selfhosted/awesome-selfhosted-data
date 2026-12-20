@@ -10,12 +10,12 @@ tags:
   - Self-hosting Solutions
 source_code_url: https://github.com/getumbrel/umbrel
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/umbrel.webp
-stargazers_count: 12742
-updated_at: '2026-12-15'
+stargazers_count: 12757
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: 2.1.0
-  published_at: '2026-12-15'
+  tag: 2.1.1
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 96
   2026-02: 52
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 288
   2026-10: 86
   2026-11: 222
-  2026-12: 72
+  2026-12: 81

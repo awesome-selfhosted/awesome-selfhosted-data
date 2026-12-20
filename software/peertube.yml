@@ -9,8 +9,8 @@ tags:
   - Media Streaming - Video Streaming
 source_code_url: https://github.com/Chocobozzz/PeerTube
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/peertube.webp
-stargazers_count: 15481
-updated_at: '2026-12-15'
+stargazers_count: 15483
+updated_at: '2026-12-17'
 archived: false
 current_release:
   tag: v9.0.1
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 74
   2026-10: 216
   2026-11: 205
-  2026-12: 207
+  2026-12: 289

@@ -1,0 +1,12 @@
+name: "Cinny"
+website_url: "https://cinny.in/"
+source_code_url: "https://github.com/cinnyapp/cinny"
+description: "A Matrix client focusing primarily on simple, elegant and secure interface."
+licenses:
+  - AGPL-3.0
+platforms:
+  - Docker
+  - Nodejs
+tags:
+  - Communication - Custom Communication Systems
+icon_url: "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/cinny-light.webp"

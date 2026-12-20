@@ -1,0 +1,12 @@
+name: "Sable"
+website_url: "https://sable.moe/"
+source_code_url: "https://git.sable.moe/SableClient/sable-next/"
+description: "An almost stable Matrix client with end-to-end encryption, spaces, threads, multiple accounts, and voice and video calls."
+licenses:
+  - AGPL-3.0
+platforms:
+  - Rust
+  - Docker
+tags:
+  - Communication - Custom Communication Systems
+icon_url: "https://cdn.jsdelivr.net/gh/selfhst/icons/webp/sable-matrix.webp"

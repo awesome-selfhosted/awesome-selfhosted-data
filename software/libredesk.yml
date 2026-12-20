@@ -10,15 +10,14 @@ platforms:
   - Nodejs
 tags:
   - Ticketing
-stargazers_count: 3226
-updated_at: '2026-11-28'
+stargazers_count: 5480
+updated_at: '2026-12-19'
 archived: false
 demo_url: https://demo.libredesk.io
 current_release:
-  tag: v2.9.2
-  published_at: '2026-10-31'
+  tag: v2.10.0
+  published_at: '2026-12-02'
 commit_history:
-  2025-12: 124
   2026-01: 69
   2026-02: 21
   2026-03: 79
@@ -28,5 +27,6 @@ commit_history:
   2026-07: 215
   2026-08: 341
   2026-09: 285
-  2026-10: 236
-  2026-11: 123
+  2026-10: 247
+  2026-11: 131
+  2026-12: 255

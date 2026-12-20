@@ -1,7 +1,7 @@
 name: "Continuwuity"
 website_url: "https://continuwuity.org/"
 source_code_url: "https://forgejo.ellis.link/continuwuation/continuwuity"
-description: "Community-driven Matrix homeserver, the continuation of conduwuit focusing on user experience and new features (fork of Conduit)."
+description: "Community-driven Matrix homeserver, focusing on user experience."
 licenses:
   - Apache-2.0
 platforms:
@@ -9,6 +9,7 @@ platforms:
   - Docker
   - K8S
   - deb
+  - Nix
 tags:
   - Communication - Custom Communication Systems
 icon_url: "https://cdn.jsdelivr.net/gh/selfhst/icons/webp/continuwuity.webp"

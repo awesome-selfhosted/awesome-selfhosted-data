@@ -9,14 +9,13 @@ platforms:
 tags:
   - File Transfer - Single-click & Drag-n-drop Upload
   - Pastebins
-stargazers_count: 432
-updated_at: '2026-11-04'
+stargazers_count: 438
+updated_at: '2026-12-04'
 archived: false
 current_release:
-  tag: 0.16.0
-  published_at: '2026-11-05'
+  tag: 0.17.0
+  published_at: '2026-12-05'
 commit_history:
-  2025-12: 31
   2026-01: 3
   2026-02: 32
   2026-03: 19
@@ -27,5 +26,6 @@ commit_history:
   2026-08: 2
   2026-09: 58
   2026-10: 48
-  2026-11: 46
+  2026-11: 105
+  2026-12: 2
 icon_url: https://send.keven.fyi/logo.webp

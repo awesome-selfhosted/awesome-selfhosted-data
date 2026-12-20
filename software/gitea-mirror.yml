@@ -4,7 +4,7 @@ description: Mirror repositories from GitHub, GitLab, Gitea, Forgejo or any git 
 licenses:
   - AGPL-3.0
 platforms:
-  - Nodejs
+  - Bun
   - Docker
   - K8S
   - Nix

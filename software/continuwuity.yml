@@ -1,7 +1,7 @@
 name: "Continuwuity"
 website_url: "https://continuwuity.org/"
-source_code_url: "https://github.com/continuwuity/continuwuity"
-description: "A community-driven Matrix homeserver, focusing on user experience"
+source_code_url: "https://forgejo.ellis.link/continuwuation/continuwuity"
+description: "Community-driven Matrix homeserver, focusing on user experience."
 licenses:
   - Apache-2.0
 platforms:

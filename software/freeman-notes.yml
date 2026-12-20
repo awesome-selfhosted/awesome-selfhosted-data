@@ -1,0 +1,12 @@
+name: "Freeman Notes"
+website_url: "https://github.com/DaxtonD/freemannotes/"
+source_code_url: "https://github.com/DaxtonD/freemannotes/"
+description: "Offline-first collaborative notes app with OCR. Documents, PDF markup, drawings, notes and lists."
+licenses:
+  - AGPL-3.0
+platforms:
+  - Docker
+tags:
+  - Note Taking & Editors
+  - Task Management & To-do Lists
+icon_url: "https://raw.githubusercontent.com/DaxtonD/freemannotes/main/lighticon.png"

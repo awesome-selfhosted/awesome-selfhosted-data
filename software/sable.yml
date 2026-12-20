@@ -7,6 +7,7 @@ licenses:
 platforms:
   - Rust
   - Docker
+  - deb
 tags:
   - Communication - Custom Communication Systems
 icon_url: "https://cdn.jsdelivr.net/gh/selfhst/icons/webp/sable-matrix.webp"

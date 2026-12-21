@@ -9,12 +9,12 @@ platforms:
 tags:
   - Media Streaming - Video Streaming
 source_code_url: https://github.com/ossrs/srs
-stargazers_count: 29515
-updated_at: '2026-12-19'
+stargazers_count: 29529
+updated_at: '2026-12-20'
 archived: false
 current_release:
-  tag: v6.0-r4
-  published_at: '2026-12-05'
+  tag: v7.0-r0
+  published_at: '2026-12-20'
 commit_history:
   2026-01: 0
   2026-02: 3
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 17
   2026-10: 29
   2026-11: 9
-  2026-12: 11
+  2026-12: 15

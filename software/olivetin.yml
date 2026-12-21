@@ -10,11 +10,11 @@ tags:
 source_code_url: https://github.com/OliveTin/OliveTin
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/olivetin.webp
 stargazers_count: 3927
-updated_at: '2026-12-10'
+updated_at: '2026-12-20'
 archived: false
 current_release:
-  tag: 3000.24.1
-  published_at: '2026-12-10'
+  tag: 3000.24.2
+  published_at: '2026-12-20'
 commit_history:
   2026-01: 79
   2026-02: 76
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 62
   2026-10: 32
   2026-11: 170
-  2026-12: 102
+  2026-12: 185

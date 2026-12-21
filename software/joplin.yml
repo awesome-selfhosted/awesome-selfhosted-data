@@ -9,12 +9,12 @@ tags:
   - Note-taking & Editors
 source_code_url: https://github.com/laurent22/joplin
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/joplin.webp
-stargazers_count: 57713
-updated_at: '2026-12-19'
+stargazers_count: 57732
+updated_at: '2026-12-20'
 archived: false
 current_release:
-  tag: v3.7.24
-  published_at: '2026-11-19'
+  tag: v3.7.27
+  published_at: '2026-12-20'
 commit_history:
   2026-01: 163
   2026-02: 193
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 187
   2026-10: 135
   2026-11: 282
-  2026-12: 122
+  2026-12: 141

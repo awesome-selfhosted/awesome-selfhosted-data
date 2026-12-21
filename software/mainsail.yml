@@ -10,12 +10,12 @@ tags:
   - Manufacturing
 source_code_url: https://github.com/mainsail-crew/mainsail
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mainsail.webp
-stargazers_count: 2263
-updated_at: '2026-12-15'
+stargazers_count: 2264
+updated_at: '2026-12-20'
 archived: false
 current_release:
-  tag: v2.19.0
-  published_at: '2026-08-27'
+  tag: v2.20.0
+  published_at: '2026-12-20'
 commit_history:
   2026-01: 37
   2026-02: 14
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 18
   2026-10: 29
   2026-11: 3
-  2026-12: 57
+  2026-12: 67

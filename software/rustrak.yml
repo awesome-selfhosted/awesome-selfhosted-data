@@ -9,15 +9,15 @@ platforms:
   - Docker
 tags:
   - Ticketing
-stargazers_count: 2216
-updated_at: '2026-12-19'
+stargazers_count: 2220
+updated_at: '2026-12-20'
 archived: false
 current_release:
-  tag: v0.40.0
-  published_at: '2026-12-18'
+  tag: v0.40.2
+  published_at: '2026-12-20'
 commit_history:
   2026-08: 196
   2026-09: 197
   2026-10: 469
   2026-11: 543
-  2026-12: 260
+  2026-12: 278

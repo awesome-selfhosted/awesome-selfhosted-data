@@ -10,8 +10,8 @@ tags:
 source_code_url: https://github.com/gitroomhq/postiz-app
 depends_3rdparty: true
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/postiz.webp
-stargazers_count: 44177
-updated_at: '2026-12-18'
+stargazers_count: 44232
+updated_at: '2026-12-21'
 archived: false
 current_release:
   tag: v2.30.0
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 316
   2026-10: 307
   2026-11: 269
-  2026-12: 196
+  2026-12: 201

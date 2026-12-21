@@ -9,12 +9,12 @@ tags:
   - Content Management Systems (CMS)
 source_code_url: https://github.com/getkirby/kirby
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/kirby.webp
-stargazers_count: 1549
-updated_at: '2026-12-09'
+stargazers_count: 1550
+updated_at: '2026-12-17'
 archived: false
 current_release:
-  tag: 6.0.2
-  published_at: '2026-12-09'
+  tag: 6.0.3
+  published_at: '2026-12-17'
 commit_history:
   2026-01: 93
   2026-02: 38
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 169
   2026-10: 784
   2026-11: 851
-  2026-12: 121
+  2026-12: 234

@@ -1,0 +1,23 @@
+name: Passky
+website_url: https://passky.org
+description: Password manager with encrypted vaults, passkeys, autofill, sharing, and apps for desktop, Android and browsers.
+licenses:
+  - EUPL-1.2
+platforms:
+  - Docker
+  - Bun
+tags:
+  - Password Managers
+source_code_url: https://github.com/Rabbit-Company/Passky-Server
+related_software_url: https://passky.org/download
+icon_url: https://raw.githubusercontent.com/Rabbit-Company/Passky-Client/refs/heads/main/src/extension/icons/logo128.png
+stargazers_count: 248
+updated_at: '2026-12-15'
+archived: false
+current_release:
+  tag: v10.3.0
+  published_at: '2026-12-15'
+commit_history:
+  2026-10: 2
+  2026-11: 0
+  2026-12: 11

@@ -11,11 +11,11 @@ tags:
 demo_url: https://simonwep.github.io/ocular/demo/#demo
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/ocular.webp
 stargazers_count: 586
-updated_at: '2026-12-13'
+updated_at: '2026-12-20'
 archived: false
 current_release:
-  tag: v2.4.1
-  published_at: '2026-09-05'
+  tag: v2.5.0
+  published_at: '2026-12-19'
 commit_history:
   2026-01: 37
   2026-02: 5
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 4
   2026-10: 0
   2026-11: 6
-  2026-12: 14
+  2026-12: 18

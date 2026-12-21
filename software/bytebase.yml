@@ -10,12 +10,12 @@ platforms:
 tags:
   - Database Management
 source_code_url: https://github.com/bytebase/bytebase
-stargazers_count: 14786
-updated_at: '2026-12-14'
+stargazers_count: 14806
+updated_at: '2026-12-21'
 archived: false
 current_release:
-  tag: 3.25.1
-  published_at: '2026-12-07'
+  tag: 3.26.0
+  published_at: '2026-12-17'
 commit_history:
   2026-01: 401
   2026-02: 191
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 371
   2026-10: 161
   2026-11: 575
-  2026-12: 110
+  2026-12: 178

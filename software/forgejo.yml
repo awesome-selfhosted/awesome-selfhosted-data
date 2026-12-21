@@ -3,7 +3,7 @@ website_url: https://forgejo.org
 source_code_url: https://codeberg.org/forgejo/forgejo/
 description: Lightweight software forge focused on scaling, federation, and privacy (fork of Gitea).
 licenses:
-  - MIT
+  - AGPL-3.0
 platforms:
   - Docker
   - Go

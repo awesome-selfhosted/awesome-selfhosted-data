@@ -1,0 +1,11 @@
+name: IntroHater
+website_url: https://introhater.com
+description: Skip-intro system for TV shows and movies. Segment database (intros, recaps, credits) keyed by IMDb id, with clients for Stremio, Jellyfin, Emby, Kodi, mpv and web browsers, plus an API for segment lookups.
+licenses:
+  - MIT
+platforms:
+  - Nodejs
+  - Docker
+tags:
+  - Media Streaming - Multimedia Streaming
+source_code_url: https://github.com/introhaterapp/IntroHater

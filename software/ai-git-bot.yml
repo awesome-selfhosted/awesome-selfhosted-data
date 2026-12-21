@@ -12,13 +12,13 @@ tags:
   - Software Development - Testing
 depends_3rdparty: true
 icon_url: https://gitbot.eu/images/logo.png
-stargazers_count: 213
-updated_at: '2026-12-15'
+stargazers_count: 215
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: 1.35.0
-  published_at: '2026-12-15'
+  tag: 1.36.0
+  published_at: '2026-12-19'
 commit_history:
   2026-10: 240
   2026-11: 201
-  2026-12: 156
+  2026-12: 208

@@ -10,12 +10,12 @@ platforms:
 tags:
   - Software Development - API Management
 source_code_url: https://github.com/TykTechnologies/tyk
-stargazers_count: 10911
-updated_at: '2026-12-16'
+stargazers_count: 10912
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: v5.16.0
-  published_at: '2026-10-27'
+  tag: v5.13.9
+  published_at: '2026-12-17'
 commit_history:
   2026-01: 26
   2026-02: 45
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 21
   2026-10: 22
   2026-11: 25
-  2026-12: 44
+  2026-12: 48

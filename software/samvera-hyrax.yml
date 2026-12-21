@@ -9,11 +9,11 @@ tags:
   - Document Management - Institutional Repository and Digital Library Software
 source_code_url: https://github.com/samvera/hyrax
 stargazers_count: 202
-updated_at: '2026-12-16'
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: hyrax-v5.4.0
-  published_at: '2026-12-05'
+  tag: hyrax-chart-4.6.0
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 13
   2026-02: 37
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 68
   2026-10: 76
   2026-11: 75
-  2026-12: 35
+  2026-12: 73

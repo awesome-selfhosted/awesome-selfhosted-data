@@ -10,11 +10,11 @@ tags:
   - Software Development - IDE & Tools
 source_code_url: https://github.com/eclipse-che/che
 stargazers_count: 7173
-updated_at: '2026-12-16'
+updated_at: '2026-12-17'
 archived: false
 current_release:
-  tag: 7.125.0
-  published_at: '2026-11-19'
+  tag: 7.126.0
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 7
   2026-02: 7
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 7
   2026-10: 16
   2026-11: 12
-  2026-12: 4
+  2026-12: 5

@@ -10,11 +10,11 @@ tags:
 source_code_url: https://github.com/Kinto/kinto
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/kinto.webp
 stargazers_count: 4425
-updated_at: '2026-12-11'
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: 26.6.1
-  published_at: '2026-12-04'
+  tag: 26.6.2
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 12
   2026-02: 26
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 16
   2026-10: 17
   2026-11: 21
-  2026-12: 8
+  2026-12: 12

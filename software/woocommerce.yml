@@ -10,11 +10,11 @@ tags:
 source_code_url: https://github.com/woocommerce/woocommerce
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/woocommerce.webp
 stargazers_count: 10641
-updated_at: '2026-12-16'
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: 11.3.2
-  published_at: '2026-12-10'
+  tag: 11.4.1
+  published_at: '2026-12-17'
 commit_history:
   2026-01: 231
   2026-02: 183
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 589
   2026-10: 637
   2026-11: 706
-  2026-12: 334
+  2026-12: 389

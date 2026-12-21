@@ -5,8 +5,8 @@ description: Zoomable personal timeline of life milestones, past and future, for
 licenses:
   - MIT
 platforms:
-  - Javascript
   - Docker
+  - Nodejs
 tags:
   - Miscellaneous
 demo_url: https://lifeglance.app

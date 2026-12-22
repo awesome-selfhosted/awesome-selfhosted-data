@@ -11,12 +11,12 @@ tags:
   - Software Development - Project Management
 source_code_url: https://github.com/opf/openproject
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/openproject.webp
-stargazers_count: 18489
-updated_at: '2026-12-20'
+stargazers_count: 18521
+updated_at: '2026-12-22'
 archived: false
 current_release:
-  tag: v18.0.2
-  published_at: '2026-12-09'
+  tag: v18.0.3
+  published_at: '2026-12-21'
 commit_history:
   2026-01: 928
   2026-02: 1334
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 2747
   2026-10: 2533
   2026-11: 3416
-  2026-12: 1519
+  2026-12: 1661

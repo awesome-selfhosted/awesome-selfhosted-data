@@ -10,8 +10,8 @@ platforms:
 tags:
   - Database Management
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/libredb-studio.webp
-stargazers_count: 1423
-updated_at: '2026-12-21'
+stargazers_count: 1424
+updated_at: '2026-12-22'
 archived: false
 current_release:
   tag: 2.5.0
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 653
   2026-10: 833
   2026-11: 536
-  2026-12: 572
+  2026-12: 602

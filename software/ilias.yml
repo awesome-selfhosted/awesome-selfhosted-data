@@ -10,11 +10,11 @@ tags:
 source_code_url: https://github.com/ILIAS-eLearning/ILIAS
 demo_url: https://demo.ilias.de
 stargazers_count: 519
-updated_at: '2026-12-18'
+updated_at: '2026-12-21'
 archived: false
 current_release:
-  tag: v11.7
-  published_at: '2026-12-15'
+  tag: v11.8
+  published_at: '2026-12-21'
 commit_history:
   2026-01: 178
   2026-02: 184
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 227
   2026-10: 185
   2026-11: 105
-  2026-12: 70
+  2026-12: 78

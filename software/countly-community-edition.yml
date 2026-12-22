@@ -9,12 +9,12 @@ platforms:
 tags:
   - Analytics
 source_code_url: https://github.com/Countly/countly-server
-stargazers_count: 5924
-updated_at: '2026-12-18'
+stargazers_count: 5925
+updated_at: '2026-12-21'
 archived: false
 current_release:
-  tag: 25.03.61
-  published_at: '2026-12-04'
+  tag: 25.03.62
+  published_at: '2026-12-21'
 commit_history:
   2026-01: 162
   2026-02: 105
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 162
   2026-10: 431
   2026-11: 338
-  2026-12: 111
+  2026-12: 120

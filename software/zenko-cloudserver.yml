@@ -10,11 +10,11 @@ tags:
   - File Transfer - Object Storage & File Servers
 source_code_url: https://github.com/scality/cloudserver
 stargazers_count: 1960
-updated_at: '2026-12-18'
+updated_at: '2026-12-21'
 archived: false
 current_release:
-  tag: 9.6.9
-  published_at: '2026-12-18'
+  tag: 9.4.28
+  published_at: '2026-12-21'
 commit_history:
   2026-01: 100
   2026-02: 95
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 112
   2026-10: 149
   2026-11: 177
-  2026-12: 124
+  2026-12: 133

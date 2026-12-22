@@ -8,8 +8,8 @@ platforms:
 tags:
   - File Transfer - Single-click & Drag-n-drop Upload
 source_code_url: https://github.com/dutchcoders/transfer.sh
-stargazers_count: 15908
-updated_at: '2026-12-13'
+stargazers_count: 15907
+updated_at: '2026-12-21'
 archived: false
 current_release:
   tag: v1.7.0
@@ -25,5 +25,5 @@ commit_history:
   2026-08: 0
   2026-09: 8
   2026-10: 11
-  2026-11: 17
-  2026-12: 2
+  2026-11: 19
+  2026-12: 9

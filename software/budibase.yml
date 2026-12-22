@@ -11,12 +11,12 @@ tags:
   - Software Development - Low Code
 source_code_url: https://github.com/Budibase/budibase
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/budibase.webp
-stargazers_count: 28482
-updated_at: '2026-12-17'
+stargazers_count: 28485
+updated_at: '2026-12-21'
 archived: false
 current_release:
-  tag: v4.5.0
-  published_at: '2026-12-09'
+  tag: v4.6.0
+  published_at: '2026-12-21'
 commit_history:
   2026-01: 1343
   2026-02: 1668
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 844
   2026-10: 967
   2026-11: 699
-  2026-12: 365
+  2026-12: 395

@@ -12,12 +12,12 @@ tags:
 source_code_url: https://github.com/jitsi/jitsi-meet
 demo_url: https://meet.jit.si
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/jitsi-meet.webp
-stargazers_count: 30457
-updated_at: '2026-12-20'
+stargazers_count: 30461
+updated_at: '2026-12-22'
 archived: false
 current_release:
-  tag: stable/jitsi-meet_11509
-  published_at: '2026-11-16'
+  tag: stable/jitsi-meet_11653
+  published_at: '2026-12-21'
 commit_history:
   2026-01: 49
   2026-02: 75
@@ -30,4 +30,4 @@ commit_history:
   2026-09: 132
   2026-10: 151
   2026-11: 230
-  2026-12: 324
+  2026-12: 361

@@ -1,0 +1,14 @@
+name: "GeoMetrikks"
+website_url: "https://geometrikks.dev"
+source_code_url: "https://github.com/GilbN/geometrikks"
+description: "Real-time reverse proxy access log ingestion and geo-location tracking service. It parses access logs, performs GeoIP lookups, has CrowdSec integration, stores geo-events and access logs in TimescaleDB and displays the data on a map and charts."
+licenses:
+  - MIT
+platforms:
+  - Docker
+  - Python
+tags:
+  - Analytics
+  - Network Utilities
+depends_3rdparty: true
+icon_url: "https://raw.githubusercontent.com/GilbN/geometrikks/refs/heads/main/resources/static/pwa-512x512.png"

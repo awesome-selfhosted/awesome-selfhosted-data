@@ -1,0 +1,11 @@
+name: Lomorage
+website_url: https://lomorage.com
+description: Self-hosted family photo and video backup. iOS/Android apps back up in original quality to your own computer or NAS, no subscription (alternative to Google Photos, iCloud).
+licenses:
+  - MIT
+platforms:
+  - Go
+  - Docker
+tags:
+  - Photo Galleries
+source_code_url: https://github.com/lomorage/lomod

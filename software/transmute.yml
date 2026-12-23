@@ -9,12 +9,12 @@ platforms:
 tags:
   - Miscellaneous
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/transmute.webp
-stargazers_count: 1450
-updated_at: '2026-10-03'
+stargazers_count: 1535
+updated_at: '2026-12-21'
 archived: false
 current_release:
-  tag: v2.1.1
-  published_at: '2026-10-03'
+  tag: v2.5.0
+  published_at: '2026-12-19'
 commit_history:
   2026-04: 109
   2026-05: 51
@@ -23,3 +23,5 @@ commit_history:
   2026-08: 20
   2026-09: 17
   2026-10: 8
+  2026-11: 17
+  2026-12: 93

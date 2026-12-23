@@ -9,15 +9,13 @@ platforms:
   - K8S
 tags:
   - Generative Artificial Intelligence (GenAI)
-stargazers_count: 33034
-updated_at: '2026-10-28'
+stargazers_count: 33898
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: helm/onyx-0.9.25
-  published_at: '2026-10-27'
+  tag: v6.0.0
+  published_at: '2026-12-22'
 commit_history:
-  2025-11: 295
-  2025-12: 478
   2026-01: 546
   2026-02: 567
   2026-03: 559
@@ -27,4 +25,6 @@ commit_history:
   2026-07: 640
   2026-08: 442
   2026-09: 481
-  2026-10: 835
+  2026-10: 949
+  2026-11: 958
+  2026-12: 1005

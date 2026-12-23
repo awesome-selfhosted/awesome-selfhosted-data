@@ -12,13 +12,15 @@ tags:
   - Knowledge Management Tools
 demo_url: https://gamosoft-notediscovery-demo.hf.space
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/notediscovery.webp
-stargazers_count: 2851
-updated_at: '2026-10-25'
+stargazers_count: 2914
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: v0.33.0
-  published_at: '2026-10-25'
+  tag: v0.37.0
+  published_at: '2026-12-18'
 commit_history:
   2026-08: 56
   2026-09: 11
-  2026-10: 14
+  2026-10: 28
+  2026-11: 32
+  2026-12: 14

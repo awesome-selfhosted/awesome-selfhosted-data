@@ -11,15 +11,13 @@ tags:
   - Polls and Events
 demo_url: https://gath.io/
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/gathio.webp
-stargazers_count: 467
-updated_at: '2026-09-30'
+stargazers_count: 471
+updated_at: '2026-12-12'
 archived: false
 current_release:
-  tag: v1.6.7
-  published_at: '2026-09-07'
+  tag: v1.7.1
+  published_at: '2026-12-12'
 commit_history:
-  2025-11: 6
-  2025-12: 0
   2026-01: 6
   2026-02: 29
   2026-03: 18
@@ -28,5 +26,7 @@ commit_history:
   2026-06: 0
   2026-07: 3
   2026-08: 18
-  2026-09: 16
+  2026-09: 17
   2026-10: 0
+  2026-11: 13
+  2026-12: 14

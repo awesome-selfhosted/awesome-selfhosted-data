@@ -8,15 +8,13 @@ platforms:
 tags:
   - Learning and Courses
 source_code_url: https://github.com/GibbonEdu/core
-stargazers_count: 635
-updated_at: '2026-10-16'
+stargazers_count: 654
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v30.0.01
-  published_at: '2026-02-06'
+  tag: v30.0.03
+  published_at: '2026-11-18'
 commit_history:
-  2025-11: 72
-  2025-12: 23
   2026-01: 43
   2026-02: 40
   2026-03: 9
@@ -25,5 +23,7 @@ commit_history:
   2026-06: 9
   2026-07: 0
   2026-08: 9
-  2026-09: 40
-  2026-10: 24
+  2026-09: 54
+  2026-10: 36
+  2026-11: 109
+  2026-12: 36

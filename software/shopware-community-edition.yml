@@ -1,6 +1,6 @@
 name: Shopware Community Edition
 website_url: https://www.shopware.com/en/community/community-edition/
-description: PHP based open source e-commerce software made in Germany.
+description: E-commerce platform with storefront, catalog, checkout and administration, extensible through plugins, apps, themes and APIs.
 licenses:
   - MIT
 platforms:
@@ -9,15 +9,13 @@ tags:
   - E-commerce
 source_code_url: https://github.com/shopware/shopware
 demo_url: https://www.shopware.com/en/test-demo/
-stargazers_count: 3461
-updated_at: '2026-10-27'
+stargazers_count: 3494
+updated_at: '2026-12-22'
 archived: false
 current_release:
-  tag: v6.6.10.30
-  published_at: '2026-10-26'
+  tag: v6.7.17.1
+  published_at: '2026-12-15'
 commit_history:
-  2025-11: 152
-  2025-12: 148
   2026-01: 142
   2026-02: 223
   2026-03: 227
@@ -27,4 +25,6 @@ commit_history:
   2026-07: 444
   2026-08: 424
   2026-09: 362
-  2026-10: 417
+  2026-10: 490
+  2026-11: 462
+  2026-12: 498

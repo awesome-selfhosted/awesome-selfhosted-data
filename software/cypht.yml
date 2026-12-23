@@ -9,15 +9,13 @@ tags:
   - Communication - Email - Webmail Clients
 source_code_url: https://github.com/cypht-org/cypht
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/cypht.webp
-stargazers_count: 1776
-updated_at: '2026-10-26'
+stargazers_count: 1850
+updated_at: '2026-12-21'
 archived: false
 current_release:
-  tag: v2.13.0
-  published_at: '2026-10-16'
+  tag: v2.15.0
+  published_at: '2026-11-23'
 commit_history:
-  2025-11: 74
-  2025-12: 20
   2026-01: 52
   2026-02: 68
   2026-03: 86
@@ -27,4 +25,6 @@ commit_history:
   2026-07: 63
   2026-08: 37
   2026-09: 75
-  2026-10: 52
+  2026-10: 60
+  2026-11: 155
+  2026-12: 29

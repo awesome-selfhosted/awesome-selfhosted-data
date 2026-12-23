@@ -1,5 +1,5 @@
-name: Hister
-website_url: https://hister.org/
+name: Nogon
+website_url: https://nogon.eu/
 description: Personal web search engine with automatic indexing of visited websites. Supports offline local result previews, local files, multi-user handling and optional semantic search.
 licenses:
   - AGPL-3.0
@@ -8,15 +8,15 @@ platforms:
   - Docker
 tags:
   - Search Engines
-source_code_url: https://github.com/asciimoo/hister
-demo_url: https://demo.hister.org/
-icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/hister.webp
-stargazers_count: 6164
-updated_at: '2026-10-27'
+source_code_url: https://github.com/asciimoo/nogon
+demo_url: https://demo.nogon.eu/
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/nogon.webp
+stargazers_count: 6465
+updated_at: '2026-12-22'
 archived: false
 current_release:
-  tag: v0.21.0
-  published_at: '2026-10-27'
+  tag: v0.22.0
+  published_at: '2026-11-19'
 commit_history:
   2026-03: 432
   2026-04: 292
@@ -25,4 +25,6 @@ commit_history:
   2026-07: 199
   2026-08: 263
   2026-09: 182
-  2026-10: 188
+  2026-10: 203
+  2026-11: 267
+  2026-12: 117

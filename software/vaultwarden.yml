@@ -10,15 +10,13 @@ tags:
   - Password Managers
 source_code_url: https://github.com/dani-garcia/vaultwarden
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/vaultwarden.webp
-stargazers_count: 69789
-updated_at: '2026-10-25'
+stargazers_count: 73119
+updated_at: '2026-12-20'
 archived: false
 current_release:
-  tag: 1.37.4
-  published_at: '2026-10-05'
+  tag: 1.38.0
+  published_at: '2026-12-20'
 commit_history:
-  2025-11: 16
-  2025-12: 25
   2026-01: 10
   2026-02: 10
   2026-03: 20
@@ -28,4 +26,6 @@ commit_history:
   2026-07: 18
   2026-08: 12
   2026-09: 25
-  2026-10: 33
+  2026-10: 44
+  2026-11: 47
+  2026-12: 28

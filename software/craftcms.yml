@@ -9,15 +9,13 @@ tags:
   - Content Management Systems (CMS)
 source_code_url: https://github.com/craftcms/cms
 demo_url: https://craftcms.com/demo
-stargazers_count: 3620
-updated_at: '2026-10-28'
+stargazers_count: 3635
+updated_at: '2026-12-22'
 archived: false
 current_release:
-  tag: 5.11.5.1
-  published_at: '2026-10-08'
+  tag: 5.12.8
+  published_at: '2026-12-22'
 commit_history:
-  2025-11: 192
-  2025-12: 155
   2026-01: 870
   2026-02: 206
   2026-03: 558
@@ -26,5 +24,7 @@ commit_history:
   2026-06: 264
   2026-07: 171
   2026-08: 134
-  2026-09: 208
-  2026-10: 62
+  2026-09: 246
+  2026-10: 247
+  2026-11: 865
+  2026-12: 1219

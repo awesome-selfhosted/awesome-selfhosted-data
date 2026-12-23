@@ -1,19 +1,19 @@
 name: Habitat
 website_url: https://gethabitat.org/
 source_code_url: https://github.com/carlnewton/habitat
-description: A Platform for Local Communities.
+description: Platform for Local Communities.
 licenses:
   - AGPL-3.0
 platforms:
   - Docker
 tags:
   - Communication - Social Networks and Forums
-stargazers_count: 150
-updated_at: '2026-10-21'
+stargazers_count: 163
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: 1.7.1
-  published_at: '2026-10-21'
+  tag: 1.8.1
+  published_at: '2026-12-18'
 commit_history:
   2026-05: 21
   2026-06: 16
@@ -21,3 +21,5 @@ commit_history:
   2026-08: 17
   2026-09: 9
   2026-10: 4
+  2026-11: 16
+  2026-12: 1

@@ -9,15 +9,13 @@ tags:
   - Games - Administrative Utilities & Control Panels
 source_code_url: https://github.com/GameServerManagers/LinuxGSM
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/linuxgsm.webp
-stargazers_count: 4913
-updated_at: '2026-10-22'
+stargazers_count: 4945
+updated_at: '2026-11-13'
 archived: false
 current_release:
-  tag: v26.4.0
-  published_at: '2026-10-18'
+  tag: v26.6.0
+  published_at: '2026-11-08'
 commit_history:
-  2025-11: 12
-  2025-12: 0
   2026-01: 0
   2026-02: 1
   2026-03: 5
@@ -27,4 +25,6 @@ commit_history:
   2026-07: 15
   2026-08: 0
   2026-09: 0
-  2026-10: 124
+  2026-10: 151
+  2026-11: 58
+  2026-12: 0

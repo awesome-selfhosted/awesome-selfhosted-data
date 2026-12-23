@@ -9,13 +9,15 @@ platforms:
   - Nodejs
 tags:
   - Inventory Management
-stargazers_count: 5
-updated_at: '2026-10-28'
+stargazers_count: 10
+updated_at: '2026-12-22'
 archived: false
 current_release:
-  tag: v0.10.3
-  published_at: '2026-10-24'
+  tag: v0.10.4
+  published_at: '2026-12-05'
 commit_history:
   2026-08: 139
   2026-09: 140
-  2026-10: 113
+  2026-10: 133
+  2026-11: 155
+  2026-12: 121

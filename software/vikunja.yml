@@ -1,7 +1,7 @@
 name: Vikunja
 website_url: https://vikunja.io/
 source_code_url: https://github.com/go-vikunja/vikunja
-description: The to-do app to organize your life.
+description: To-do app to organize your life.
 licenses:
   - AGPL-3.0
   - GPL-3.0
@@ -11,12 +11,12 @@ tags:
   - Task Management & To-do Lists
 demo_url: https://try.vikunja.io/login
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/vikunja.webp
-stargazers_count: 5880
-updated_at: '2026-10-28'
+stargazers_count: 6440
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: v2.7.1
-  published_at: '2026-10-20'
+  tag: v2.9.1
+  published_at: '2026-12-18'
 commit_history:
   2026-04: 451
   2026-05: 207
@@ -24,4 +24,6 @@ commit_history:
   2026-07: 358
   2026-08: 455
   2026-09: 727
-  2026-10: 461
+  2026-10: 484
+  2026-11: 491
+  2026-12: 565

@@ -9,15 +9,13 @@ tags:
   - Blogging Platforms
 source_code_url: https://github.com/TryGhost/Ghost
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/ghost.webp
-stargazers_count: 55622
-updated_at: '2026-10-28'
+stargazers_count: 56083
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: v6.73.0
-  published_at: '2026-10-27'
+  tag: v6.85.1
+  published_at: '2026-12-22'
 commit_history:
-  2025-11: 190
-  2025-12: 172
   2026-01: 248
   2026-02: 413
   2026-03: 323
@@ -26,5 +24,7 @@ commit_history:
   2026-06: 774
   2026-07: 708
   2026-08: 642
-  2026-09: 631
-  2026-10: 968
+  2026-09: 636
+  2026-10: 1120
+  2026-11: 920
+  2026-12: 733

@@ -1,0 +1,13 @@
+name: TofsDevOps
+website_url: https://s.morgunov.tech/en/tofsdevops
+source_code_url: https://github.com/morgunovtech/Tofs_DevOps_bot
+description: "Telegram bot for monitoring websites, servers, NAS devices, and scheduled jobs, with uptime tracking, SSL certificate checks, broken link detection, and automated recovery."
+licenses:
+  - MIT
+platforms:
+  - Python
+  - Docker
+tags:
+  - Automation
+  - Monitoring & Status Pages
+depends_3rdparty: true

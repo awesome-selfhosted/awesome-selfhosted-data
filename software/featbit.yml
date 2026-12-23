@@ -9,12 +9,12 @@ platforms:
 tags:
   - Software Development - Feature Toggle
 source_code_url: https://github.com/featbit/featbit
-stargazers_count: 2013
-updated_at: '2026-12-21'
+stargazers_count: 2014
+updated_at: '2026-12-22'
 archived: false
 current_release:
-  tag: 6.1.4
-  published_at: '2026-12-08'
+  tag: 6.1.5
+  published_at: '2026-12-22'
 commit_history:
   2026-01: 17
   2026-02: 12
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 26
   2026-10: 21
   2026-11: 40
-  2026-12: 19
+  2026-12: 23

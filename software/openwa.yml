@@ -11,15 +11,15 @@ tags:
 depends_3rdparty: true
 related_software_url: https://github.com/rmyndharis/OpenWA-plugins
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/openwa.webp
-stargazers_count: 17960
-updated_at: '2026-12-21'
+stargazers_count: 17982
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: v0.41.2
-  published_at: '2026-12-20'
+  tag: v0.41.3
+  published_at: '2026-12-22'
 commit_history:
   2026-08: 1291
   2026-09: 1840
   2026-10: 2954
   2026-11: 1716
-  2026-12: 984
+  2026-12: 1096

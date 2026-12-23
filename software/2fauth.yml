@@ -11,12 +11,12 @@ tags:
 source_code_url: https://github.com/Bubka/2FAuth
 demo_url: https://demo.2fauth.app/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/2fauth.webp
-stargazers_count: 4472
-updated_at: '2026-11-29'
+stargazers_count: 4475
+updated_at: '2026-12-22'
 archived: false
 current_release:
-  tag: v9.1.0
-  published_at: '2026-11-29'
+  tag: v10.0.0
+  published_at: '2026-12-22'
 commit_history:
   2026-01: 8
   2026-02: 28
@@ -28,5 +28,5 @@ commit_history:
   2026-08: 8
   2026-09: 15
   2026-10: 33
-  2026-11: 37
-  2026-12: 0
+  2026-11: 41
+  2026-12: 84

@@ -10,12 +10,12 @@ tags:
   - Software Development - Localization
 source_code_url: https://github.com/tolgee/tolgee-platform
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/tolgee.webp
-stargazers_count: 4174
-updated_at: '2026-12-21'
+stargazers_count: 4177
+updated_at: '2026-12-22'
 archived: false
 current_release:
-  tag: v3.267.5
-  published_at: '2026-12-21'
+  tag: v3.269.0
+  published_at: '2026-12-22'
 commit_history:
   2026-01: 65
   2026-02: 51
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 59
   2026-10: 77
   2026-11: 93
-  2026-12: 110
+  2026-12: 118

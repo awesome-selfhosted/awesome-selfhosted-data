@@ -12,12 +12,12 @@ tags:
   - Software Development - IDE & Tools
 source_code_url: https://github.com/coder/coder
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/coder.webp
-stargazers_count: 17702
+stargazers_count: 17707
 updated_at: '2026-12-22'
 archived: false
 current_release:
-  tag: v2.39.7
-  published_at: '2026-12-15'
+  tag: v2.39.8
+  published_at: '2026-12-22'
 commit_history:
   2026-01: 228
   2026-02: 370
@@ -30,4 +30,4 @@ commit_history:
   2026-09: 680
   2026-10: 725
   2026-11: 635
-  2026-12: 632
+  2026-12: 669

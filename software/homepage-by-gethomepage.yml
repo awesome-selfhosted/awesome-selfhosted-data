@@ -9,12 +9,12 @@ platforms:
 tags:
   - Personal Dashboards
 source_code_url: https://github.com/gethomepage/homepage
-stargazers_count: 34163
-updated_at: '2026-12-20'
+stargazers_count: 34185
+updated_at: '2026-12-22'
 archived: false
 current_release:
-  tag: v2.10.0
-  published_at: '2026-12-11'
+  tag: v2.11.0
+  published_at: '2026-12-22'
 commit_history:
   2026-01: 27
   2026-02: 46
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 53
   2026-10: 63
   2026-11: 44
-  2026-12: 37
+  2026-12: 44

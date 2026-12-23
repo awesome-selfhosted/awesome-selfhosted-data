@@ -10,12 +10,12 @@ tags:
   - Bookmarks and Link Sharing
 source_code_url: https://github.com/linkwarden/linkwarden
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/linkwarden.webp
-stargazers_count: 20734
-updated_at: '2026-12-18'
+stargazers_count: 20757
+updated_at: '2026-12-22'
 archived: false
 current_release:
-  tag: v2.17.0
-  published_at: '2026-11-10'
+  tag: v2.18.0
+  published_at: '2026-12-22'
 commit_history:
   2026-01: 23
   2026-02: 44
@@ -27,5 +27,5 @@ commit_history:
   2026-08: 50
   2026-09: 31
   2026-10: 62
-  2026-11: 29
-  2026-12: 7
+  2026-11: 51
+  2026-12: 53

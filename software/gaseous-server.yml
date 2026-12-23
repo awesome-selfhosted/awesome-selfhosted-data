@@ -10,12 +10,12 @@ platforms:
 tags:
   - Games - Administrative Utilities & Control Panels
 depends_3rdparty: true
-stargazers_count: 966
-updated_at: '2026-12-20'
+stargazers_count: 968
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: v1.7.14
-  published_at: '2025-07-31'
+  tag: v2.0.0
+  published_at: '2026-12-23'
 commit_history:
   2026-01: 2
   2026-02: 10
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 5
   2026-10: 6
   2026-11: 3
-  2026-12: 25
+  2026-12: 26

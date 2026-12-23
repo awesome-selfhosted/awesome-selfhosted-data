@@ -11,7 +11,7 @@ tags:
 source_code_url: https://github.com/bitwarden/server
 depends_3rdparty: true
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/bitwarden.webp
-stargazers_count: 20879
+stargazers_count: 20900
 updated_at: '2026-12-22'
 archived: false
 current_release:
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 128
   2026-10: 204
   2026-11: 167
-  2026-12: 154
+  2026-12: 156

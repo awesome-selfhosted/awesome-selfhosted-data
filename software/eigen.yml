@@ -1,0 +1,13 @@
+name: Eigen
+website_url: https://eigen.is
+source_code_url: https://github.com/eigen-is/eigen
+description: Integrated workspace with email, calendar, file management, documents, spreadsheets, presentations, and team chat (alternative to Google Workspace).
+licenses:
+  - MIT
+platforms:
+  - Docker
+tags:
+  - Groupware
+  - Office Suites
+demo_url: https://demo.eigen.is
+icon_url: "https://eigen.is/app-icon.svg"

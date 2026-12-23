@@ -1,0 +1,11 @@
+name: "MeetAgain"
+website_url: "https://meetagain.org"
+source_code_url: "https://github.com/xuedi/meetagain"
+description: "Community platform for local groups and events."
+licenses:
+ - EUPL-1.2
+platforms:
+ - PHP
+ - Docker
+tags:
+ - Polls and Events

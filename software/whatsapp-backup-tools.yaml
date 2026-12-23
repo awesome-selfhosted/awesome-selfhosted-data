@@ -7,7 +7,6 @@ licenses:
 platforms:
   - Python
   - Docker
-# list of tags (categories), see https://github.com/awesome-selfhosted/awesome-selfhosted-data/tree/master/tags for the full list of tags
 tags:
   - Archiving and Digital Preservation (DP)
 icon_url: "https://raw.githubusercontent.com/auanasgheps/whatsapp-backup-tools/master/icon.svg"

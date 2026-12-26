@@ -1,0 +1,13 @@
+name: "NetCheck"
+website_url: "https://netcheck.nnt25.io.vn"
+source_code_url: "https://github.com/sudo-Penguin-Lalala/netcheck"
+description: "Network diagnostic tool with distributed ping, traceroute, MTR, port and SSL checks via Globalping probes, plus local DNS and WHOIS tools."
+licenses:
+  - AGPL-3.0
+platforms:
+  - Go
+  - Docker
+tags:
+  - Network Utilities
+depends_3rdparty: true
+demo_url: "https://netcheck.nnt25.io.vn"

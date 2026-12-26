@@ -1,0 +1,12 @@
+name: "WhatsApp Backup Tools"
+website_url: "https://auanasgheps.github.io/whatsapp-backup-tools/"
+source_code_url: "https://github.com/auanasgheps/whatsapp-backup-tools"
+description: "Own your WhatsApp data. Extract media from Android and iOS backups into clean, timestamp-preserved folders, and browse your chats offline in a local WebUI like WhatsApp Web."
+licenses:
+  - GPL-3.0
+platforms:
+  - Python
+  - Docker
+tags:
+  - Archiving and Digital Preservation (DP)
+icon_url: "https://raw.githubusercontent.com/auanasgheps/whatsapp-backup-tools/master/icon.svg"

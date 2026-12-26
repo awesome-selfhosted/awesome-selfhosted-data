@@ -1,0 +1,11 @@
+name: nodium
+website_url: https://nodium-docs.netlify.app/
+source_code_url: https://github.com/mfw-sys/nodium
+description: Network monitoring system supporting ICMP latency tracking, gateway dependency correlation, SNMP interface and custom OID table polling, synthetic HTTP/TCP/SSL/DNS checks, automated MTR diagnostics, topology maps, and role-based access control.
+licenses:
+  - MIT
+platforms:
+  - Docker
+  - Python
+tags:
+  - Monitoring

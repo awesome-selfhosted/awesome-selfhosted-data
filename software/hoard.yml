@@ -1,0 +1,11 @@
+name: Hoard
+website_url: https://hoard.services
+source_code_url: https://github.com/rleeon/hoard
+description: Game launcher and game save backup and sync tool, fully open source and cross-platform. With Hoard One cloud or your own cloud easy with docker. Hoard support all type of games on all desktop platforms.
+licenses:
+  - AGPL-3.0
+platforms:
+  - Rust
+  - Docker
+tags:
+  - File Transfer & Synchronization

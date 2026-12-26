@@ -1,0 +1,11 @@
+name: Charon
+website_url: https://wikid82.github.io/Charon/
+source_code_url: https://github.com/Wikid82/Charon
+description: Self-hosted reverse proxy manager built on Caddy with automatic HTTPS, Docker discovery, WAF, CrowdSec IDS, and optional remote tunneling.
+licenses:
+  - MIT
+platforms:
+  - Docker
+  - Go
+tags:
+  - Proxy

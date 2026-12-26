@@ -1,0 +1,13 @@
+name: "Ranch"
+website_url: "https://ranch.cleanslice.org"
+source_code_url: "https://github.com/CleanSlice/ranch"
+description: "Multi-tenant Kubernetes deployment platform and control plane for running, managing, and monitoring AI agents."
+licenses:
+  - Apache-2.0
+platforms:
+  - K8S
+  - Docker
+tags:
+  - Generative Artificial Intelligence (GenAI)
+depends_3rdparty: true
+icon_url: "https://ranch.cleanslice.org/icon-512.png"

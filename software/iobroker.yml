@@ -9,12 +9,12 @@ tags:
   - Internet of Things (IoT)
 source_code_url: https://github.com/ioBroker/ioBroker
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/iobroker.webp
-stargazers_count: 1397
-updated_at: '2026-12-22'
+stargazers_count: 1398
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: v7.2.0
-  published_at: '2026-12-22'
+  tag: '2026-12-23'
+  published_at: '2026-12-23'
 commit_history:
   2026-01: 18
   2026-02: 1
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 22
   2026-10: 21
   2026-11: 13
-  2026-12: 9
+  2026-12: 10

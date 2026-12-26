@@ -10,12 +10,12 @@ tags:
   - DNS
 source_code_url: https://github.com/0xERR0R/blocky
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/blocky.webp
-stargazers_count: 7350
-updated_at: '2026-12-22'
+stargazers_count: 7358
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: v0.38.0
-  published_at: '2026-12-04'
+  tag: v0.39.0
+  published_at: '2026-12-23'
 commit_history:
   2026-01: 15
   2026-02: 10
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 29
   2026-10: 37
   2026-11: 65
-  2026-12: 93
+  2026-12: 98

@@ -9,12 +9,12 @@ platforms:
 tags:
   - Password Managers
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/aliasvault.webp
-stargazers_count: 3697
-updated_at: '2026-12-21'
+stargazers_count: 3707
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: 0.33.0
-  published_at: '2026-12-21'
+  tag: 0.33.1
+  published_at: '2026-12-24'
 commit_history:
   2026-01: 322
   2026-02: 264
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 471
   2026-10: 355
   2026-11: 321
-  2026-12: 289
+  2026-12: 315

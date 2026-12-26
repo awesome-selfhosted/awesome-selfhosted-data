@@ -10,12 +10,12 @@ tags:
   - Money, Budgeting & Management
 source_code_url: https://github.com/juspay/hyperswitch
 depends_3rdparty: true
-stargazers_count: 47086
-updated_at: '2026-12-23'
+stargazers_count: 47090
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: v1.131.0
-  published_at: '2026-11-25'
+  tag: v1.132.1
+  published_at: '2026-12-23'
 commit_history:
   2026-01: 184
   2026-02: 158
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 231
   2026-10: 242
   2026-11: 222
-  2026-12: 199
+  2026-12: 206

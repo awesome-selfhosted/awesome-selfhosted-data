@@ -10,11 +10,11 @@ tags:
   - Wikis
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/otter-wiki.webp
 stargazers_count: 1605
-updated_at: '2026-12-22'
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: v2.28.1
-  published_at: '2026-12-15'
+  tag: v2.28.2
+  published_at: '2026-12-24'
 commit_history:
   2026-01: 49
   2026-02: 50
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 17
   2026-10: 90
   2026-11: 50
-  2026-12: 24
+  2026-12: 36

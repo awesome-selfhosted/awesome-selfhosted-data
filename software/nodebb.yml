@@ -11,12 +11,12 @@ tags:
 source_code_url: https://github.com/NodeBB/NodeBB
 demo_url: https://try.nodebb.org/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/nodebb.webp
-stargazers_count: 15269
-updated_at: '2026-12-22'
+stargazers_count: 15268
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: v4.17.1
-  published_at: '2026-12-18'
+  tag: v4.17.3
+  published_at: '2026-12-24'
 commit_history:
   2026-01: 198
   2026-02: 449
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 314
   2026-10: 230
   2026-11: 164
-  2026-12: 150
+  2026-12: 169

@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - Customer Relationship Management (CRM)
-stargazers_count: 62595
-updated_at: '2026-12-22'
+stargazers_count: 62721
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: sdk/v2.74.0
-  published_at: '2026-12-18'
+  tag: sdk/v2.75.0
+  published_at: '2026-12-23'
 commit_history:
   2026-01: 512
   2026-02: 503
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 1145
   2026-10: 1597
   2026-11: 1841
-  2026-12: 1638
+  2026-12: 1856

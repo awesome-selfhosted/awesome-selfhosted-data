@@ -8,12 +8,12 @@ platforms:
 tags:
   - Booking and Scheduling
 source_code_url: https://github.com/seatsurfing/seatsurfing
-stargazers_count: 323
-updated_at: '2026-12-22'
+stargazers_count: 324
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: v1.150.1
-  published_at: '2026-12-19'
+  tag: v1.151.1
+  published_at: '2026-12-24'
 commit_history:
   2026-01: 65
   2026-02: 75
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 151
   2026-10: 118
   2026-11: 101
-  2026-12: 108
+  2026-12: 123

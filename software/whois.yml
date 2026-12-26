@@ -10,8 +10,8 @@ platforms:
 tags:
   - Network Utilities
 demo_url: https://whois.ddnsip.cn/example.com
-stargazers_count: 67
-updated_at: '2026-12-22'
+stargazers_count: 68
+updated_at: '2026-12-25'
 archived: false
 current_release:
   tag: v1.7.0
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 16
   2026-10: 6
   2026-11: 7
-  2026-12: 42
+  2026-12: 49

@@ -8,12 +8,12 @@ platforms:
 tags:
   - Communication - Custom Communication Systems
 source_code_url: https://github.com/LiveHelperChat/livehelperchat
-stargazers_count: 2261
-updated_at: '2026-12-23'
+stargazers_count: 2263
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: 5.08v
-  published_at: '2026-12-19'
+  tag: 5.09v
+  published_at: '2026-12-23'
 commit_history:
   2026-01: 36
   2026-02: 43
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 42
   2026-10: 91
   2026-11: 127
-  2026-12: 113
+  2026-12: 127

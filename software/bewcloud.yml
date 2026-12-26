@@ -14,12 +14,12 @@ tags:
   - Photo Galleries
 related_software_url: https://github.com/bewcloud
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/bewcloud.webp
-stargazers_count: 1264
-updated_at: '2026-12-13'
+stargazers_count: 1266
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: v4.26.0
-  published_at: '2026-12-13'
+  tag: v4.27.0
+  published_at: '2026-12-23'
 commit_history:
   2026-01: 5
   2026-02: 13
@@ -32,4 +32,4 @@ commit_history:
   2026-09: 1
   2026-10: 15
   2026-11: 6
-  2026-12: 2
+  2026-12: 4

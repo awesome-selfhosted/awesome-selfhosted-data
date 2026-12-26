@@ -10,12 +10,12 @@ tags:
   - Pastebins
   - File Transfer - Single-click & Drag-n-drop Upload
 demo_url: https://1time.io
-stargazers_count: 170
-updated_at: '2026-12-16'
+stargazers_count: 175
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: v1.5.1-request-a-secret
-  published_at: '2026-12-14'
+  tag: v1.5.2-fresh-gopher
+  published_at: '2026-12-24'
 commit_history:
   2026-06: 21
   2026-07: 29
@@ -23,5 +23,5 @@ commit_history:
   2026-09: 38
   2026-10: 15
   2026-11: 42
-  2026-12: 28
+  2026-12: 30
 icon_url: https://raw.githubusercontent.com/shingrus/1time.io/master/frontend/public/logo-512.png

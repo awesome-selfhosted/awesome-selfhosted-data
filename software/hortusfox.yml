@@ -10,12 +10,12 @@ platforms:
 tags:
   - Miscellaneous
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/hortusfox.webp
-stargazers_count: 1711
-updated_at: '2026-12-15'
+stargazers_count: 1714
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: v6.4
-  published_at: '2026-10-22'
+  tag: v6.5
+  published_at: '2026-12-24'
 commit_history:
   2026-01: 0
   2026-02: 2
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 30
   2026-10: 30
   2026-11: 29
-  2026-12: 11
+  2026-12: 13

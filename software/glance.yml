@@ -11,12 +11,12 @@ tags:
   - Personal Dashboards
   - Feed Readers
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/glance.webp
-stargazers_count: 38755
-updated_at: '2026-12-20'
+stargazers_count: 38809
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: v0.8.8
-  published_at: '2026-11-07'
+  tag: v0.8.9
+  published_at: '2026-12-25'
 commit_history:
   2026-01: 0
   2026-02: 0
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 16
   2026-10: 13
   2026-11: 21
-  2026-12: 29
+  2026-12: 52

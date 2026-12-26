@@ -10,12 +10,12 @@ platforms:
 tags:
   - Games - Administrative Utilities & Control Panels
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/pelican-panel.webp
-stargazers_count: 2516
-updated_at: '2026-12-22'
+stargazers_count: 2527
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: v1.0.0
-  published_at: '2026-12-09'
+  tag: v1.0.1
+  published_at: '2026-12-24'
 commit_history:
   2026-01: 41
   2026-02: 56
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 38
   2026-10: 48
   2026-11: 79
-  2026-12: 89
+  2026-12: 98

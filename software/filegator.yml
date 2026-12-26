@@ -11,12 +11,12 @@ tags:
 source_code_url: https://github.com/filegator/filegator
 demo_url: https://demo.filegator.io
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/filegator.webp
-stargazers_count: 3107
-updated_at: '2026-12-22'
+stargazers_count: 3110
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: v8.1.8
-  published_at: '2026-12-22'
+  tag: v8.2.0
+  published_at: '2026-12-23'
 commit_history:
   2026-01: 8
   2026-02: 0
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 20
   2026-10: 2
   2026-11: 39
-  2026-12: 69
+  2026-12: 82

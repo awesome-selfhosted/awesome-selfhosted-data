@@ -10,12 +10,12 @@ platforms:
 tags:
   - Media Management
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/podfetch.webp
-stargazers_count: 530
-updated_at: '2026-12-22'
+stargazers_count: 535
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: v6.1.0
-  published_at: '2026-12-11'
+  tag: v6.1.1
+  published_at: '2026-12-24'
 commit_history:
   2026-01: 49
   2026-02: 97
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 17
   2026-10: 26
   2026-11: 64
-  2026-12: 166
+  2026-12: 173

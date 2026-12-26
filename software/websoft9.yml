@@ -13,11 +13,11 @@ depends_3rdparty: true
 demo_url: https://www.websoft9.com/demo
 related_software_url: https://www.websoft9.com/apps
 stargazers_count: 2135
-updated_at: '2026-12-02'
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: 2.4.6
-  published_at: '2026-12-01'
+  tag: 2.4.7
+  published_at: '2026-12-23'
 commit_history:
   2026-01: 20
   2026-02: 0
@@ -30,4 +30,4 @@ commit_history:
   2026-09: 70
   2026-10: 18
   2026-11: 21
-  2026-12: 13
+  2026-12: 39

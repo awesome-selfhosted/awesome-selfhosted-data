@@ -9,12 +9,12 @@ platforms:
 tags:
   - Automation
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/cronicle.webp
-stargazers_count: 5884
-updated_at: '2026-12-03'
+stargazers_count: 5886
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: v0.9.149
-  published_at: '2026-11-28'
+  tag: v0.9.150
+  published_at: '2026-12-23'
 commit_history:
   2026-01: 2
   2026-02: 14
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 10
   2026-10: 18
   2026-11: 33
-  2026-12: 1
+  2026-12: 4

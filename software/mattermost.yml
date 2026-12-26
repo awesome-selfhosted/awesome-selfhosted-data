@@ -11,12 +11,12 @@ tags:
   - Communication - Custom Communication Systems
 source_code_url: https://github.com/mattermost/mattermost
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mattermost.webp
-stargazers_count: 39936
-updated_at: '2026-12-22'
+stargazers_count: 39950
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: v12.2.1
-  published_at: '2026-12-16'
+  tag: v11.7.18
+  published_at: '2026-12-24'
 commit_history:
   2026-01: 120
   2026-02: 133
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 282
   2026-10: 296
   2026-11: 391
-  2026-12: 418
+  2026-12: 425

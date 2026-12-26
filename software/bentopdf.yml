@@ -12,8 +12,8 @@ tags:
 demo_url: https://bentopdf.com
 depends_3rdparty: true
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/bentopdf.webp
-stargazers_count: 16797
-updated_at: '2026-12-15'
+stargazers_count: 16835
+updated_at: '2026-12-23'
 archived: false
 current_release:
   tag: v2.8.12
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 37
   2026-10: 105
   2026-11: 22
-  2026-12: 2
+  2026-12: 3

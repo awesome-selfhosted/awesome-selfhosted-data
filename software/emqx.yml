@@ -11,12 +11,12 @@ tags:
 source_code_url: https://github.com/emqx/emqx
 demo_url: https://www.emqx.com/en/mqtt/public-mqtt5-broker
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/emqx.webp
-stargazers_count: 17026
-updated_at: '2026-12-18'
+stargazers_count: 17031
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: 6.3.3
-  published_at: '2026-11-11'
+  tag: 6.3.4
+  published_at: '2026-12-25'
 commit_history:
   2026-01: 438
   2026-02: 679
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 1315
   2026-10: 1200
   2026-11: 712
-  2026-12: 688
+  2026-12: 820

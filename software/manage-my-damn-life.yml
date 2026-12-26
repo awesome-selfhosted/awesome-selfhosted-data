@@ -10,12 +10,12 @@ tags:
   - Calendar & Contacts
 source_code_url: https://github.com/intri-in/manage-my-damn-life-nextjs
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/manage-my-damn-life.webp
-stargazers_count: 664
-updated_at: '2026-11-24'
+stargazers_count: 661
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: v0.10.4
-  published_at: '2026-11-24'
+  tag: v0.11.0
+  published_at: '2026-12-25'
 commit_history:
   2026-01: 5
   2026-02: 7
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 10
   2026-10: 0
   2026-11: 28
-  2026-12: 0
+  2026-12: 17

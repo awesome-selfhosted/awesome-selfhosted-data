@@ -10,12 +10,12 @@ tags:
 source_code_url: https://github.com/inventree/InvenTree
 demo_url: https://inventree.org/demo
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/inventree.webp
-stargazers_count: 8244
-updated_at: '2026-12-22'
+stargazers_count: 8259
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: 1.7.7
-  published_at: '2026-12-17'
+  tag: 1.7.8
+  published_at: '2026-12-24'
 commit_history:
   2026-01: 77
   2026-02: 91
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 119
   2026-10: 117
   2026-11: 178
-  2026-12: 148
+  2026-12: 177

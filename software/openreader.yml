@@ -9,12 +9,12 @@ platforms:
 tags:
   - Miscellaneous
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/openreader.webp
-stargazers_count: 635
-updated_at: '2026-12-23'
+stargazers_count: 639
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: v5.7.2
-  published_at: '2026-12-19'
+  tag: v5.8.0
+  published_at: '2026-12-24'
 commit_history:
   2026-01: 36
   2026-02: 63
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 46
   2026-10: 86
   2026-11: 48
-  2026-12: 79
+  2026-12: 84

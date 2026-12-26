@@ -12,8 +12,8 @@ tags:
 source_code_url: https://github.com/Dolibarr/dolibarr
 demo_url: https://www.dolibarr.org/onlinedemo.php
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dolibarr.webp
-stargazers_count: 7999
-updated_at: '2026-12-23'
+stargazers_count: 8015
+updated_at: '2026-12-25'
 archived: false
 current_release:
   tag: 24.0.4
@@ -29,5 +29,5 @@ commit_history:
   2026-08: 1049
   2026-09: 2014
   2026-10: 2296
-  2026-11: 2588
-  2026-12: 2161
+  2026-11: 2591
+  2026-12: 2357

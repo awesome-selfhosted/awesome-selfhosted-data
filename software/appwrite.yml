@@ -9,12 +9,12 @@ tags:
   - Software Development - Low Code
 source_code_url: https://github.com/appwrite/appwrite
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/appwrite.webp
-stargazers_count: 59165
-updated_at: '2026-12-23'
+stargazers_count: 59397
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: 2.8.1
-  published_at: '2026-12-18'
+  tag: 2.8.2
+  published_at: '2026-12-23'
 commit_history:
   2026-01: 532
   2026-02: 909
@@ -26,5 +26,5 @@ commit_history:
   2026-08: 1951
   2026-09: 4140
   2026-10: 4897
-  2026-11: 5883
-  2026-12: 5523
+  2026-11: 5886
+  2026-12: 6922

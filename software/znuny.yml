@@ -1,0 +1,10 @@
+name: Znuny
+website_url: https://www.znuny.org/
+description: Web-based ticketing system for customer service, help desk and IT service management (fork of OTRS).
+licenses:
+  - GPL-3.0
+platforms:
+  - Perl
+tags:
+  - Ticketing
+source_code_url: https://github.com/znuny/Znuny

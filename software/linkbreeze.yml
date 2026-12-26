@@ -1,0 +1,13 @@
+name: LinkBreeze
+website_url: https://linkbreeze.omnirise.dev/
+description: Create and host customizable link-in-bio pages with privacy-first analytics, multi-user support, and easy migration of existing profiles from Linktree or any other platform.
+licenses:
+  - MIT
+platforms:
+  - Nodejs
+  - Docker
+tags:
+  - Personal Dashboards
+source_code_url: https://github.com/OmniRise/LinkBreeze
+demo_url: https://linkbreeze-demo.omnirise.dev/
+icon_url: https://linkbreeze.omnirise.dev/icon-192.png

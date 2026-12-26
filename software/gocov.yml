@@ -1,0 +1,13 @@
+name: "gocov"
+website_url: "https://gocov.dev"
+source_code_url: "https://github.com/gocov/gocov"
+description: "Diff coverage, pull request comments and merge gates for GitHub, GitLab and Bitbucket Cloud (alternative to Codecov, Coveralls)."
+licenses:
+  - AGPL-3.0
+platforms:
+  - Go
+  - Docker
+tags:
+  - Software Development - Testing
+depends_3rdparty: true
+demo_url: "https://app.gocov.dev/repos/github/gocov/gocov"

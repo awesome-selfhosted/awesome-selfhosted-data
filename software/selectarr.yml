@@ -1,10 +1,11 @@
-name: Selectarr
+name: selectarr
 website_url: https://github.com/xanderburchartz/selectarr
-description: Manual media cleanup tool for Jellyfin, Radarr, Sonarr and Lidarr — delete movies, series, seasons, episodes, artists, albums and tracks with watched-status filtering per Jellyfin user.
+source_code_url: https://github.com/xanderburchartz/selectarr
+description: Manual media cleanup tool for Jellyfin, Radarr, Sonarr, and Lidarr to filter by watch status and delete at any granularity.
 licenses:
   - MIT
-  platforms:
-    - Python
-    tags:
-      - Media Management
-      source_code_url: https://github.com/xanderburchartz/selectarr
+platforms:
+  - Python
+  - Docker
+tags:
+  - Media Management

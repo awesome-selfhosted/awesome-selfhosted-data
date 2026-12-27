@@ -1,0 +1,28 @@
+name: Razzia
+website_url: https://github.com/Ralex91/Razzia
+source_code_url: https://github.com/Ralex91/Razzia
+description: Quiz game platform, designed for smaller events (alternative to Kahoot!).
+licenses:
+  - MIT
+platforms:
+  - Nodejs
+  - Docker
+tags:
+  - Games
+stargazers_count: 1180
+updated_at: '2026-12-17'
+archived: false
+current_release:
+  tag: 4.1.3
+  published_at: '2026-12-17'
+commit_history:
+  2026-03: 4
+  2026-04: 64
+  2026-05: 3
+  2026-06: 10
+  2026-07: 33
+  2026-08: 3
+  2026-09: 91
+  2026-10: 70
+  2026-11: 37
+  2026-12: 14

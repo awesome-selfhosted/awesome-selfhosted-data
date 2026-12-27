@@ -7,17 +7,24 @@ platforms:
   - Docker
 tags:
   - Search Engines
-source_code_url: https://github.com/neonwatty/meme-search
-stargazers_count: 667
-updated_at: '2026-05-03'
+source_code_url: https://github.com/meme-search/meme-search
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/meme-search.webp
+stargazers_count: 788
+updated_at: '2026-10-19'
 archived: false
 current_release:
-  tag: v2.0.2
-  published_at: '2026-01-09'
+  tag: v2.3.2
+  published_at: '2026-08-05'
 commit_history:
-  2025-12: 2
   2026-01: 2
   2026-02: 0
   2026-03: 1
   2026-04: 0
-  2026-05: 2
+  2026-05: 67
+  2026-06: 0
+  2026-07: 66
+  2026-08: 32
+  2026-09: 9
+  2026-10: 1
+  2026-11: 0
+  2026-12: 0

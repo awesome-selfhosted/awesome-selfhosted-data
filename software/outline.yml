@@ -10,22 +10,23 @@ tags:
   - Wikis
 source_code_url: https://github.com/outline/outline
 depends_3rdparty: true
-stargazers_count: 38508
-updated_at: '2026-05-16'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/outline.webp
+stargazers_count: 41698
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v1.7.1
-  published_at: '2026-05-04'
+  tag: v1.14.1
+  published_at: '2026-12-22'
 commit_history:
-  2025-06: 74
-  2025-07: 141
-  2025-08: 145
-  2025-09: 90
-  2025-10: 138
-  2025-11: 110
-  2025-12: 155
   2026-01: 148
   2026-02: 149
   2026-03: 146
   2026-04: 208
-  2026-05: 85
+  2026-05: 201
+  2026-06: 196
+  2026-07: 230
+  2026-08: 262
+  2026-09: 213
+  2026-10: 392
+  2026-11: 322
+  2026-12: 293

@@ -11,22 +11,23 @@ tags:
   - Miscellaneous
 depends_3rdparty: true
 demo_url: https://github.com/FuzzyGrim/Yamtrack?tab=readme-ov-file#demo
-stargazers_count: 2712
-updated_at: '2026-05-16'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/yamtrack.webp
+stargazers_count: 3981
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: v0.25.2
-  published_at: '2026-04-14'
+  tag: v0.26.3
+  published_at: '2026-08-23'
 commit_history:
-  2025-06: 91
-  2025-07: 68
-  2025-08: 71
-  2025-09: 31
-  2025-10: 39
-  2025-11: 71
-  2025-12: 63
   2026-01: 57
   2026-02: 86
   2026-03: 40
   2026-04: 53
-  2026-05: 26
+  2026-05: 65
+  2026-06: 1
+  2026-07: 28
+  2026-08: 29
+  2026-09: 0
+  2026-10: 65
+  2026-11: 4
+  2026-12: 33

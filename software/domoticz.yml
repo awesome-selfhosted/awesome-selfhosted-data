@@ -12,22 +12,23 @@ tags:
   - Internet of Things (IoT)
 source_code_url: https://github.com/domoticz/domoticz
 related_software_url: https://github.com/domoticz/domoticz-android
-stargazers_count: 3755
-updated_at: '2026-05-16'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/domoticz.webp
+stargazers_count: 3865
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: '2026.1'
-  published_at: '2026-03-25'
+  tag: '2026.4'
+  published_at: '2026-10-01'
 commit_history:
-  2025-06: 19
-  2025-07: 8
-  2025-08: 36
-  2025-09: 21
-  2025-10: 58
-  2025-11: 124
-  2025-12: 29
   2026-01: 54
   2026-02: 229
   2026-03: 305
   2026-04: 282
-  2026-05: 75
+  2026-05: 115
+  2026-06: 81
+  2026-07: 65
+  2026-08: 179
+  2026-09: 55
+  2026-10: 191
+  2026-11: 124
+  2026-12: 131

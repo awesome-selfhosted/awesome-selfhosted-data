@@ -1,0 +1,28 @@
+name: Pingvin Share X
+website_url: https://github.com/smp46/pingvin-share-x
+source_code_url: https://github.com/smp46/pingvin-share-x
+description: File sharing platform with support for logins, reverse shares, share expiry, S3 Buckets, advanced authentication, ClamAV for security scans and more (fork of Pingvin Share).
+licenses:
+  - BSD-2-Clause
+platforms:
+  - Docker
+  - Nodejs
+tags:
+  - File Transfer - Single-click & Drag-n-drop Upload
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/pingvin-share-x.webp
+stargazers_count: 646
+updated_at: '2026-12-21'
+archived: false
+current_release:
+  tag: v2.3.0
+  published_at: '2026-12-15'
+commit_history:
+  2026-04: 30
+  2026-05: 24
+  2026-06: 25
+  2026-07: 27
+  2026-08: 45
+  2026-09: 17
+  2026-10: 45
+  2026-11: 17
+  2026-12: 26

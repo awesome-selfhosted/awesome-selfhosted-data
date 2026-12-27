@@ -10,17 +10,22 @@ platforms:
   - deb
 tags:
   - Miscellaneous
-stargazers_count: 26853
-updated_at: '2026-05-16'
+stargazers_count: 34506
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v0.159.29
-  published_at: '2026-05-15'
+  tag: v0.167.31
+  published_at: '2026-12-22'
 commit_history:
-  2025-11: 1128
-  2025-12: 585
   2026-01: 887
   2026-02: 636
   2026-03: 1346
-  2026-04: 1358
-  2026-05: 481
+  2026-04: 1421
+  2026-05: 1287
+  2026-06: 1578
+  2026-07: 1594
+  2026-08: 1157
+  2026-09: 1520
+  2026-10: 2554
+  2026-11: 4035
+  2026-12: 2467

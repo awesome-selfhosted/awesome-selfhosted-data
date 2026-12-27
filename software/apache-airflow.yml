@@ -9,22 +9,23 @@ platforms:
 tags:
   - Automation
 source_code_url: https://github.com/apache/airflow/
-stargazers_count: 45440
-updated_at: '2026-05-16'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/apache-airflow.webp
+stargazers_count: 48092
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: helm-chart/1.21.0
-  published_at: '2026-04-24'
+  tag: 3.4.1
+  published_at: '2026-12-14'
 commit_history:
-  2025-06: 688
-  2025-07: 706
-  2025-08: 566
-  2025-09: 608
-  2025-10: 663
-  2025-11: 642
-  2025-12: 487
   2026-01: 590
   2026-02: 593
   2026-03: 946
   2026-04: 736
-  2026-05: 395
+  2026-05: 727
+  2026-06: 729
+  2026-07: 788
+  2026-08: 614
+  2026-09: 829
+  2026-10: 1137
+  2026-11: 786
+  2026-12: 878

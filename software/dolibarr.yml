@@ -11,22 +11,23 @@ tags:
   - Customer Relationship Management (CRM)
 source_code_url: https://github.com/Dolibarr/dolibarr
 demo_url: https://www.dolibarr.org/onlinedemo.php
-stargazers_count: 7211
-updated_at: '2026-05-13'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dolibarr.webp
+stargazers_count: 8014
+updated_at: '2026-12-27'
 archived: false
 current_release:
-  tag: 18.0.10
-  published_at: '2026-05-07'
+  tag: 24.0.4
+  published_at: '2026-11-25'
 commit_history:
-  2025-06: 604
-  2025-07: 677
-  2025-08: 684
-  2025-09: 779
-  2025-10: 822
-  2025-11: 1004
-  2025-12: 206
   2026-01: 105
   2026-02: 281
   2026-03: 723
-  2026-04: 687
-  2026-05: 191
+  2026-04: 690
+  2026-05: 558
+  2026-06: 816
+  2026-07: 522
+  2026-08: 1049
+  2026-09: 2014
+  2026-10: 2296
+  2026-11: 2596
+  2026-12: 2377

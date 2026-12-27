@@ -10,22 +10,23 @@ tags:
   - Software Development - IDE & Tools
 demo_url: https://langfuse.com/docs/demo
 related_software_url: https://langfuse.com/docs/integrations/overview
-stargazers_count: 27319
-updated_at: '2026-05-15'
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/langfuse.webp
+stargazers_count: 39087
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: v3.174.1
-  published_at: '2026-05-13'
+  tag: v4.105.0
+  published_at: '2026-12-24'
 commit_history:
-  2025-06: 193
-  2025-07: 263
-  2025-08: 241
-  2025-09: 203
-  2025-10: 306
-  2025-11: 313
-  2025-12: 247
   2026-01: 179
   2026-02: 222
   2026-03: 256
   2026-04: 241
-  2026-05: 129
+  2026-05: 251
+  2026-06: 488
+  2026-07: 676
+  2026-08: 643
+  2026-09: 748
+  2026-10: 878
+  2026-11: 1122
+  2026-12: 1154

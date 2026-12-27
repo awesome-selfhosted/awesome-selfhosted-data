@@ -8,22 +8,23 @@ platforms:
 tags:
   - Manufacturing
 source_code_url: https://github.com/manyfold3d/manyfold
-stargazers_count: 1945
-updated_at: '2026-05-15'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/manyfold.webp
+stargazers_count: 2305
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: v0.140.1
-  published_at: '2026-05-14'
+  tag: v0.156.0
+  published_at: '2026-12-20'
 commit_history:
-  2025-06: 368
-  2025-07: 315
-  2025-08: 159
-  2025-09: 190
-  2025-10: 404
-  2025-11: 337
-  2025-12: 224
   2026-01: 366
   2026-02: 412
   2026-03: 432
   2026-04: 443
-  2026-05: 286
+  2026-05: 496
+  2026-06: 656
+  2026-07: 420
+  2026-08: 265
+  2026-09: 480
+  2026-10: 514
+  2026-11: 506
+  2026-12: 296

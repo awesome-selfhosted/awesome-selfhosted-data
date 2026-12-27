@@ -1,6 +1,6 @@
 name: Mere Medical
 website_url: https://meremedical.co/
-description: Manage all of your medical records from Epic MyChart, Cerner, and OnPatient patient portals in one place. Privacy-focused, self-hosted, and offline-first.
+description: Manage all of your medical records from Epic MyChart, Cerner, and OnPatient patient portals in one place. Privacy-focused and offline-first.
 licenses:
   - GPL-3.0
 platforms:
@@ -11,22 +11,22 @@ tags:
 source_code_url: https://github.com/cfu288/mere-medical
 demo_url: https://demo.meremedical.co
 depends_3rdparty: true
-stargazers_count: 280
-updated_at: '2026-05-07'
+stargazers_count: 335
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: 2026.01.22
-  published_at: '2026-01-22'
+  tag: 2026.11.06
+  published_at: '2026-11-06'
 commit_history:
-  2025-06: 0
-  2025-07: 0
-  2025-08: 0
-  2025-09: 12
-  2025-10: 10
-  2025-11: 9
-  2025-12: 5
   2026-01: 30
   2026-02: 4
   2026-03: 0
   2026-04: 0
-  2026-05: 2
+  2026-05: 5
+  2026-06: 2
+  2026-07: 0
+  2026-08: 37
+  2026-09: 17
+  2026-10: 22
+  2026-11: 25
+  2026-12: 21

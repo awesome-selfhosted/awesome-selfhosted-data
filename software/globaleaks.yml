@@ -11,22 +11,23 @@ platforms:
   - Docker
 tags:
   - Communication - Custom Communication Systems
-stargazers_count: 1479
-updated_at: '2026-05-14'
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/globaleaks.webp
+stargazers_count: 1543
+updated_at: '2026-12-17'
 archived: false
 current_release:
-  tag: v5.0.93
-  published_at: '2026-05-14'
+  tag: v5.0.101
+  published_at: '2026-10-28'
 commit_history:
-  2025-06: 25
-  2025-07: 74
-  2025-08: 68
-  2025-09: 95
-  2025-10: 50
-  2025-11: 33
-  2025-12: 33
   2026-01: 23
   2026-02: 63
   2026-03: 25
   2026-04: 24
-  2026-05: 24
+  2026-05: 183
+  2026-06: 213
+  2026-07: 60
+  2026-08: 54
+  2026-09: 32
+  2026-10: 28
+  2026-11: 43
+  2026-12: 114

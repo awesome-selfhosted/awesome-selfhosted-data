@@ -8,15 +8,23 @@ platforms:
   - Docker
 tags:
   - Network Utilities
-stargazers_count: 6455
-updated_at: '2026-05-15'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/netalertx.webp
+stargazers_count: 7563
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v26.5.4
-  published_at: '2026-05-04'
+  tag: v26.12.0
+  published_at: '2026-12-17'
 commit_history:
   2026-01: 335
   2026-02: 203
   2026-03: 149
   2026-04: 135
-  2026-05: 17
+  2026-05: 93
+  2026-06: 100
+  2026-07: 92
+  2026-08: 106
+  2026-09: 134
+  2026-10: 105
+  2026-11: 100
+  2026-12: 159

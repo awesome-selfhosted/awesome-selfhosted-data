@@ -1,0 +1,23 @@
+name: CellarBoss
+website_url: https://cellarboss.org
+source_code_url: https://github.com/CellarBoss/cellarboss
+description: Wine inventory management system.
+licenses:
+  - GPL-3.0
+platforms:
+  - Docker
+  - Nodejs
+tags:
+  - Inventory Management
+stargazers_count: 10
+updated_at: '2026-12-26'
+archived: false
+current_release:
+  tag: v0.10.5
+  published_at: '2026-12-26'
+commit_history:
+  2026-08: 139
+  2026-09: 140
+  2026-10: 133
+  2026-11: 155
+  2026-12: 144

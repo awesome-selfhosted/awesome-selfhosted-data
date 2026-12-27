@@ -1,7 +1,7 @@
 name: Websoft9
 website_url: https://www.websoft9.com
 source_code_url: https://github.com/websoft9/websoft9
-description: GitOps-driven, multi-application hosting for cloud servers and home servers, one-click deployment of 200+ open source apps.
+description: GitOps-driven, multi-application hosting for cloud servers and home servers, one-click deployment of 200+ apps.
 licenses:
   - LGPL-3.0
 platforms:
@@ -12,22 +12,22 @@ tags:
 depends_3rdparty: true
 demo_url: https://www.websoft9.com/demo
 related_software_url: https://www.websoft9.com/apps
-stargazers_count: 2116
-updated_at: '2026-05-15'
+stargazers_count: 2135
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: 2.2.17
-  published_at: '2026-04-10'
+  tag: 2.4.7
+  published_at: '2026-12-23'
 commit_history:
-  2025-06: 6
-  2025-07: 21
-  2025-08: 37
-  2025-09: 75
-  2025-10: 14
-  2025-11: 27
-  2025-12: 5
   2026-01: 20
   2026-02: 0
   2026-03: 13
   2026-04: 2
-  2026-05: 1
+  2026-05: 23
+  2026-06: 133
+  2026-07: 146
+  2026-08: 33
+  2026-09: 70
+  2026-10: 18
+  2026-11: 21
+  2026-12: 39

@@ -1,0 +1,28 @@
+name: Aastro
+website_url: https://capricont.github.io/aastro-docs/
+source_code_url: https://github.com/capricont/aastro
+description: Extensible API Gateway written in Go.
+licenses:
+  - Apache-2.0
+platforms:
+  - Go
+  - Docker
+tags:
+  - Software Development - API Management
+stargazers_count: 31
+updated_at: '2026-12-26'
+archived: false
+current_release:
+  tag: v0.15.0
+  published_at: '2026-12-26'
+commit_history:
+  2026-03: 15
+  2026-04: 40
+  2026-05: 65
+  2026-06: 16
+  2026-07: 26
+  2026-08: 30
+  2026-09: 11
+  2026-10: 10
+  2026-11: 9
+  2026-12: 19

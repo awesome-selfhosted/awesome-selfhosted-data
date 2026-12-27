@@ -8,22 +8,23 @@ platforms:
   - Docker
 tags:
   - Media Streaming - Multimedia Streaming
-stargazers_count: 1136
-updated_at: '2026-05-14'
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/meelo.webp
+stargazers_count: 1455
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: v3.11.0
-  published_at: '2026-05-10'
+  tag: v3.13.2
+  published_at: '2026-11-06'
 commit_history:
-  2025-06: 21
-  2025-07: 237
-  2025-08: 170
-  2025-09: 73
-  2025-10: 53
-  2025-11: 38
-  2025-12: 72
   2026-01: 93
   2026-02: 66
   2026-03: 108
   2026-04: 93
-  2026-05: 35
+  2026-05: 73
+  2026-06: 46
+  2026-07: 82
+  2026-08: 66
+  2026-09: 65
+  2026-10: 64
+  2026-11: 46
+  2026-12: 77

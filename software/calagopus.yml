@@ -1,0 +1,29 @@
+name: Calagopus
+website_url: https://calagopus.com
+source_code_url: https://github.com/calagopus/panel
+description: Modern game server management panel. Deploy, monitor, and manage Minecraft, Hytale, and other game servers with industry-leading performance.
+licenses:
+  - MIT
+platforms:
+  - Rust
+  - Docker
+  - deb
+tags:
+  - Games - Administrative Utilities & Control Panels
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/calagopus.webp
+stargazers_count: 990
+updated_at: '2026-12-23'
+archived: false
+current_release:
+  tag: release-1.2.11
+  published_at: '2026-11-22'
+commit_history:
+  2026-04: 203
+  2026-05: 185
+  2026-06: 163
+  2026-07: 137
+  2026-08: 198
+  2026-09: 173
+  2026-10: 139
+  2026-11: 134
+  2026-12: 53

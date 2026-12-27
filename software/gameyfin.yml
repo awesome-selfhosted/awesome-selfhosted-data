@@ -8,22 +8,23 @@ platforms:
   - Docker
 tags:
   - Games - Administrative Utilities & Control Panels
-stargazers_count: 1007
-updated_at: '2026-03-13'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/gameyfin.webp
+stargazers_count: 1187
+updated_at: '2026-12-02'
 archived: false
 current_release:
-  tag: v2.4.0
-  published_at: '2026-03-13'
+  tag: v2.8.2
+  published_at: '2026-12-02'
 commit_history:
-  2025-06: 73
-  2025-07: 56
-  2025-08: 6
-  2025-09: 47
-  2025-10: 11
-  2025-11: 5
-  2025-12: 12
   2026-01: 1
   2026-02: 2
   2026-03: 2
   2026-04: 0
   2026-05: 0
+  2026-06: 0
+  2026-07: 0
+  2026-08: 0
+  2026-09: 0
+  2026-10: 29
+  2026-11: 30
+  2026-12: 4

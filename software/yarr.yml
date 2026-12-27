@@ -1,6 +1,6 @@
 name: Yarr
 website_url: https://github.com/nkanaev/yarr
-description: Yarr (yet another rss reader) is a web-based feed aggregator which can be used both as a desktop application and a personal self-hosted server.
+description: Yarr (yet another rss reader) is a web-based feed aggregator which can be used both as a desktop application and as a personal server.
 licenses:
   - MIT
 platforms:
@@ -8,22 +8,23 @@ platforms:
 tags:
   - Feed Readers
 source_code_url: https://github.com/nkanaev/yarr
-stargazers_count: 3831
-updated_at: '2026-05-11'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/yarr.webp
+stargazers_count: 4141
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v2.6
-  published_at: '2025-11-24'
+  tag: v3.0
+  published_at: '2026-12-24'
 commit_history:
-  2025-06: 2
-  2025-07: 0
-  2025-08: 1
-  2025-09: 8
-  2025-10: 8
-  2025-11: 3
-  2025-12: 3
   2026-01: 2
   2026-02: 0
   2026-03: 4
   2026-04: 10
-  2026-05: 8
+  2026-05: 16
+  2026-06: 78
+  2026-07: 141
+  2026-08: 29
+  2026-09: 48
+  2026-10: 62
+  2026-11: 55
+  2026-12: 74

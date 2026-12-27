@@ -7,23 +7,5 @@ platforms:
   - Python
 tags:
   - Document Management - E-books
-source_code_url: https://github.com/bookwyrm-social/bookwyrm
-stargazers_count: 2703
-updated_at: '2026-05-15'
-archived: false
-current_release:
-  tag: v0.8.5
-  published_at: '2026-02-21'
-commit_history:
-  2025-06: 107
-  2025-07: 33
-  2025-08: 74
-  2025-09: 89
-  2025-10: 22
-  2025-11: 109
-  2025-12: 44
-  2026-01: 125
-  2026-02: 222
-  2026-03: 32
-  2026-04: 23
-  2026-05: 24
+source_code_url: https://codeberg.org/bookwyrm-social/bookwyrm.git
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/bookwyrm.webp

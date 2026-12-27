@@ -1,6 +1,6 @@
 name: Fusio
 website_url: https://www.fusio-project.org/
-description: Open-source API management platform which helps to build and manage REST APIs.
+description: API management platform which helps to build and manage REST APIs.
 licenses:
   - AGPL-3.0
 platforms:
@@ -10,22 +10,22 @@ tags:
   - Software Development - API Management
 source_code_url: https://github.com/apioo/fusio
 demo_url: https://fusio-project.org/demo
-stargazers_count: 2088
-updated_at: '2026-05-15'
+stargazers_count: 2135
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v6.3.0
-  published_at: '2026-02-01'
+  tag: v7.3.1
+  published_at: '2026-12-26'
 commit_history:
-  2025-06: 16
-  2025-07: 13
-  2025-08: 13
-  2025-09: 4
-  2025-10: 7
-  2025-11: 5
-  2025-12: 7
   2026-01: 5
   2026-02: 5
   2026-03: 2
   2026-04: 11
-  2026-05: 7
+  2026-05: 17
+  2026-06: 2
+  2026-07: 4
+  2026-08: 2
+  2026-09: 3
+  2026-10: 12
+  2026-11: 5
+  2026-12: 22

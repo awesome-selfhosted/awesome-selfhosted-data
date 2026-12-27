@@ -9,22 +9,22 @@ platforms:
 tags:
   - Communication - SIP
 source_code_url: https://github.com/fonoster/routr
-stargazers_count: 1680
-updated_at: '2026-05-13'
+stargazers_count: 1751
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: vfix/wss-onnewsocket-recursion-hang
-  published_at: '2026-05-14'
+  tag: v3.1.4
+  published_at: '2026-12-15'
 commit_history:
-  2025-06: 0
-  2025-07: 14
-  2025-08: 0
-  2025-09: 3
-  2025-10: 0
-  2025-11: 0
-  2025-12: 29
   2026-01: 0
   2026-02: 0
   2026-03: 3
   2026-04: 0
-  2026-05: 3
+  2026-05: 4
+  2026-06: 12
+  2026-07: 3
+  2026-08: 3
+  2026-09: 19
+  2026-10: 372
+  2026-11: 478
+  2026-12: 8

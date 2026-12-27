@@ -10,22 +10,23 @@ tags:
   - Password Managers
 source_code_url: https://github.com/bitwarden/server
 depends_3rdparty: true
-stargazers_count: 18598
-updated_at: '2026-05-15'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/bitwarden.webp
+stargazers_count: 20918
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: v2026.4.2
-  published_at: '2026-05-14'
+  tag: v2026.11.4
+  published_at: '2026-12-15'
 commit_history:
-  2025-06: 86
-  2025-07: 107
-  2025-08: 60
-  2025-09: 121
-  2025-10: 107
-  2025-11: 95
-  2025-12: 128
   2026-01: 109
   2026-02: 130
   2026-03: 184
   2026-04: 170
-  2026-05: 76
+  2026-05: 150
+  2026-06: 121
+  2026-07: 169
+  2026-08: 147
+  2026-09: 128
+  2026-10: 204
+  2026-11: 167
+  2026-12: 166

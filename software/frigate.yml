@@ -10,22 +10,23 @@ platforms:
 tags:
   - Video Surveillance
 source_code_url: https://github.com/blakeblackshear/frigate
-stargazers_count: 31967
-updated_at: '2026-05-15'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/frigate.webp
+stargazers_count: 38971
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: v0.17.1
-  published_at: '2026-03-22'
+  tag: v0.18.4
+  published_at: '2026-12-06'
 commit_history:
-  2025-06: 29
-  2025-07: 68
-  2025-08: 218
-  2025-09: 149
-  2025-10: 204
-  2025-11: 123
-  2025-12: 109
   2026-01: 57
   2026-02: 140
   2026-03: 222
   2026-04: 139
-  2026-05: 35
+  2026-05: 97
+  2026-06: 74
+  2026-07: 92
+  2026-08: 86
+  2026-09: 290
+  2026-10: 149
+  2026-11: 226
+  2026-12: 138

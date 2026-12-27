@@ -1,7 +1,7 @@
 name: Forward Email
 website_url: https://forwardemail.net
 source_code_url: https://github.com/forwardemail/forwardemail.net
-description: Privacy-focused encrypted email for everyone. All-in-one alternative to Gmail + Mailchimp + Sendgrid.
+description: Privacy-focused encrypted email for everyone. All-in-one (alternative to Gmail, Mailchimp, Sendgrid).
 licenses:
   - BUSL-1.1
   - MPL-2.0
@@ -10,22 +10,22 @@ platforms:
   - Docker
 tags:
   - Communication - Email - Complete Solutions
-stargazers_count: 1579
-updated_at: '2026-05-14'
+stargazers_count: 1747
+updated_at: '2026-12-21'
 archived: false
 current_release:
-  tag: v2.8.12
-  published_at: '2026-05-14'
+  tag: v2.19.56
+  published_at: '2026-12-16'
 commit_history:
-  2025-06: 124
-  2025-07: 142
-  2025-08: 73
-  2025-09: 11
-  2025-10: 56
-  2025-11: 114
-  2025-12: 105
   2026-01: 248
   2026-02: 142
   2026-03: 159
   2026-04: 75
-  2026-05: 79
+  2026-05: 98
+  2026-06: 98
+  2026-07: 156
+  2026-08: 87
+  2026-09: 82
+  2026-10: 88
+  2026-11: 161
+  2026-12: 74

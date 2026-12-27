@@ -1,0 +1,27 @@
+name: Surmai
+website_url: https://surmai.app/
+source_code_url: https://github.com/rohitkumbhar/surmai
+description: Collaborative personal and family travel organizer.
+licenses:
+  - MIT
+tags:
+  - Travel Organization
+demo_url: https://demo.surmai.app
+platforms:
+  - Docker
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/surmai.webp
+stargazers_count: 321
+updated_at: '2026-12-27'
+archived: false
+current_release:
+  tag: v0.7.1
+  published_at: '2026-12-26'
+commit_history:
+  2026-05: 8
+  2026-06: 5
+  2026-07: 3
+  2026-08: 5
+  2026-09: 1
+  2026-10: 4
+  2026-11: 59
+  2026-12: 245

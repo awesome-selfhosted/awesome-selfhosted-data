@@ -9,22 +9,23 @@ platforms:
 tags:
   - Database Management
 source_code_url: https://github.com/nocodb/nocodb
-stargazers_count: 63056
-updated_at: '2026-05-16'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/nocodb.webp
+stargazers_count: 65851
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: 2026.05.0
-  published_at: '2026-05-08'
+  tag: 2026.12.0
+  published_at: '2026-12-18'
 commit_history:
-  2025-06: 1457
-  2025-07: 1269
-  2025-08: 898
-  2025-09: 1380
-  2025-10: 520
-  2025-11: 26
-  2025-12: 38
   2026-01: 463
   2026-02: 686
   2026-03: 1082
   2026-04: 749
-  2026-05: 387
+  2026-05: 752
+  2026-06: 943
+  2026-07: 325
+  2026-08: 526
+  2026-09: 969
+  2026-10: 689
+  2026-11: 683
+  2026-12: 298

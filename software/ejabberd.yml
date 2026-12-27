@@ -9,22 +9,23 @@ platforms:
 tags:
   - Communication - XMPP - Servers
 source_code_url: https://github.com/processone/ejabberd
-stargazers_count: 6675
-updated_at: '2026-05-11'
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/ejabberd.webp
+stargazers_count: 6768
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: '26.04'
-  published_at: '2026-04-20'
+  tag: '26.12'
+  published_at: '2026-12-22'
 commit_history:
-  2025-06: 53
-  2025-07: 61
-  2025-08: 52
-  2025-09: 20
-  2025-10: 75
-  2025-11: 55
-  2025-12: 48
   2026-01: 74
   2026-02: 81
   2026-03: 76
-  2026-04: 30
-  2026-05: 29
+  2026-04: 31
+  2026-05: 36
+  2026-06: 37
+  2026-07: 64
+  2026-08: 20
+  2026-09: 61
+  2026-10: 75
+  2026-11: 101
+  2026-12: 99

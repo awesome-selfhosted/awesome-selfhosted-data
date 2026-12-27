@@ -1,0 +1,26 @@
+name: EventSchedule
+website_url: https://eventschedule.com/
+source_code_url: https://github.com/eventschedule/eventschedule
+description: Share events, sell tickets, and bring communities together.
+licenses:
+  - AAL
+platforms:
+  - PHP
+  - Docker
+tags:
+  - Polls and Events
+stargazers_count: 113
+updated_at: '2026-12-26'
+archived: false
+current_release:
+  tag: v1.0.159
+  published_at: '2026-12-26'
+commit_history:
+  2026-05: 93
+  2026-06: 70
+  2026-07: 109
+  2026-08: 137
+  2026-09: 336
+  2026-10: 274
+  2026-11: 461
+  2026-12: 916

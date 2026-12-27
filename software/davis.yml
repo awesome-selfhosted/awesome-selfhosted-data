@@ -1,6 +1,6 @@
 name: Davis
 website_url: https://github.com/tchapi/davis
-description: A simple, dockerizable and fully translatable admin interface for sabre/dav based on Symfony 5 and Bootstrap 4, largely inspired by Baïkal.
+description: Simple, dockerizable and fully translatable admin interface for sabre/dav based on Symfony 5 and Bootstrap 4, largely inspired by Baïkal.
 licenses:
   - MIT
 platforms:
@@ -8,22 +8,23 @@ platforms:
 tags:
   - Calendar & Contacts
 source_code_url: https://github.com/tchapi/davis
-stargazers_count: 707
-updated_at: '2026-05-03'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/davis.webp
+stargazers_count: 784
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: v5.4.1
-  published_at: '2026-03-14'
+  tag: v5.6.4
+  published_at: '2026-12-04'
 commit_history:
-  2025-06: 9
-  2025-07: 6
-  2025-08: 6
-  2025-09: 7
-  2025-10: 3
-  2025-11: 2
-  2025-12: 0
   2026-01: 1
   2026-02: 8
   2026-03: 10
   2026-04: 0
-  2026-05: 1
+  2026-05: 4
+  2026-06: 4
+  2026-07: 1
+  2026-08: 0
+  2026-09: 28
+  2026-10: 18
+  2026-11: 12
+  2026-12: 20

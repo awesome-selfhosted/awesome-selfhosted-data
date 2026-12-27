@@ -10,22 +10,23 @@ platforms:
 tags:
   - Software Development - Project Management
 demo_url: https://demo.kaneo.app/
-stargazers_count: 3514
-updated_at: '2026-05-12'
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/kaneo.webp
+stargazers_count: 10191
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v2.7.2
-  published_at: '2026-05-05'
+  tag: v2.53.0
+  published_at: '2026-12-13'
 commit_history:
-  2025-06: 53
-  2025-07: 67
-  2025-08: 57
-  2025-09: 2
-  2025-10: 9
-  2025-11: 38
-  2025-12: 270
   2026-01: 170
   2026-02: 160
   2026-03: 363
   2026-04: 216
-  2026-05: 41
+  2026-05: 123
+  2026-06: 78
+  2026-07: 157
+  2026-08: 552
+  2026-09: 510
+  2026-10: 746
+  2026-11: 236
+  2026-12: 253

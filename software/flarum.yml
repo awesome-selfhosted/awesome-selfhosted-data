@@ -1,6 +1,6 @@
 name: Flarum
 website_url: https://flarum.org
-description: Delightfully simple forums. Flarum is the next-generation forum software that makes online discussion fun again.
+description: Delightfully simple forums. Next-generation forum software that makes online discussion fun again.
 licenses:
   - MIT
 platforms:
@@ -8,22 +8,23 @@ platforms:
 tags:
   - Communication - Social Networks and Forums
 source_code_url: https://github.com/flarum/flarum
-stargazers_count: 16275
-updated_at: '2026-05-13'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/flarum.webp
+stargazers_count: 16454
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: v2.0.0-rc.1
-  published_at: '2026-05-13'
+  tag: v2.1.0
+  published_at: '2026-12-21'
 commit_history:
-  2025-06: 0
-  2025-07: 0
-  2025-08: 0
-  2025-09: 0
-  2025-10: 0
-  2025-11: 0
-  2025-12: 1
   2026-01: 0
   2026-02: 2
   2026-03: 1
   2026-04: 1
   2026-05: 1
+  2026-06: 4
+  2026-07: 1
+  2026-08: 3
+  2026-09: 0
+  2026-10: 1
+  2026-11: 2
+  2026-12: 2

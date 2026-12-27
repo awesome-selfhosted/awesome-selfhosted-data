@@ -9,22 +9,23 @@ platforms:
 tags:
   - Personal Dashboards
 source_code_url: https://github.com/homarr-labs/homarr
-stargazers_count: 3775
-updated_at: '2026-05-16'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/homarr.webp
+stargazers_count: 5621
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: v1.61.1-beta.1
-  published_at: '2026-05-08'
+  tag: v2.17.1
+  published_at: '2026-12-19'
 commit_history:
-  2025-06: 190
-  2025-07: 158
-  2025-08: 164
-  2025-09: 193
-  2025-10: 168
-  2025-11: 134
-  2025-12: 178
   2026-01: 154
   2026-02: 147
   2026-03: 211
   2026-04: 187
-  2026-05: 124
+  2026-05: 207
+  2026-06: 324
+  2026-07: 203
+  2026-08: 89
+  2026-09: 28
+  2026-10: 327
+  2026-11: 224
+  2026-12: 186

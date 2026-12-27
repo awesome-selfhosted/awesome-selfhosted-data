@@ -9,12 +9,12 @@ tags:
   - Automation
 source_code_url: https://github.com/huginn/huginn
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/huginn.webp
-stargazers_count: 50910
-updated_at: '2026-12-24'
+stargazers_count: 50918
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v2026.12.25.2
-  published_at: '2026-12-24'
+  tag: v2026.12.26
+  published_at: '2026-12-26'
 commit_history:
   2026-01: 0
   2026-02: 7
@@ -26,5 +26,5 @@ commit_history:
   2026-08: 33
   2026-09: 74
   2026-10: 97
-  2026-11: 87
-  2026-12: 24
+  2026-11: 89
+  2026-12: 57

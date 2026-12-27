@@ -11,11 +11,11 @@ tags:
 source_code_url: https://github.com/fccview/jotty
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/jotty.webp
 stargazers_count: 2073
-updated_at: '2026-12-17'
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: 1.32.0
-  published_at: '2026-12-17'
+  tag: 1.33.0
+  published_at: '2026-12-26'
 commit_history:
   2026-01: 158
   2026-02: 60
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 43
   2026-10: 80
   2026-11: 93
-  2026-12: 72
+  2026-12: 188

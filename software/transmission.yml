@@ -10,8 +10,8 @@ tags:
   - File Transfer - Peer-to-peer Filesharing
 source_code_url: https://github.com/transmission/transmission
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/transmission.webp
-stargazers_count: 15611
-updated_at: '2026-12-04'
+stargazers_count: 15619
+updated_at: '2026-12-26'
 archived: false
 current_release:
   tag: 4.1.5
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 2
   2026-10: 15
   2026-11: 22
-  2026-12: 9
+  2026-12: 11

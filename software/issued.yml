@@ -1,0 +1,14 @@
+name: "Issued"
+website_url: "https://useissued.com"
+source_code_url: "https://github.com/metalogico/issued"
+description: "A fast and light, comics library server that respects your folder structure. Scan your comics, read in browser, or use any OPDS client."
+licenses:
+  - MIT
+platforms:
+  - Python
+  - Docker
+# list of tags (categories), see https://github.com/awesome-selfhosted/awesome-selfhosted-data/tree/master/tags for the full list of tags
+tags:
+  - Document Management - E-books
+depends_3rdparty: false
+icon_url: "https://cdn.jsdelivr.net/gh/selfhst/icons/webp/issued.webp"

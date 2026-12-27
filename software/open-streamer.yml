@@ -1,0 +1,10 @@
+name: "Open Streamer"
+website_url: "https://ntt0601zcoder.github.io/open-streamer/latest"
+source_code_url: "https://github.com/ntt0601zcoder/open-streamer"
+description: "High-availability live media server in Go."
+licenses:
+  - MIT
+platforms:
+  - Go
+tags:
+  - Media Streaming - Video Streaming

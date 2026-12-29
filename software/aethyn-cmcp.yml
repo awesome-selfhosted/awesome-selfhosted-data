@@ -1,0 +1,20 @@
+name: "Aethyn Browser MCP"
+website_url: "https://aethyn.io"
+source_code_url: "https://github.com/aethyn-io/aethyn-browser-mcp"
+description: "An MCP server that lets AI agents control a local Playwright browser through residential proxies, with per-task country targeting, sticky sessions, and IP verification."
+licenses:
+  - MIT
+platforms:
+  - Node.js
+  - Playwright
+  - Chromium
+  - Docker
+tags:
+  - MCP
+  - Browser Automation
+  - Web Scraping
+  - AI Agents
+  - Residential Proxies
+  - Proxy Management
+  - Geolocation
+  - Playwright

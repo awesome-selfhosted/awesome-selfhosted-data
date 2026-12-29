@@ -10,12 +10,12 @@ platforms:
 tags:
   - Network Utilities
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/speedtest-tracker.webp
-stargazers_count: 6168
-updated_at: '2026-12-26'
+stargazers_count: 6169
+updated_at: '2026-12-28'
 archived: false
 current_release:
-  tag: v1.16.1
-  published_at: '2026-12-26'
+  tag: v1.17.0
+  published_at: '2026-12-27'
 commit_history:
   2026-01: 13
   2026-02: 19
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 1
   2026-10: 3
   2026-11: 5
-  2026-12: 16
+  2026-12: 26

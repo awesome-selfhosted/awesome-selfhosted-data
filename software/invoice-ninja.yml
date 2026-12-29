@@ -12,8 +12,8 @@ tags:
 source_code_url: https://github.com/invoiceninja/invoiceninja
 demo_url: https://app.invoiceninja.com/invoices/create
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/invoice-ninja.webp
-stargazers_count: 10801
-updated_at: '2026-11-29'
+stargazers_count: 10824
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v5.14.1
@@ -29,5 +29,5 @@ commit_history:
   2026-08: 222
   2026-09: 153
   2026-10: 237
-  2026-11: 270
-  2026-12: 0
+  2026-11: 348
+  2026-12: 253

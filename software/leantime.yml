@@ -10,12 +10,12 @@ tags:
   - Software Development - Project Management
 source_code_url: https://github.com/leantime/leantime
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/leantime.webp
-stargazers_count: 12266
-updated_at: '2026-12-24'
+stargazers_count: 12275
+updated_at: '2026-12-28'
 archived: false
 current_release:
-  tag: v3.19.0
-  published_at: '2026-12-24'
+  tag: v3.19.1
+  published_at: '2026-12-28'
 commit_history:
   2026-01: 105
   2026-02: 88
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 16
   2026-10: 172
   2026-11: 77
-  2026-12: 369
+  2026-12: 401

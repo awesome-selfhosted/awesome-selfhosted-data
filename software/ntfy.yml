@@ -14,12 +14,12 @@ source_code_url: https://github.com/binwiederhier/ntfy
 demo_url: https://ntfy.sh/app
 related_software_url: https://github.com/binwiederhier/ntfy-android
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/ntfy.webp
-stargazers_count: 36360
-updated_at: '2026-12-24'
+stargazers_count: 36401
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v2.39.0
-  published_at: '2026-12-22'
+  tag: v2.40.0
+  published_at: '2026-12-28'
 commit_history:
   2026-01: 123
   2026-02: 129
@@ -31,5 +31,5 @@ commit_history:
   2026-08: 32
   2026-09: 17
   2026-10: 557
-  2026-11: 224
-  2026-12: 208
+  2026-11: 225
+  2026-12: 297

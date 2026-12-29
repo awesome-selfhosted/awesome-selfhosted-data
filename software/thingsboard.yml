@@ -12,8 +12,8 @@ tags:
 source_code_url: https://github.com/thingsboard/thingsboard
 demo_url: https://demo.thingsboard.io/signup
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/thingsboard.webp
-stargazers_count: 22830
-updated_at: '2026-12-23'
+stargazers_count: 22836
+updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: v4.4.2.1
@@ -28,6 +28,6 @@ commit_history:
   2026-07: 85
   2026-08: 120
   2026-09: 323
-  2026-10: 696
+  2026-10: 698
   2026-11: 1007
-  2026-12: 377
+  2026-12: 406

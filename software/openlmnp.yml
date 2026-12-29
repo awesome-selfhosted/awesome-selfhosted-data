@@ -1,0 +1,12 @@
+name: OpenLMNP
+website_url: https://openlmnp.fr
+description: Bookkeeping and tax return software for French furnished rental landlords (LMNP), with depreciation schedules and Airbnb import.
+licenses:
+  - AGPL-3.0
+platforms:
+  - PHP
+  - Docker
+tags:
+  - Money, Budgeting & Management
+source_code_url: https://github.com/manganate006/openlmnp
+demo_url: https://app.openlmnp.fr

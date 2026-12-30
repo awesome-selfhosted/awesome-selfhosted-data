@@ -10,12 +10,12 @@ tags:
   - Web Servers
   - Remote Access
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/pangolin.webp
-stargazers_count: 24437
-updated_at: '2026-12-28'
+stargazers_count: 24446
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: 1.29.0
-  published_at: '2026-12-28'
+  tag: 1.29.1
+  published_at: '2026-12-29'
 commit_history:
   2026-01: 285
   2026-02: 519
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 378
   2026-10: 261
   2026-11: 340
-  2026-12: 436
+  2026-12: 459

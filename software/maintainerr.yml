@@ -9,8 +9,8 @@ platforms:
   - K8S
 tags:
   - Media Management
-stargazers_count: 2518
-updated_at: '2026-12-28'
+stargazers_count: 2521
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v3.36.0
@@ -18,4 +18,4 @@ current_release:
 commit_history:
   2026-10: 191
   2026-11: 169
-  2026-12: 259
+  2026-12: 263

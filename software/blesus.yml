@@ -1,0 +1,21 @@
+# software name
+name: "Blesus"
+# URL where the full source code of the program can be downloaded
+source_code_url: "https://github.com/JMTDI/Blesus"
+# description of what the software does, shorter than 250 characters, sentence case
+description: "A fast, private, cross-platform desktop email client and web server email client. Multi-account IMAP, full-text search, rules engine, and keyboard-first — no AI, no cloud, no tracking."
+# list of license identifiers, see https://github.com/awesome-selfhosted/awesome-selfhosted-data/blob/master/licenses.yml for the full list of licenses
+licenses:
+  - Apache-2.0
+# list of languages/platforms, see https://github.com/awesome-selfhosted/awesome-selfhosted-data/tree/master/platforms for the full list of platforms
+platforms:
+  - Rust
+  - Nodejs
+  - Docker
+# list of tags (categories), see https://github.com/awesome-selfhosted/awesome-selfhosted-data/tree/master/tags for the full list of tags
+tags:
+  - Email
+  - Email Client
+  - Web Server Email Client
+# https://dashboardicons.com/ is preferred as icon source
+icon_url: "https://raw.githubusercontent.com/JMTDI/Blesus/main/src-tauri/icons/128x128@2x.png"

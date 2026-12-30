@@ -11,14 +11,13 @@ tags:
   - Generative Artificial Intelligence (GenAI)
 related_software_url: https://lobehub.com/mcp
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/lobehub.webp
-stargazers_count: 83734
-updated_at: '2026-11-03'
+stargazers_count: 87010
+updated_at: '2026-12-30'
 archived: false
 current_release:
-  tag: v2.3.1-canary.3
-  published_at: '2026-11-02'
+  tag: v2.3.12
+  published_at: '2026-12-26'
 commit_history:
-  2025-12: 546
   2026-01: 940
   2026-02: 378
   2026-03: 438
@@ -29,4 +28,5 @@ commit_history:
   2026-08: 731
   2026-09: 928
   2026-10: 1320
-  2026-11: 90
+  2026-11: 1428
+  2026-12: 1565

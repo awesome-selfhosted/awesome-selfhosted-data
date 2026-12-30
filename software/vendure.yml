@@ -9,14 +9,13 @@ tags:
   - E-commerce
 source_code_url: https://github.com/vendurehq/vendure
 demo_url: https://demo.vendure.io
-stargazers_count: 8560
-updated_at: '2026-11-02'
+stargazers_count: 8673
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v3.8.1
-  published_at: '2026-10-23'
+  tag: v3.9.0
+  published_at: '2026-12-18'
 commit_history:
-  2025-12: 56
   2026-01: 78
   2026-02: 94
   2026-03: 133
@@ -26,5 +25,6 @@ commit_history:
   2026-07: 146
   2026-08: 277
   2026-09: 297
-  2026-10: 278
-  2026-11: 2
+  2026-10: 370
+  2026-11: 215
+  2026-12: 128

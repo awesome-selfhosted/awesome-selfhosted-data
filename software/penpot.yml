@@ -9,14 +9,13 @@ tags:
   - Miscellaneous
 source_code_url: https://github.com/penpot/penpot
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/penpot.webp
-stargazers_count: 62000
-updated_at: '2026-11-02'
+stargazers_count: 63926
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: 2.18.5
-  published_at: '2026-10-26'
+  tag: 2.19.6
+  published_at: '2026-12-29'
 commit_history:
-  2025-12: 299
   2026-01: 422
   2026-02: 485
   2026-03: 494
@@ -25,6 +24,7 @@ commit_history:
   2026-06: 558
   2026-07: 362
   2026-08: 293
-  2026-09: 515
-  2026-10: 462
-  2026-11: 7
+  2026-09: 518
+  2026-10: 477
+  2026-11: 658
+  2026-12: 1077

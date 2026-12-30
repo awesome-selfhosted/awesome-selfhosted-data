@@ -11,14 +11,13 @@ tags:
   - Photo Galleries
 demo_url: https://lens.bh8.ga/
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/chronoframe.webp
-stargazers_count: 1969
-updated_at: '2026-11-03'
+stargazers_count: 2007
+updated_at: '2026-12-28'
 archived: false
 current_release:
-  tag: v1.1.1
-  published_at: '2026-11-03'
+  tag: v1.4.0
+  published_at: '2026-12-29'
 commit_history:
-  2025-12: 3
   2026-01: 0
   2026-02: 1
   2026-03: 1
@@ -29,4 +28,5 @@ commit_history:
   2026-08: 12
   2026-09: 34
   2026-10: 615
-  2026-11: 83
+  2026-11: 263
+  2026-12: 30

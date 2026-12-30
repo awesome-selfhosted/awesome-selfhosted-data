@@ -9,14 +9,13 @@ platforms:
 tags:
   - Software Development - Feature Toggle
 source_code_url: https://github.com/flagsmith/flagsmith
-stargazers_count: 6638
-updated_at: '2026-11-02'
+stargazers_count: 10558
+updated_at: '2026-12-30'
 archived: false
 current_release:
-  tag: v2.288.2
-  published_at: '2026-10-29'
+  tag: v2.301.2
+  published_at: '2026-12-24'
 commit_history:
-  2025-12: 65
   2026-01: 98
   2026-02: 96
   2026-03: 126
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 122
   2026-09: 129
   2026-10: 112
-  2026-11: 7
+  2026-11: 203
+  2026-12: 178

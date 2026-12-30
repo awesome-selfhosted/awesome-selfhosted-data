@@ -11,14 +11,13 @@ tags:
 source_code_url: https://github.com/ether/etherpad
 demo_url: https://demo.sandstorm.io/appdemo/h37dm17aa89yrd8zuqpdn36p6zntumtv08fjpu8a8zrte7q1cn60
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/etherpad.webp
-stargazers_count: 18617
-updated_at: '2026-11-02'
+stargazers_count: 18679
+updated_at: '2026-12-30'
 archived: false
 current_release:
-  tag: v3.3.13
-  published_at: '2026-11-02'
+  tag: v3.5.0
+  published_at: '2026-12-27'
 commit_history:
-  2025-12: 32
   2026-01: 25
   2026-02: 23
   2026-03: 56
@@ -29,4 +28,5 @@ commit_history:
   2026-08: 84
   2026-09: 105
   2026-10: 128
-  2026-11: 10
+  2026-11: 182
+  2026-12: 213

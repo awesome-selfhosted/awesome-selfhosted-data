@@ -9,14 +9,13 @@ tags:
   - E-commerce
 source_code_url: https://github.com/thelia/thelia
 demo_url: https://demo.thelia.net/
-stargazers_count: 882
-updated_at: '2026-11-02'
+stargazers_count: 885
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: 3.3.1
-  published_at: '2026-11-02'
+  tag: 3.4.7
+  published_at: '2026-12-29'
 commit_history:
-  2025-12: 0
   2026-01: 6
   2026-02: 3
   2026-03: 2
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 260
   2026-09: 170
   2026-10: 910
-  2026-11: 16
+  2026-11: 548
+  2026-12: 1097

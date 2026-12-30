@@ -11,14 +11,13 @@ tags:
   - Media Management
 source_code_url: https://github.com/alexta69/metube
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/metube.webp
-stargazers_count: 15169
-updated_at: '2026-11-01'
+stargazers_count: 15566
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: 2026.11.01
-  published_at: '2026-11-01'
+  tag: 2026.12.25
+  published_at: '2026-12-25'
 commit_history:
-  2025-12: 23
   2026-01: 20
   2026-02: 25
   2026-03: 32
@@ -29,4 +28,5 @@ commit_history:
   2026-08: 37
   2026-09: 33
   2026-10: 54
-  2026-11: 2
+  2026-11: 13
+  2026-12: 72

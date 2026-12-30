@@ -10,17 +10,16 @@ platforms:
 tags:
   - Media Streaming - Audio Streaming
   - Document Management - E-books
-source_code_url: https://github.com/advplyr/audiobookshelf
-related_software_url: https://github.com/advplyr/audiobookshelf-app
+source_code_url: https://github.com/audiobookshelf/audiobookshelf
+related_software_url: https://github.com/audiobookshelf/audiobookshelf-app
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/audiobookshelf.webp
-stargazers_count: 14894
-updated_at: '2026-11-01'
+stargazers_count: 15517
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v2.37.2
-  published_at: '2026-10-23'
+  tag: v3.0.1
+  published_at: '2026-12-22'
 commit_history:
-  2025-12: 45
   2026-01: 3
   2026-02: 37
   2026-03: 56
@@ -30,5 +29,6 @@ commit_history:
   2026-07: 79
   2026-08: 37
   2026-09: 80
-  2026-10: 14
-  2026-11: 4
+  2026-10: 17
+  2026-11: 91
+  2026-12: 107

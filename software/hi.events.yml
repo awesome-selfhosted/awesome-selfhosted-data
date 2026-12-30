@@ -11,14 +11,13 @@ tags:
   - E-commerce
 demo_url: https://demo.hi.events/event/1/dog-conf-2030
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/hi-events.webp
-stargazers_count: 4113
-updated_at: '2026-11-02'
+stargazers_count: 4249
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v1.11.3-beta
-  published_at: '2026-10-24'
+  tag: v2.3.0
+  published_at: '2026-12-29'
 commit_history:
-  2025-12: 69
   2026-01: 18
   2026-02: 11
   2026-03: 41
@@ -28,5 +27,6 @@ commit_history:
   2026-07: 29
   2026-08: 36
   2026-09: 13
-  2026-10: 61
-  2026-11: 1
+  2026-10: 78
+  2026-11: 49
+  2026-12: 16

@@ -1,14 +1,14 @@
 name: Manifest
 website_url: https://manifest.build
-description: Complete backend that fits into 1 YAML file.
+description: LLM gateway for AI agents and apps, with one OpenAI-compatible endpoint for API keys, subscriptions and local models, routing, fallbacks and cost tracking.
 licenses:
   - MIT
 platforms:
+  - Docker
   - Nodejs
 tags:
-  - Software Development - Low Code
-source_code_url: https://github.com/mnfst/llm-gateway
-demo_url: https://manifest.new
+  - Generative Artificial Intelligence (GenAI)
+source_code_url: https://github.com/mnfst/manifest
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/manifest.webp
 stargazers_count: 7736
 updated_at: '2026-12-28'

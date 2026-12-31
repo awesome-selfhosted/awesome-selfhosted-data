@@ -1,6 +1,6 @@
 name: Endurain
-website_url: https://docs.endurain.com/
-source_code_url: https://codeberg.org/endurain-project/endurain
+website_url: https://endurain.com
+source_code_url: https://github.com/endurain-project/endurain
 description: Fitness tracking service designed to give users full control over their data and hosting environment.
 licenses:
   - AGPL-3.0
@@ -9,3 +9,13 @@ platforms:
 tags:
   - Health and Fitness
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/endurain.webp
+stargazers_count: 2501
+updated_at: '2026-12-29'
+archived: false
+current_release:
+  tag: v0.22.5
+  published_at: '2026-12-29'
+commit_history:
+  2026-10: 40
+  2026-11: 13
+  2026-12: 23

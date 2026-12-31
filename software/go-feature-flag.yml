@@ -8,12 +8,12 @@ platforms:
 tags:
   - Software Development - Feature Toggle
 source_code_url: https://github.com/thomaspoignant/go-feature-flag
-stargazers_count: 2174
-updated_at: '2026-12-25'
+stargazers_count: 2176
+updated_at: '2026-12-30'
 archived: false
 current_release:
-  tag: v1.60.0
-  published_at: '2026-12-22'
+  tag: modules/core/v0.9.0
+  published_at: '2026-12-29'
 commit_history:
   2026-01: 155
   2026-02: 137
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 175
   2026-10: 218
   2026-11: 203
-  2026-12: 152
+  2026-12: 171

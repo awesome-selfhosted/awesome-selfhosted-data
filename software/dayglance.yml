@@ -12,12 +12,12 @@ tags:
   - Calendar & Contacts
 demo_url: https://dayglance.app
 related_software_url: https://github.com/glance-apps/glance-vault
-stargazers_count: 214
-updated_at: '2026-12-25'
+stargazers_count: 215
+updated_at: '2026-12-30'
 archived: false
 current_release:
-  tag: v5.23.0
-  published_at: '2026-12-25'
+  tag: v5.24.0
+  published_at: '2026-12-28'
 commit_history:
   2026-06: 475
   2026-07: 520
@@ -25,4 +25,4 @@ commit_history:
   2026-09: 942
   2026-10: 825
   2026-11: 425
-  2026-12: 483
+  2026-12: 528

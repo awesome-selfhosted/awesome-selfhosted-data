@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - Document Management - E-books
-stargazers_count: 6824
-updated_at: '2026-12-22'
+stargazers_count: 6965
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v4.0.8
-  published_at: '2026-09-28'
+  tag: v5.0.0
+  published_at: '2026-12-28'
 commit_history:
   2026-01: 250
   2026-02: 100
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 40
   2026-10: 32
   2026-11: 14
-  2026-12: 126
+  2026-12: 155

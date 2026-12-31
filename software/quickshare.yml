@@ -10,12 +10,12 @@ tags:
   - File Transfer - Single-click & Drag-n-drop Upload
 source_code_url: https://github.com/ihexxa/quickshare
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/quickshare.webp
-stargazers_count: 645
-updated_at: '2026-12-17'
+stargazers_count: 646
+updated_at: '2026-12-27'
 archived: false
 current_release:
-  tag: v0.12.3
-  published_at: '2026-12-13'
+  tag: v0.12.4
+  published_at: '2026-12-27'
 commit_history:
   2026-01: 12
   2026-02: 5
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 11
   2026-10: 6
   2026-11: 0
-  2026-12: 23
+  2026-12: 25

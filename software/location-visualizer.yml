@@ -1,0 +1,14 @@
+name: "location-visualizer"
+website_url: "https://github.com/andrepxx/location-visualizer"
+source_code_url: "https://github.com/andrepxx/location-visualizer"
+description: "Location and activity data analysis on your own infrastructure."
+licenses:
+  - Apache-2.0
+platforms:
+  - Go
+  - JavaScript
+tags:
+  - Maps and Global Positioning System (GPS)
+  - Internet of Things (IoT)
+depends_3rdparty: true
+icon_url: "https://raw.githubusercontent.com/andrepxx/location-visualizer/refs/heads/master/logo.svg"

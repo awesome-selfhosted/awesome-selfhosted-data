@@ -1,14 +1,16 @@
 name: ioBroker
-website_url: https://www.iobroker.net/
+website_url: https://www.iobroker.com/
 description: Integration platform for the Internet of Things, focused on building automation, smart metering, ambient assisted living, process automation, visualization and data logging.
 licenses:
   - MIT
 platforms:
   - Nodejs
+  - Docker
 tags:
   - Internet of Things (IoT)
 source_code_url: https://github.com/ioBroker/ioBroker
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/iobroker.webp
+demo_url: https://iobroker.click
 stargazers_count: 1398
 updated_at: '2026-12-23'
 archived: false

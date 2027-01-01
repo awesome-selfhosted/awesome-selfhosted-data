@@ -1,0 +1,11 @@
+name: Trishul SNMP Suite
+website_url: https://tosumitdhaka.github.io/trishul-snmp-suite/
+source_code_url: https://github.com/tosumitdhaka/trishul-snmp-suite
+description: Self-hosted SNMPv2c lab, MIB compiler/browser, UDP device simulator, and trap/inform workbench in a single container.
+licenses:
+  - MIT
+platforms:
+  - Python
+  - Docker
+tags:
+  - Monitoring

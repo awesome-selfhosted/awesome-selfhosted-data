@@ -9,12 +9,12 @@ platforms:
 tags:
   - Recipe Management
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/cookcli.webp
-stargazers_count: 1476
-updated_at: '2026-12-19'
+stargazers_count: 1483
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v0.43.1
-  published_at: '2026-12-19'
+  tag: v0.44.0
+  published_at: '2026-12-28'
 commit_history:
   2026-01: 85
   2026-02: 76
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 193
   2026-10: 145
   2026-11: 44
-  2026-12: 31
+  2026-12: 53

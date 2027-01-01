@@ -13,12 +13,12 @@ tags:
   - Pastebins
   - URL Shorteners
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/snowshare.webp
-stargazers_count: 116
-updated_at: '2026-12-19'
+stargazers_count: 117
+updated_at: '2026-12-27'
 archived: false
 current_release:
-  tag: v2.0.0
-  published_at: '2026-12-19'
+  tag: v2.0.1
+  published_at: '2026-12-27'
 commit_history:
   2026-05: 121
   2026-06: 65
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 34
   2026-10: 16
   2026-11: 34
-  2026-12: 91
+  2026-12: 102

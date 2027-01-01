@@ -9,12 +9,12 @@ platforms:
 tags:
   - Software Development - API Management
 source_code_url: https://github.com/svix/svix-webhooks
-stargazers_count: 3537
-updated_at: '2026-12-18'
+stargazers_count: 3544
+updated_at: '2026-12-30'
 archived: false
 current_release:
-  tag: v2.11.2
-  published_at: '2026-11-30'
+  tag: v2.12.0
+  published_at: '2026-12-29'
 commit_history:
   2026-01: 12
   2026-02: 22
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 59
   2026-10: 90
   2026-11: 76
-  2026-12: 44
+  2026-12: 76

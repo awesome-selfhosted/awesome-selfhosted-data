@@ -12,11 +12,11 @@ tags:
 demo_url: https://try.automad.org/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/automad.webp
 stargazers_count: 974
-updated_at: '2026-12-19'
+updated_at: '2026-12-28'
 archived: false
 current_release:
-  tag: 2.0.0-beta.78
-  published_at: '2026-12-10'
+  tag: 2.0.0-beta.80
+  published_at: '2026-12-28'
 commit_history:
   2026-01: 89
   2026-02: 40
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 122
   2026-10: 151
   2026-11: 48
-  2026-12: 36
+  2026-12: 49

@@ -9,12 +9,12 @@ tags:
   - Media Streaming - Audio Streaming
 source_code_url: https://github.com/moode-player/moode
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/moode-audio.webp
-stargazers_count: 1478
-updated_at: '2026-12-17'
+stargazers_count: 1480
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: r1038
-  published_at: '2026-12-08'
+  tag: r1039
+  published_at: '2026-12-29'
 commit_history:
   2026-01: 59
   2026-02: 78
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 65
   2026-10: 111
   2026-11: 190
-  2026-12: 104
+  2026-12: 160

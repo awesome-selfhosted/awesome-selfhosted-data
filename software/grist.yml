@@ -12,12 +12,12 @@ tags:
 source_code_url: https://github.com/gristlabs/grist-core
 demo_url: https://docs.getgrist.com
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/grist.webp
-stargazers_count: 12224
-updated_at: '2026-12-17'
+stargazers_count: 12268
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v1.7.23
-  published_at: '2026-11-28'
+  tag: v1.7.24
+  published_at: '2026-12-29'
 commit_history:
   2026-01: 92
   2026-02: 60
@@ -30,4 +30,4 @@ commit_history:
   2026-09: 101
   2026-10: 136
   2026-11: 100
-  2026-12: 70
+  2026-12: 104

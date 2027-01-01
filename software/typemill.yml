@@ -9,12 +9,12 @@ tags:
   - Content Management Systems (CMS)
 source_code_url: https://github.com/typemill/typemill
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/typemill.webp
-stargazers_count: 631
-updated_at: '2026-12-18'
+stargazers_count: 632
+updated_at: '2026-12-22'
 archived: false
 current_release:
-  tag: v2.29.1
-  published_at: '2026-12-18'
+  tag: v2.29.2
+  published_at: '2026-12-23'
 commit_history:
   2026-01: 5
   2026-02: 19
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 8
   2026-10: 20
   2026-11: 18
-  2026-12: 10
+  2026-12: 13

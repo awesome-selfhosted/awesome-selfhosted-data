@@ -1,0 +1,11 @@
+name: "Threat Feed Me!"
+website_url: "https://threatfeedme.app"
+source_code_url: "https://github.com/alexlinos/threat-feed-me"
+description: "Threat Feed Me aggregates, deduplicates and scores 20+ keyless threat and DNS feeds into tiers ready for defending your perimeter by integrating with every major enterprise firewall platform. Push to Unifi, CrowdSec and SIEM correlation."
+licenses:
+  - MIT
+platforms:
+  - Python
+  - Docker
+tags:
+  - Network Utilities

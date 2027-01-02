@@ -1,0 +1,11 @@
+name: GGUF-Switchboard
+website_url: https://pradeepcg.com/products/gguf-switchboard/
+source_code_url: https://github.com/pradeepgudipati/gguf-switchboard
+description: Hardware-aware local LLM runtime that runs and swaps models via llama.cpp or vLLM behind one OpenAI-compatible API (alternative to llama-swap).
+licenses:
+  - MIT
+platforms:
+  - Rust
+tags:
+  - Generative Artificial Intelligence (GenAI)
+icon_url: https://raw.githubusercontent.com/pradeepgudipati/gguf-switchboard/main/docs/assets/brand/icon-512.png

@@ -1,0 +1,13 @@
+name: LLM-Shield-Proxy
+website_url: https://llmshieldproxy.com
+source_code_url: https://github.com/ninadphalak/LLM-Shield-Proxy
+description: Privacy proxy that replaces personal data and secrets with stand-ins before they reach the LLM provider and restores them in the reply, streamed or not. Supports audit logging, and one instance serves multiple providers
+licenses:
+  - Apache-2.0
+platforms:
+  - Python
+  - Docker
+tags:
+  - Generative Artificial Intelligence (GenAI)
+  - Proxy
+demo_url: https://llmshieldproxy.com/playground

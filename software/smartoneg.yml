@@ -1,0 +1,14 @@
+name: SmartOneg
+website_url: https://smartoneg.com
+description: Automates lights and other smart home devices around the Jewish Sabbath and holidays on Hebrew-calendar schedules, running standalone or alongside platforms like Home Assistant.
+licenses:
+  - GPL-2.0
+platforms:
+  - Nodejs
+  - Docker
+tags:
+  - Automation
+  - Internet of Things (IoT)
+source_code_url: https://github.com/moshechaikin/smart-oneg
+demo_url: https://smartoneg.com/demo
+icon_url: https://smartoneg.com/assets/icon-512.png

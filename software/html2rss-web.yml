@@ -1,0 +1,11 @@
+name: html2rss-web
+website_url: https://github.com/html2rss/html2rss-web
+description: Turn websites without a feed into RSS feeds, automatically from a link or with a few CSS selectors. Includes ready-made feeds for popular sites.
+licenses:
+  - MIT
+platforms:
+  - Ruby
+  - Docker
+tags:
+  - Feed Readers
+source_code_url: https://github.com/html2rss/html2rss-web

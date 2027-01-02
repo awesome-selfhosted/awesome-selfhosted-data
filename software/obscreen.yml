@@ -1,0 +1,16 @@
+name: Obscreen
+website_url: https://obscreen.com
+source_code_url: https://github.com/obscreen/obscreen
+description: Digital signage platform to broadcast images, videos, web pages on your screens using dynamic playlists, scheduling, screen fleet management and much more.
+licenses:
+  - ⊘ Proprietary
+platforms:
+  - Rust
+  - Docker
+tags:
+  - Media Management
+  - Miscellaneous
+depends_3rdparty: true
+demo_url: https://demo.obscreen.com/manage
+related_software_url: https://docs.obscreen.com/install/player-client
+icon_url: https://raw.githubusercontent.com/obscreen/obscreen/master/docs/img/obscreen.png

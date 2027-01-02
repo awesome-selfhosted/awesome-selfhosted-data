@@ -1,0 +1,10 @@
+name: Frappe CRM
+website_url: https://frappe.io/crm
+source_code_url: https://github.com/frappe/crm
+description: CRM software to capture leads from various sources, manage deals, track customer conversations through multiple channels, and streamline your sales pipeline (alternative to Salesforce, HubSpot, Zoho CRM).
+licenses:
+  - AGPL-3.0
+platforms:
+  - Docker
+tags:
+  - Customer Relationship Management (CRM)

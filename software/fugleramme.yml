@@ -1,0 +1,15 @@
+name: "fugleramme"
+website_url: "https://github.com/arnegiacomo/fugleramme"
+source_code_url: "https://github.com/arnegiacomo/fugleramme"
+description: "Displays the BirdNET-Go or BirdWeather output as a collage of hand-cut 1800s illustrations, on an e-ink panel or any screen."
+licenses:
+  - MIT
+platforms:
+  - Python
+  - Docker
+tags:
+  - Internet of Things (IoT)
+depends_3rdparty: true
+demo_url: "https://fugleramme.arnegiacomo.dev/"
+related_software_url: "https://github.com/fugleramme/clients"
+icon_url: "https://raw.githubusercontent.com/arnegiacomo/fugleramme/main/src/fugleramme/web/static/icon-512.png"

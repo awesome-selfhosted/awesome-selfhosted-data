@@ -1,0 +1,14 @@
+name: "bookkeeprr"
+website_url: "https://www.bookkeeprr.com"
+source_code_url: "https://github.com/paulcsiki/bookkeeprr"
+description: "Discover, download and read manga, comics, light novels, ebooks, and listen to audiobooks in the browser or in mobile apps."
+licenses:
+  - MIT
+platforms:
+  - Nodejs
+  - Docker
+tags:
+  - Document Management - E-books
+  - Media Management
+depends_3rdparty: false
+icon_url: "https://dashboardicons.com/pb/api/files/community_gallery/1ignh3ltyg35ewm/bookkeeprr_0ys2yp1t8h_05nr2rt3np.svg"

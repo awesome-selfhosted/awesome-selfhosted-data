@@ -1,0 +1,13 @@
+name: MantisBase
+website_url: https://mantisbase.com
+source_code_url: https://github.com/allankoechke/mantisbase
+description: "C++ backend with REST APIs, auth, realtime, file uploads, and an admin dashboard in one binary (alternative to PocketBase, Firebase)."
+licenses:
+  - MIT
+platforms:
+  - C++
+  - Docker
+tags:
+  - Software Development - Low Code
+demo_url: https://demo.mantisbase.com
+icon_url: https://raw.githubusercontent.com/allankoechke/mantisbase/master/assets/mantisbase.png

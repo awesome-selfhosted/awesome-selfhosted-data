@@ -1,0 +1,12 @@
+name: FewohBee
+website_url: https://www.fewohbee.app
+source_code_url: https://github.com/developeregrem/fewohbee
+description: "Manage reservations for your hotel, holiday apartment, or any other type of small to medium-sized accommodation. Create invoices, communicate with guests using templates, or offer your own public booking engine."
+licenses:
+  - GPL-3.0
+platforms:
+  - PHP
+  - Docker
+tags:
+  - Booking and Scheduling
+icon_url: https://www.fewohbee.app/assets/img/og-image.png

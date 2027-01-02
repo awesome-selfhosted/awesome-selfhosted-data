@@ -1,6 +1,6 @@
 name: "Charon"
 website_url: "[https://github.com/StyxWorks/charon](https://github.com/StyxWorks/charon)"
-source_code_url: "[https://github.com/Wikid82/Charon](https://github.com/Wikid82/Charon)"
+source_code_url: "[https://github.com/StyxWorks/charon](https://github.com/StyxWorks/charon)"
 description: Self-hosted reverse proxy manager built on Caddy with automatic HTTPS, Docker discovery, WAF, CrowdSec IDS, and optional remote tunneling.
 licenses:
 - MIT

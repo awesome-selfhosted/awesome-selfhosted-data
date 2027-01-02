@@ -1,0 +1,14 @@
+name: GoEasyERP
+website_url: https://goeasyerp.org
+source_code_url: https://github.com/hansjlachmann/goeasyerp
+description: Open-source ERP for small businesses with general ledger, sales, purchasing, inventory, resources, projects and fixed assets, multiple companies per installation and a keyboard-driven web interface.
+licenses:
+  - MIT
+platforms:
+  - Go
+  - Docker
+tags:
+  - Resource Planning
+  - Inventory Management
+demo_url: https://goeasyerp.org/demo/
+icon_url: https://raw.githubusercontent.com/hansjlachmann/goeasyerp/main/goeasyerp-brand/goeasyerp-icon-300.png

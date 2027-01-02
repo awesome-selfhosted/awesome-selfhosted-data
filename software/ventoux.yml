@@ -1,0 +1,13 @@
+name: "Ventoux"
+website_url: "https://codeberg.org/eikek/ventoux"
+source_code_url: "https://codeberg.org/eikek/ventoux"
+description: "Federated (ActivityPub) fitness tracker with route matching and segments."
+licenses:
+  - AGPL-3.0
+platforms:
+  - Scala
+  - Java
+tags:
+  - Health and Fitness
+demo_url: "https://demo.ventoux.fit"
+icon_url: "https://codeberg.org/eikek/ventoux/raw/branch/main/artwork/logo.svg"

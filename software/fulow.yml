@@ -1,0 +1,13 @@
+name: "Fulow"
+website_url: "https://fulow.dev"
+source_code_url: "https://github.com/Milvasoft/fulow"
+description: "Workflow automation with a real job scheduler underneath. Visual builder, connectors, app builder. Compatible with AI agents. Workers in any language. Enterprise features like SSO. (alternative to n8n, Temporal, Windmill, Hatchet, Hangfire)"
+licenses:
+  - Apache-2.0
+platforms:
+  - C#
+  - Docker
+tags:
+  - Automation
+depends_3rdparty: false
+icon_url: "https://raw.githubusercontent.com/Milvasoft/fulow/master/src/FulowUI/public/logo.png"

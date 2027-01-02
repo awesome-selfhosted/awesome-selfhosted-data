@@ -1,0 +1,12 @@
+name: "Budgero"
+website_url: "https://budgero.app"
+source_code_url: "https://github.com/tombadilo-bombadilo/budgero"
+description: "Local-first, end-to-end encrypted, zero-based budgeting app. Supports multiple currencies in one budget, bank file imports, flexible rules engine, MCP, and BYOK bank sync through SimpleFIN and Enable Banking."
+licenses:
+  - AGPL-3.0
+platforms:
+  - Go
+  - Docker
+tags:
+  - Money, Budgeting & Management
+icon_url: "https://budgero.app/logo_512.png"

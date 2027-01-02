@@ -1,0 +1,13 @@
+name: "RustPBX"
+website_url: "https://rustpbx.com"
+source_code_url: "https://github.com/restsend/rustpbx"
+description: "Programmable SIP PBX built in Rust. Routing, media, AI voice agents, and events in any language through HTTP, WebSocket, and webhooks."
+licenses:
+  - MIT
+platforms:
+  - Rust
+  - Docker
+tags:
+  - Communication - SIP
+demo_url: "https://rustpbx.com/console/"
+

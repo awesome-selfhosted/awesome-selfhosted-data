@@ -1,0 +1,12 @@
+name: "Maglane"
+website_url: "https://maglane.io/"
+source_code_url: "https://github.com/maglane-io/maglane"
+description: "Gathers proxies from sources and imports, keeps checking which ones work, and serves the healthy ones through stable rotating endpoints."
+licenses:
+  - AGPL-3.0
+platforms:
+  - Docker
+tags:
+  - Proxy
+  - Automation
+icon_url: "https://maglane.io/icon-512.png"
